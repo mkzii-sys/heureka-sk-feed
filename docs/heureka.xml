@@ -10336,47 +10336,6 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>31587</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
-<DELIVERY_DATE>4</DELIVERY_DATE>
-<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCTNAME>
-<PRODUCT>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/Toilet%20set%20with%20AM.PM%20Flash%20tornado%20installation%2C%20rimless%2C%20with%20Microlift%20seat%2C%20white%20Mechanical%20flush%20button/</URL>
-<PRICE_VAT>231</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/924/7os89d8svo5a7qhug0ktj10wjtmt5ue6.png</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, biele mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Flash CNA1901PSC Bezokrajová, s sedadlom softclose. Zavesená toaleta Flash so splachovacou technológiou AquaSpin: Nový inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. V porovnaní s konvenčnými splachovacími systémami táto technológia zabezpečuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50%, minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu vody – pre väčší komfort a hygienu v každodennom živote. Súčasťou dodávky je odnímateľné sedadlo z duroplastu s funkciou Soft-Close (Mikrolift). Duroplast je odolný proti poškriabaniu a v kombinácii s upevneniami z nehrdzavejcej ocele zabezpečuje sedadlo vysokú životnosť. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>360 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>390 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>29793</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
 <EAN>4051343080774</EAN>
@@ -10729,6 +10688,47 @@ The Touchless sensor switch allows contactless operation – no fingerprints on 
 <PARAM>
 <PARAM_NAME>Veľkosť</PARAM_NAME>
 <VAL>80 cm</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31587</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>4</DELIVERY_DATE>
+<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCTNAME>
+<PRODUCT>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-flash-aquaspin-tornado-rimless-with-microlift-seat-white-mechanical-flush-button/</URL>
+<PRICE_VAT>231</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/924/7os89d8svo5a7qhug0ktj10wjtmt5ue6.png</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, biele mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Flash CNA1901PSC Bezokrajová, s sedadlom softclose. Zavesená toaleta Flash so splachovacou technológiou AquaSpin: Nový inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. V porovnaní s konvenčnými splachovacími systémami táto technológia zabezpečuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50%, minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu vody – pre väčší komfort a hygienu v každodennom živote. Súčasťou dodávky je odnímateľné sedadlo z duroplastu s funkciou Soft-Close (Mikrolift). Duroplast je odolný proti poškriabaniu a v kombinácii s upevneniami z nehrdzavejcej ocele zabezpečuje sedadlo vysokú životnosť. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
+Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>390 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -11234,8 +11234,8 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <ITEM_ID>31584</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
 <DELIVERY_DATE>4</DELIVERY_DATE>
-<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, biele Mechanické tlačidlo na splachovanie</PRODUCTNAME>
-<PRODUCT>Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, biele Mechanické tlačidlo na splachovanie</PRODUCT>
+<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Spirit V2.0 aquaspin/tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCTNAME>
+<PRODUCT>Toaletný set s inštaláciou AM.PM Spirit V2.0 aquaspin/tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-spirit-v2-0-tornado-rimless-with-microlift-seat-white-mechanical-flush-button/</URL>
 <PRICE_VAT>256</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/f2d/sab3u01rbqaynngimnlywefrc84lvpg2.png</IMGURL>
