@@ -11,3 +11,9 @@ Settings: `config.json` (excluded items, delivery, category and material fixes).
 `fix_feed_cz.py` + `config_cz.json` build `docs/heureka_cz.xml` from the /cz_cz/ catalog (Bitrix has no CZ feed):
 section → Heureka.cz category, prices in CZK from product pages, params, free DPD/DHL delivery, EAN by SKU (from Base).
 Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/heureka_cz.xml
+
+## Biano SK feed
+`fix_feed_biano.py` + `config_biano.json` build `docs/biano.xml` from the checked `docs/heureka.xml` (same run, every 2 hours):
+only live product pages, prices from the site, same product codes as before, Heureka CPC removed, dimensions as Biano
+params (`šírka`/`výška`/`hĺbka`, `500 mm`), promo text stripped from descriptions. Log: `docs/log_biano.txt`.
+Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/biano.xml
