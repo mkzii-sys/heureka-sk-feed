@@ -1,4 +1,12 @@
 {
-  "min_items": 120,
-  "skip_item_ids": []
+  "sk": {
+    "source": "docs/heureka.xml", "out": "docs/biano.xml", "log": "log_biano.txt",
+    "min_items": 120, "skip_item_ids": [], "delivery_date": 4,
+    "dims": {"Šírka": "šírka", "Výška": "výška", "Hĺbka": "hĺbka", "Dĺžka": "dĺžka", "Priemer": "priemer"}
+  },
+  "cz": {
+    "source": "docs/heureka_cz.xml", "out": "docs/biano_cz.xml", "log": "log_biano_cz.txt",
+    "min_items": 100, "skip_item_ids": [], "delivery_date": 4,
+    "dims": {"Šířka": "šířka", "Výška": "výška", "Hloubka": "hloubka", "Délka": "délka", "Průměr": "průměr"}
+  }
 }

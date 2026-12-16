@@ -71,6 +71,7 @@ def main(out):
         if iid in C['skip_item_ids']: log.append(f'skip {iid}'); continue
         if p is None or not p['price']: log.append(f'drop {iid}: page not available'); continue
         c = re.search(r'<CATEGORYTEXT>(.*?)</CATEGORYTEXT>', it).group(1); it = it.replace(c, fixcat(c))
+        it = re.sub(r'<DELIVERY_DATE>.*?</DELIVERY_DATE>', f'<DELIVERY_DATE>{C["delivery_date"]}</DELIVERY_DATE>', it)
         it = re.sub(r'<PRICE_VAT>.*?</PRICE_VAT>', f'<PRICE_VAT>{p["price"]}</PRICE_VAT>', it)
         it = re.sub(r'<(PRODUCTNAME|PRODUCT)>(.*?)</\1>', lambda m: f'<{m[1]}>{fixname(m[2])}</{m[1]}>', it)
         it = re.sub(r'<PARAM>.*?</PARAM>|<DELIVERY>.*?</DELIVERY>', '', it, flags=re.S)
@@ -93,7 +94,7 @@ def main(out):
         if not cat_ or not p['imgs']: log.append(f'not added {p["item_id"]}: no category/image'); continue
         x = ['<SHOPITEM>', f'<ITEM_ID>{p["item_id"]}</ITEM_ID>', f'<CATEGORYTEXT>{esc(cat_)}</CATEGORYTEXT>']
         if p['sku'] in C['ean_overrides']: x.append(f'<EAN>{C["ean_overrides"][p["sku"]]}</EAN>')
-        x += [f'<DELIVERY_DATE>{10 if "očak" in p["avail"] else 7}</DELIVERY_DATE>', f'<PRODUCTNAME>{esc(name)}</PRODUCTNAME>',
+        x += [f'<DELIVERY_DATE>{C["delivery_date"]}</DELIVERY_DATE>', f'<PRODUCTNAME>{esc(name)}</PRODUCTNAME>',
               f'<PRODUCT>{esc(name)}</PRODUCT>', f'<URL>{esc(u)}</URL>', f'<PRICE_VAT>{p["price"]}</PRICE_VAT>', f'<IMGURL>{esc(p["imgs"][0])}</IMGURL>']
         x += [f'<IMGURL_ALTERNATIVE>{esc(i)}</IMGURL_ALTERNATIVE>' for i in p['imgs'][1:]]
         x += ['<MANUFACTURER>AM.PM</MANUFACTURER>', '<DESCRIPTION><![CDATA[' + p['desc'].replace(']]>', '') + ']]></DESCRIPTION>' + params(p['props']) + DELIV, '</SHOPITEM>']
