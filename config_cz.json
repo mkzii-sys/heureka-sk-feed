@@ -1,0 +1,292 @@
+{
+ "site": "https://ampm-store.com",
+ "locale": "/cz_cz/",
+ "min_items": 100,
+ "skip_item_ids": [],
+ "delivery": [
+  [
+   "DPD",
+   "0"
+  ],
+  [
+   "DHL",
+   "0"
+  ]
+ ],
+ "delivery_date_in_stock": 7,
+ "delivery_date_other": 10,
+ "category_prefix": "Heureka.cz | Bydlení a doplňky | ",
+ "sections": [
+  [
+   "toilet-brushes",
+   "Bytové doplňky | Koupelnové doplňky | Doplňky k WC | WC štětky"
+  ],
+  [
+   "toilet-roll-holders",
+   "Bytové doplňky | Koupelnové doplňky | Doplňky k WC | Držáky a zásobníky na toaletní papír"
+  ],
+  [
+   "toilet-seats",
+   "Sanita a vybavení koupelen | WC a příslušenství | WC sedátka"
+  ],
+  [
+   "soap-dishes",
+   "Bytové doplňky | Koupelnové doplňky | Doplňky k umyvadlům | Mýdlenky"
+  ],
+  [
+   "soap-dispensers",
+   "Bytové doplňky | Koupelnové doplňky | Doplňky k umyvadlům | Dávkovače mýdla"
+  ],
+  [
+   "toothbrush-glasses",
+   "Bytové doplňky | Koupelnové doplňky | Doplňky k umyvadlům | Stojany na kartáčky"
+  ],
+  [
+   "towel-hangers",
+   "Bytové doplňky | Koupelnové doplňky | Držáky na ručníky"
+  ],
+  [
+   "towel-hooks",
+   "Bytové doplňky | Koupelnové doplňky | Držáky na ručníky"
+  ],
+  [
+   "mirrors",
+   "Bytové doplňky | Zrcadla"
+  ],
+  [
+   "vanity-units",
+   "Nábytek | Koupelnový nábytek"
+  ],
+  [
+   "bathroom-furniture",
+   "Nábytek | Koupelnový nábytek"
+  ],
+  [
+   "shower-heads",
+   "Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice"
+  ],
+  [
+   "handheld-shower-sets",
+   "Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchy a sprchové panely"
+  ],
+  [
+   "showers",
+   "Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchy a sprchové panely"
+  ],
+  [
+   "basin-mixer-taps",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "bath-shower-mixers",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "kitchen-mixer-taps",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "shower-mixers",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "wall-mounted-mixer-taps-with-spout",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "wall-mounted-mixer-taps",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "mixer-taps",
+   "Sanita a vybavení koupelen | Vodovodní baterie"
+  ],
+  [
+   "wall-hung-toilets",
+   "Sanita a vybavení koupelen | WC a příslušenství | Záchody"
+  ],
+  [
+   "floor-standing-toilets",
+   "Sanita a vybavení koupelen | WC a příslušenství | Záchody"
+  ],
+  [
+   "toilets",
+   "Sanita a vybavení koupelen | WC a příslušenství | Záchody"
+  ],
+  [
+   "bathroom-accessories",
+   "Bytové doplňky | Koupelnové doplňky"
+  ]
+ ],
+ "name_rules": [
+  [
+   "instalac",
+   "Sanita a vybavení koupelen | WC a příslušenství | Kompletní WC sady"
+  ],
+  [
+   "hadice",
+   "Sanita a vybavení koupelen | Sprchy a příslušenství | Příslušenství ke sprchovým koutům | Sprchové hadice"
+  ],
+  [
+   "tyč",
+   "Sanita a vybavení koupelen | Sprchy a příslušenství | Příslušenství ke sprchovým koutům | Sprchové tyče a ramena"
+  ],
+  [
+   "rameno",
+   "Sanita a vybavení koupelen | Sprchy a příslušenství | Příslušenství ke sprchovým koutům | Sprchové tyče a ramena"
+  ],
+  [
+   "tlačítko",
+   "Sanita a vybavení koupelen | WC a příslušenství | Ovládací tlačítka k WC"
+  ]
+ ],
+ "material_fix": {
+  "medenina": "Mosaz",
+  "kovinska zlitina": "Slitina kovů",
+  "steklo": "Sklo",
+  "porcelan": "Porcelán",
+  "abs plastika": "ABS plast",
+  "iverne plošče": "Dřevotříska",
+  "nerjaveče jeklo": "Nerezová ocel",
+  "brez rje": null,
+  "laminated chipboard": "Laminovaná dřevotříska",
+  "polivinilklorid": "PVC"
+ },
+ "name_fix": {},
+ "skip_params": [
+  "Značka",
+  "Ссылка на Alza",
+  "Alza"
+ ],
+ "param_name_fix": {
+  "Mikrovýťah": "Microlift"
+ },
+ "ean": {
+  "A8F346422": "4051343082495",
+  "AGA34122": "4051343071598",
+  "AGA341422": "4051343071604",
+  "AGA34222": "4051343071611",
+  "AGA34322": "4051343071628",
+  "AGA346422": "4051343071635",
+  "AGA35900": "4051343069816",
+  "AGA35922": "4051343071659",
+  "AIB32600": "4051343071680",
+  "AIB33422": "4051343071833",
+  "AIB34200": "4051343071727",
+  "AIB34222": "4051343071864",
+  "AIB34300": "4051343071734",
+  "AIB34322": "4051343071871",
+  "AIB343422": "4051343071888",
+  "AIB34400": "4051343071758",
+  "AIB34422": "4051343071895",
+  "AIB35800": "4051343071789",
+  "AIB35822": "4051343071925",
+  "AIB35900": "4051343071796",
+  "AIB36900": "4051343071802",
+  "AIB36922": "4051343071949",
+  "CAB1900PSC": "4051343155632",
+  "CFA1902PSC": "4051343140348",
+  "CGA1901PSC": "4051343123860",
+  "CGA8601PSC": "4051343123877",
+  "CLA1900PSC": "4051343123846",
+  "CNA1901PMBSC": "4051343143875",
+  "CNA1901PSC": "4051343123891",
+  "CNA8600PSC": "4051343123884",
+  "CSB190P0SC": "4051343123853",
+  "CXB1700MBSC": "4051343097055",
+  "F01TA022": "4051343088596",
+  "F01XA000": "4051343088541",
+  "F01XA022": "4051343088589",
+  "F028Y000": "4051343123907",
+  "F029Y100": "4051343139007",
+  "F029Y122": "4051343139021",
+  "F058Y000": "4051343123969",
+  "F059Y100": "4051343124041",
+  "F05TA100": "4051343100250",
+  "F408TA46": "4051343088527",
+  "F408XA46": "4051343085496",
+  "F428TA46": "4051343088619",
+  "F428XA46": "4051343088602",
+  "F85B02711": "4051343107792",
+  "F85B07500": "4051343107853",
+  "F85B07522": "4051343107860",
+  "FGA10000": "4051343072977",
+  "FGA10400": "4051343093392",
+  "FGA20000": "4051343072984",
+  "FGA20022": "4051343073097",
+  "FGA40000": "4051343073004",
+  "FGA92000": "4051343072960",
+  "FGA92022": "4051343073073",
+  "FLA92000": "4051343066495",
+  "FNA10000": "4051343067713",
+  "FNA10022": "4051343067232",
+  "FNA20000": "4051343092494",
+  "FNA20022": "4051343092500",
+  "FNA40022": "4051343101059",
+  "FNA50000": "4051343101073",
+  "FNA91000": "4051343121415",
+  "FPA02100": "4051343093279",
+  "FPA02122": "4051343099219",
+  "FPA10000": "4051343093316",
+  "FPA10022": "4051343100878",
+  "FPA20000": "4051343093323",
+  "FPA20022": "4051343100885",
+  "FPA72600": "4051343093309",
+  "FPA92000": "4051343093286",
+  "FTA02100": "4051343076692",
+  "FTA02133": "4051343080743",
+  "FTA02200": "4051343065122",
+  "FTA02700": "4051343090070",
+  "FTA02800": "4051343121026",
+  "FTA02822": "4051343123174",
+  "FTA10000": "4051343065160",
+  "FTA10022": "4051343080729",
+  "FTA10033": "4051343080767",
+  "FTA15000": "4051343087896",
+  "FTA20000": "4051343084963",
+  "FTA20022": "4051343080545",
+  "FTA20033": "4051343088466",
+  "FTA40000": "4051343080507",
+  "FTA40022": "4051343085465",
+  "FTA50000": "4051343102889",
+  "FTA92000": "4051343065245",
+  "FTA92022": "4051343080538",
+  "FTA92033": "4051343080750",
+  "FXA02100": "4051343066266",
+  "FXA02122": "4051343066365",
+  "FXA10022": "4051343066389",
+  "FXA10033": "4051343066464",
+  "FXA10099": "4051343102896",
+  "FXA15000": "4051343087902",
+  "FXA20000": "4051343066297",
+  "FXA20022": "4051343066396",
+  "FXA20033": "4051343066471",
+  "FXA40000": "4051343088503",
+  "FXA40022": "4051343088565",
+  "FXA40099": "4051343103046",
+  "FXA45000": "4051343066327",
+  "FXA72600": "4051343080576",
+  "FXA92033": "4051343080774",
+  "FXA92044": "4051343073349",
+  "FXA92099": "4051343102872",
+  "FXA92233": "4051343095785",
+  "FXB02122": "4051343067638",
+  "FXB05000": "4051343093477",
+  "FXB05022": "4051343093460",
+  "FXB10033": "4051343067690",
+  "FXB20022": "4051343067652",
+  "FXB20033": "4051343067706",
+  "FXB45000": "4051343067614",
+  "FXT02500": "4051343093422",
+  "FXT10500": "4051343093415",
+  "IIS90251.LA1900": "4051343141673",
+  "MNA-FHX0602WGSP-WCC0602WG": "4051343128834",
+  "MNA-FHX1002WGSP-WCC1002WG": "4051343128858",
+  "MPAX0601WG-C0602WG": "4051343136815",
+  "MPAX0602HF-C0602WG": "4051343123082",
+  "MPAX0602WG-C0602WG": "4051343123044",
+  "MTA-FHX1002WG-WCC1002": "4051343103176",
+  "MTAMOX40601S": "4051343149969",
+  "MTAX0602WG-C0602WG": "4051343127639"
+ }
+}

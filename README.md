@@ -6,3 +6,8 @@ checks each product page on ampm-store.com/sk_sk/, fixes the feed for Heureka.sk
 https://mkzii-sys.github.io/heureka-sk-feed/heureka.xml
 
 Settings: `config.json` (excluded items, delivery, category and material fixes). Last run log: `docs/log.txt`.
+
+## CZ feed
+`fix_feed_cz.py` + `config_cz.json` build `docs/heureka_cz.xml` from the /cz_cz/ catalog (Bitrix has no CZ feed):
+section → Heureka.cz category, prices in CZK from product pages, params, free DPD/DHL delivery, EAN by SKU (from Base).
+Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/heureka_cz.xml
