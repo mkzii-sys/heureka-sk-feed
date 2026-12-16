@@ -1,0 +1,23 @@
+{
+  "source_feed": "https://ampm-store.com/bitrix/catalog_export/heureka.xml",
+  "site": "https://ampm-store.com",
+  "locale": "/sk_sk/",
+  "min_items": 120,
+  "skip_item_ids": ["31593", "31594", "31595"],
+  "delivery": [["DPD", "0"], ["DHL", "0"]],
+  "ean_overrides": {"CNA1901PMBSC": "4051343143875", "FXA92033": "4051343080774", "AIB35900": "4051343071796",
+                    "CFA1902PSC": "4051343140348", "IIS90251.LA1900": "4051343141673", "MNA-FHX1002WGSP-WCC1002WG": "4051343128858"},
+  "category_fix": {
+    "|Doplnky k umývadlám|Mydlenky|Nástenné misky na mydlo": "|Doplnky k umývadlám|Mydlenky",
+    "|Sprchy a príslušenstvo|Sprchové hadice": "|Sprchy a príslušenstvo|Príslušenstvo k sprchovacím kútom|Sprchové hadice",
+    "|Vodovodné batérie|Kuchynské batérie": "|Vodovodné batérie",
+    "|Vodovodné batérie|Podomietkové vodovodné batérie": "|Vodovodné batérie",
+    "|Kúpeľňový nábytok|Umývadlové skrink": "|Kúpeľňový nábytok",
+    "|Záchody|Závesné záchody|": "|Záchody"
+  },
+  "material_fix": {"medenina": "Mosadz", "kovinska zlitina": "Zliatina kovu", "steklo": "Sklo", "porcelan": "Porcelán",
+    "keramika": "Keramika", "abs plastika": "ABS plast", "abs plastové": "ABS plast", "mdf": "MDF", "iverne plošče": "drevotrieska",
+    "nerjaveče jeklo": "Nehrdzavejúca oceľ", "brez rje": null, "laminated chipboard": "Laminovaná drevotrieska", "polivinilklorid": "PVC"},
+  "name_fix": {"Zestaw toaletowy z montażem": "Toaletný set s inštaláciou"},
+  "skip_params": ["Značka", "Ссылка на Alza"]
+}
