@@ -13,7 +13,7 @@ section → Heureka.cz category, prices in CZK from product pages, params, free 
 Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/heureka_cz.xml
 
 ## Biano feeds (SK, CZ, PL)
-Delivery time in all feeds (Heureka and Biano): 4 days (`delivery_date` in configs).
+Delivery time in all feeds (Heureka and Biano): 3 days (`delivery_date` in configs).
 
 - SK: `fix_feed_biano.py sk` builds `docs/biano.xml` from the checked `docs/heureka.xml`.
 - CZ: `fix_feed_biano.py cz` builds `docs/biano_cz.xml` from `docs/heureka_cz.xml`.

@@ -5,7 +5,7 @@
   "min_items": 120,
   "skip_item_ids": ["31593", "31594", "31595"],
   "delivery": [["DPD", "0"], ["DHL", "0"]],
-  "delivery_date": 4,
+  "delivery_date": 3,
   "ean_overrides": {"CNA1901PMBSC": "4051343143875", "FXA92033": "4051343080774", "AIB35900": "4051343071796",
                     "CFA1902PSC": "4051343140348", "IIS90251.LA1900": "4051343141673", "MNA-FHX1002WGSP-WCC1002WG": "4051343128858"},
   "category_fix": {
