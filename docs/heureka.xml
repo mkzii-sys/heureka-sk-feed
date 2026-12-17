@@ -57,7 +57,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -125,7 +125,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -191,7 +191,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -259,7 +259,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -389,7 +389,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -456,7 +456,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -523,7 +523,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -590,7 +590,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -656,7 +656,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -719,7 +719,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
+<VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -797,7 +797,7 @@ Objavte naše vysoko kvalitné držiaky na toaletný papier na montáž na stenu
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -877,124 +877,7 @@ Držiak na toaletný papier AM.PM Gem AGA341422 s vekom, čierny 26574]]></DESCR
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>26577</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Doplnky k WC|Držiaky na toaletný papier</CATEGORYTEXT>
-<EAN>4051343071710</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Držiak na toaletný papier Inspire 2.0 AIA341500 s boxom, chróm</PRODUCTNAME>
-<PRODUCT>AM.PM Držiak na toaletný papier Inspire 2.0 AIA341500 s boxom, chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/toilet-paper-holder-am-pm-inspire-2-0-aia341500-with-box-chrome/</URL>
-<PRICE_VAT>74</PRICE_VAT>
-<HEUREKA_CPC>0.74</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/7f1/24ie8219budl7wvolpuvlqksv7c2ckkj.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/949/3cgeknq5wrsnd527u4xkj8afv1baosxc.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/556/uu943oned89kd1vhimwmgo0ebeikl70y.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dc2/y8tvqrmzxbav40k9f28aszq3su69rqs6.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b9d/bhnh7nlapi9atriuo8bnykcxem4s5faz.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0bf/kev6eg11956l6q9yusv35khz58envv6j.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c42/evh8eopfem1rlyvmeiuntq58iq2eex36.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Príslušenstvo Inspire 2.0 má vzhľad a pôsobí ako hi-tech gadgety; nápadné sklenené prvky, ktoré sú ultratenké a mimoriadne pevné; premyslený elegantný dizajn je plný prekvapivých detailov - napríklad úložný priestor v držiaku na toaletný papier; príslušenstvo Inspire 2.0 sa dokonale hodí k celej škále našich kategórií výrobkov.
-
-Držiak na toaletný papier AM.PM Inspire 2.0 AIA341500 s boxom, chróm 26577]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>75 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>106 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>150 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Chróm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>So zásuvnou poličkou</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>26578</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Doplnky k WC|Držiaky na toaletný papier</CATEGORYTEXT>
-<EAN>4051343071857</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Držiak na toaletný papier Inspire 2.0 AIA341522 s boxom, čierny</PRODUCTNAME>
-<PRODUCT>AM.PM Držiak na toaletný papier Inspire 2.0 AIA341522 s boxom, čierny</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/toilet-paper-holder-am-pm-inspire-2-0-aia341522-with-box-black/</URL>
-<PRICE_VAT>68</PRICE_VAT>
-<HEUREKA_CPC>0.68</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/7e5/qvblc7gz4y96658a6u4iyewvjzkr1f7r.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/762/g4qhjpvowrhlef2k7d08bd1gn090mj4d.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/883/64vqzgqu7apn7k2fdyved13g3ypbfvka.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/69e/epq3rwpdslu6f3v1alxdkejq42xeu9vg.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/fc1/qo2etdnpzpla67exd8vdm4077lvnukjq.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/42c/6gj450cw4wc0bljustcpd59h56dvrde7.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0e4/loix44y7p551c2lr413ma2bxjrz75101.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ff8/n9yswte38mmexci3f0cn3m72dq1lcwhn.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Príslušenstvo Inspire 2.0 má vzhľad a pôsobí ako hi-tech gadgety; nápadné sklenené prvky, ktoré sú ultratenké a mimoriadne pevné; premyslený elegantný dizajn je plný prekvapivých detailov - napríklad úložný priestor v držiaku na toaletný papier; príslušenstvo Inspire 2.0 sa dokonale hodí k celej škále našich kategórií výrobkov.
-
-Držiak na toaletný papier AM.PM Inspire 2.0 AIA341522 s boxom, čierny 26578]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>75 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>106 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>150 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Čierna</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>So zásuvnou poličkou</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -1053,7 +936,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIA341522 s boxom, čierny 26578]]
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
@@ -1119,202 +1002,11 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIA341522 s boxom, čierny 26578]]
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
 <VAL>5 v rade</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>26611</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
-<EAN>4051343071765</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Háčik na uteráky Inspire 2.0 AIA35500 chróm</PRODUCTNAME>
-<PRODUCT>AM.PM Háčik na uteráky Inspire 2.0 AIA35500 chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-inspire-2-0-aia35500-chrome/</URL>
-<PRICE_VAT>14</PRICE_VAT>
-<HEUREKA_CPC>0.14</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/113/n9qgtp6uv930zuvgox0stpwfmx2pfr2t.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e1a/el46jrx7ddewl22cvy29ifg57l2pia92.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/15a/h9xn33n3x27e12hfqfwb3b0g3kggnd26.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/534/8xbavxad4rp00up6ytd3juzy124ueeji.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/347/zz05yi9egutcsp0zyl4u188mxhs3dykb.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e18/ff6evyhntmyf6tsd4iqk2xb710unjibu.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7ac/l6ypnqtvlvb18an2vilk0w46r1it9e55.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d01/6tbezj438nnhy82bgfijoldy1z77uhsk.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a7e/h7yjdt5frv5bra7czy06uw803yq1qmx0.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/6c4/50jb5y9qscyvokxqymp4g0crlf7a0ufm.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a52/int6lv37xd40jae70n8u812tpsbda17x.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/202/ysv8jxri4xkiydxo2t2xl74q1reh8fsu.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dc5/akp69q41jfizr8ygzepe56l8h0qcmkq4.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Príslušenstvo Inspire 2.0 má vzhľad a pôsobí ako hi-tech vychytávka; nápadné sklenené prvky, ktoré sú ultratenké a mimoriadne pevné; premyslený elegantný dizajn je plný prekvapivých detailov - napríklad úložný priestor v držiaku na toaletný papier; príslušenstvo Inspire 2.0 sa dokonale hodí k celej škále našich kategórií výrobkov.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>56 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>28 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>25 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Chróm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>1 v rade</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>26612</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
-<EAN>4051343071772</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Háčik na uteráky Inspire 2.0 AIA35600 dvojitý, chróm</PRODUCTNAME>
-<PRODUCT>AM.PM Háčik na uteráky Inspire 2.0 AIA35600 dvojitý, chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-inspire-2-0-aia35600-double-chrome/</URL>
-<PRICE_VAT>16</PRICE_VAT>
-<HEUREKA_CPC>0.16</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/236/3ti0omam1lcleamjabc3nako5bxygtyq.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8d8/3n4pg8oamwpjm60khjhcyk18ov1c7mgm.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b3e/120k2bdeza227bbsycz89fmm1r848eg4.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d31/l1f7gpin61oyrg1kmkjkd0gncmw881jz.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9a5/9728g1ykkrzpmuhga7jvuhxiqa7rm82n.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e54/s66amznyis9i0s3v0vy0tx7ft2bvljd8.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/322/bidunn99y3srz6yn79hh7jzkoc26sltg.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/010/3we64ip5d5v6th85pjvs13p5s1udcnih.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/996/xm2wogrzn35r0m6mmslvbnmp8htdeij0.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/719/1ekrj8p887z58u642bavr2dseceikje8.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/747/ya40v2drhdm1267w0wac1e74tjkhozeq.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3cf/rt5yui8plok9r34vvahxio46bdluqya6.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4bc/i2j9tc35qcs6e2zltquem9z3rc61c6wi.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/cff/3nop1loykyqw8fbfu5niwsx5ahpplj3b.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Príslušenstvo Inspire 2.0 má vzhľad a pôsobí ako hi-tech gadgety; nápadné sklenené prvky, ktoré sú ultratenké a mimoriadne pevné; premyslený elegantný dizajn je plný prekvapivých detailov - napríklad úložný priestor v držiaku na toaletný papier; príslušenstvo Inspire 2.0 sa dokonale hodí k celej škále našich kategórií výrobkov.
-
-Háčik na uteráky AM.PM Inspire 2.0 AIA35600 dvojitý, chróm 26612]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>58 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>30 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>115 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Chróm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>2 v rade</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>26613</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
-<EAN>4051343071796</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Háčik na uteráky Inspire 2.0 AIA35900 chróm</PRODUCTNAME>
-<PRODUCT>AM.PM Háčik na uteráky Inspire 2.0 AIA35900 chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-inspire-2-0-aia35900-chrome/</URL>
-<PRICE_VAT>32</PRICE_VAT>
-<HEUREKA_CPC>0.32</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/2bb/p7kaa4wuqat55bw1i0trje1s1id3qszg.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b89/131hl38q77jvq9815v4n3wi1t20eq50w.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/626/31nw7vc0zsfok6te61bfqva84tb5jnha.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e18/drcjy24hk869w18tcpzv56g52ddjoj4q.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dd0/3qaz3ixbgqazdimhtyntsg49b0jygs48.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ae4/dwhf4hepxg9pu00rs7s7jqemod7ksnx9.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a0b/0ytspdjbjqjdl16muxvtrk9p395duc2s.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d61/xboz68fyloocg2cnxj63lwu2ruami9bt.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ddf/ekkmgicqqovza2jasxjuv3rgspxc1472.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/cd7/dkz5abdkms5v93h31e9bz4lzwndu73bw.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/146/cg8lwuwxkv1zte7ep74pk5ux5rniisfx.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1a6/7y11ahklq9q165nf2azgog6tslae7oiy.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/313/uzg2r34yyra1xqc4fdr1xqzak4nbkyag.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Príslušenstvo Inspire 2.0 má vzhľad a pôsobí ako hi-tech vychytávka; nápadné sklenené prvky, ktoré sú ultratenké a mimoriadne pevné; premyslený elegantný dizajn je plný prekvapivých detailov - napríklad úložný priestor v držiaku na toaletný papier; príslušenstvo Inspire 2.0 sa dokonale hodí k celej škále našich kategórií výrobkov.
-
-Háčik na uteráky AM.PM Inspire 2.0 AIA35900 chróm 26613]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>85 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>30 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>255 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Chróm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>4 v rade</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -1378,7 +1070,7 @@ Háčik na uteráky AM.PM Inspire 2.0 AIA35900 chróm 26613]]></DESCRIPTION>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
@@ -1444,7 +1136,7 @@ Háčik na uteráky AM.PM Inspire 2.0 AIA35900 chróm 26613]]></DESCRIPTION>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
@@ -1510,7 +1202,7 @@ Háčik na uteráky AM.PM Inspire 2.0 AIA35900 chróm 26613]]></DESCRIPTION>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
@@ -1642,7 +1334,7 @@ Objavte naše vysoko kvalitné vešiaky na uteráky v rôznych prevedeniach do v
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
@@ -1711,7 +1403,7 @@ Objavte naše vysoko kvalitné vešiaky na uteráky v rôznych prevedeniach do v
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
@@ -1762,7 +1454,7 @@ Hlavica zaisťuje rovnomerný prietok vody a svojím moderným dizajnom dodáva 
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>120 mm</VAL>
+<VAL>125 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -1874,10 +1566,6 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>277 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>2 roky</VAL>
-</PARAM>
-<PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
 <VAL>Chróm</VAL>
 </PARAM>
@@ -1977,10 +1665,6 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
 <VAL>287 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
@@ -2184,10 +1868,6 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>287 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>2 roky</VAL>
-</PARAM>
-<PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
 <VAL>Chróm</VAL>
 </PARAM>
@@ -2250,10 +1930,6 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
 <VAL>287 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
@@ -2711,7 +2387,7 @@ Sprchový systém X-Joy je vytvorený tak, aby vám každý deň robil radosť.
 • ROZSAH DODÁVKY: 1x AM.PM F0785A600 sprchový systém (1x: nástenný držiak, sprchová tyč, sprchová hlavica, držiak hlavice, sprchová hadica, ručná hlavica, poličková batéria; 2x: rozety, S-spojky), 1x návod (nemčina, angličtina). 2 roky záruky výrobcu.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>1460 mm</VAL>
+<VAL>1030–1460 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
@@ -2785,7 +2461,7 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 • ROZSAH DODÁVKY: 1x AM.PM F07XB300 sprchový systém (1x: nástenný držiak, sprchová tyč, sprchová hlavica, držiak hlavice, sprchová hadica, ručná hlavica, poličková batéria; 2x: rozety, S-spojky), 1x návod (nemčina, angličtina). 2 roky záruky výrobcu.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>1460 mm</VAL>
+<VAL>1030–1460 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
@@ -2968,72 +2644,6 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>27069</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<EAN>4051343103145</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Skrinka s umývadlom 65 Hit MTAFHX0652WG závesná, 2 zásuvky, lesklá biela</PRODUCTNAME>
-<PRODUCT>AM.PM Skrinka s umývadlom 65 Hit MTAFHX0652WG závesná, 2 zásuvky, lesklá biela</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/vanity-unit-65-am-pm-hit-mtafhx0652wg-hanging-2-drawers-white-glossy/</URL>
-<PRICE_VAT>336</PRICE_VAT>
-<HEUREKA_CPC>3.2</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/632/htneupwljtechwou1tiea4qtf5xw7fj5.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f6b/8gh9t0egzgm38ir8r1w028vb3kn1qt2n.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dc3/4qy9y5xycesx0ngo6zppvbk7uasgxtvx.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/361/f503paum8zygq0jvnm013vrid37hroo4.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dfc/gwle58hvtz16czslx7edhmlme40qpvxr.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d10/mnyip9lm4av61l7sth86unubyj6tu23g.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d39/zqlbz8qvw3fdmjazq690ms42bb7vwhzt.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/53b/7j4gveikevgw9kn2689aw8zf7qtzqo2h.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/805/kramh0gwdyamf60qkcph63a3v6xqij1m.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1dc/73u2kdh3yhu52i8f1luznzo8lgmj7tuf.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dcc/4wtln8xzyfkslm6y4ao6gn3hxp453qe0.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b05/rv2hn1cylbzuwssx58risukerf9dxkki.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/765/wfrpjtuub8x1jdgbg6v0f90j5agxlo8r.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Kolekcia Hit predstavuje jasné línie a funkčný dizajn. Hladké povrchy a geometrické tvary zdôrazňujú jej jednoduchosť a vizuálnu čistotu. Prémiový dizajn v cenovo dostupnom segmente. Autorom nástennej toaletnej skrinky je známe moderné dizajnérske štúdio DanelonMeroni (Veľká Británia). Skrinka s umývadlom je skonštruovaná s 2 objemnými unikátnymi zásuvkami. Štýlové kovové úchyty sú pohodlné pre každodenný život. Vnútorná povrchová úprava zásuviek je vybavená protišmykovým materiálom a horná zásuvka obsahuje funkčný organizér. Keramické umývadlo so špeciálnym okrajom chráni pred striekajúcou vodou Nábytok vo farbe biely lesk. Rozmery sú 65 cm. Široká ponuka kompaktných a štandardných rozmerov: 45, 55, 65, 80, 100 cm]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>580 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>437 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>630 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>2 roky</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela lesklá</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>65 cm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Typ inštalácie</PARAM_NAME>
-<VAL>Závesné</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Laminovaná drevotrieska</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>27072</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
 <EAN>4051343101172</EAN>
@@ -3191,7 +2801,7 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 • WC dosky sú vyrobené z vysoko kvalitného sanitárneho plastu a vybavené automatickým spúšťaním.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>355 mm</VAL>
+<VAL>350 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
@@ -3199,11 +2809,7 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>360 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
+<VAL>345 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
@@ -3435,7 +3041,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>165 mm</VAL>
+<VAL>140 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
@@ -3493,14 +3099,18 @@ Objavte eleganciu umývadlových batérií AM.PM pre vašu kúpeľňu! Vysokokva
 • ROZSAH DODÁVKY: 1x AM.PM Flash FNA02100 umývadlová batéria, 1x návod (nemčina, angličtina).]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>165 mm</VAL>
+<VAL>138 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>96 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>139 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
 <VAL>50 mm</VAL>
 </PARAM>
 <PARAM>
@@ -4044,14 +3654,18 @@ Pre tých, ktorí preferujú moderné klasiky.
 • ROZSAH DODÁVKY: 1x AM.PM FTA02100 Hit umývadlová batéria s jednopákovým mixerom, 1x návod (nemčina, angličtina), kúpeľňová batéria v chrómovej farbe.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>165 mm</VAL>
+<VAL>160 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>101 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>139 mm</VAL>
+<VAL>141 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
 <VAL>50 mm</VAL>
 </PARAM>
 <PARAM>
@@ -4115,14 +3729,18 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 • ROZSAH DODÁVKY: 1x AM.PM FTA02133 Hit umývadlová batéria s jednopákovým mixerom, 1x návod (nemčina, angličtina), kúpeľňová batéria v matnej bielej farbe.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>165 mm</VAL>
+<VAL>160 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>101 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>139 mm</VAL>
+<VAL>141 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
 <VAL>50 mm</VAL>
 </PARAM>
 <PARAM>
@@ -4180,15 +3798,19 @@ Sedemkrát prevyšuje normy EN: testovaná na 500 000 cyklov.
 • ROZSAH DODÁVKY: 1x AM.PM FTA02200 Hit umývadlová batéria s jednopákovým mixerom, 1x návod (nemčina, angličtina), kúpeľňová batéria v chrómovej farbe.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>179 mm</VAL>
+<VAL>173 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>100 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>137 mm</VAL>
+<VAL>139 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>45 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>50 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4247,15 +3869,19 @@ Sedemkrát prevyšuje normy EN: testovaná na 500 000 cyklov.
 • ROZSAH DODÁVKY: 1x AM.PM Hit FTA02700 umývadlová batéria v chrómovej farbe, 1x návod na inštaláciu (nemčina, angličtina). ZÁRUKA: 5 rokov záruky výrobcu.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>44 mm</VAL>
+<VAL>270 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>180 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>238 mm</VAL>
+<VAL>177 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>157 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>50 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4315,15 +3941,19 @@ Dizajn „Smart Angle”.
 • ROZSAH DODÁVKY: 1x AM.PM FTA92000 Hit umývadlová batéria s jednopákovým mixerom, 1x návod (nemčina, angličtina), kúpeľňová batéria v chrómovej farbe.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>245 mm</VAL>
+<VAL>260 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>193 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>192 mm</VAL>
+<VAL>200 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>40 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>45 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4386,15 +4016,19 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 • ROZSAH DODÁVKY: 1x AM.PM FTA92033 Hit umývadlová batéria s jednopákovým mixerom, 1x návod (nemčina, angličtina), kúpeľňová batéria v matnej bielej farbe.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>245 mm</VAL>
+<VAL>260 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>193 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>192 mm</VAL>
+<VAL>200 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>40 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>45 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4578,12 +4212,12 @@ Táto batéria je vytvorená tak, aby vám slúžila mnoho rokov.
 <VAL>290 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>208 mm</VAL>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>200 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>45 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>54 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4646,12 +4280,16 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>149 mm</VAL>
 </PARAM>
 <PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>79 mm</VAL>
+</PARAM>
+<PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>133 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>40 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>44 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4713,12 +4351,16 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>149 mm</VAL>
 </PARAM>
 <PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>79 mm</VAL>
+</PARAM>
+<PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>133 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>40 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>44 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -4986,12 +4628,16 @@ Umývadlová batéria AM.PM X-Joy je nielen vizuálne atraktívna, ale aj funkč
 <VAL>141 mm</VAL>
 </PARAM>
 <PARAM>
+<PARAM_NAME>Výška výtoku (mm)</PARAM_NAME>
+<VAL>84 mm</VAL>
+</PARAM>
+<PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>136 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>44 mm</VAL>
+<PARAM_NAME>Priemer základne (mm)</PARAM_NAME>
+<VAL>50 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -5348,7 +4994,7 @@ Vzdialenosť vodných pripojok: 150 mm ± 15 mm
 • Pneumatický prepínač s ručným nastavením umožňuje prepínanie aj pri nízkom tlaku vody.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>120 mm</VAL>
+<VAL>113 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
@@ -5931,72 +5577,6 @@ Podľa štandardu SA (Smart Angle) sme vyvinuli ideálnu geometriu – matematic
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>27361</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
-<EAN>4051343067690</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Vaňová a sprchová batéria X-Joy S FXB10033 jednopáková, biela</PRODUCTNAME>
-<PRODUCT>AM.PM Vaňová a sprchová batéria X-Joy S FXB10033 jednopáková, biela</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/bath-shower-mixer-am-pm-x-joy-s-fxb10033-single-lever-white/</URL>
-<PRICE_VAT>62</PRICE_VAT>
-<HEUREKA_CPC>0.62</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/948/u8vcu4bfi6t361pshtwklebjyr58o8ge.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/17d/wg5jfkcp7yf2tvjc2c1iyepl2wgldusq.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1d7/ajz98gv4efhbc4oafikts24qsfkj2w47.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/963/urjjjbrq5mjp2sjov416wn5oa0cgvkea.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c70/o2ub4pymj7akm1xc9bvbz86qlq2a5jck.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b4e/z4w9m87upc85uastujgkqfg2qv566u4n.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c8b/qh1bcw7fax3nn1y50emv23sgsrpypqir.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8b7/8y2r02twh3b44y30n7gujbh7d7ph7lrm.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Armatúry X-Joy-S sú skutočné dizajnové produkty v dostupnom segmente.
-
-Štandard SA (SA = Smart Angle) znamená matematicky prispôsobený pomer výšky batérie, dĺžky výtoku a sklonu tela batérie. Ideálna geometria pre pohodlné používanie. Štýlová, matná biela farba.
-
-Batéria bola navrhnutá rakúskou dizajnovou agentúrou GP designpartners. Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou špeciálne pre AM.PM. Táto kartuša pomáha pri regulácii teploty a odoláva aj tlakovým výkyvom. Batéria X-Joy-S je vyrobená z masívnej mosadze. Okrem toho je povrch pokrytý povlakom Everlast. Je to priemyselný štandard v oblasti pevnosti a trvanlivosti.
-• Kompaktný jednopákový mixer s praktickou plochou rukoväťou a vaňovou plniacou batériou. Výška vaňového výtoku je 16,4 cm. Šetrí miesto – vhodný na inštaláciu v hosťovskej toalete. 2-otvorová inštalácia. Návod na inštaláciu v angličtine a nemčine v balení.
-• Značková keramická kartuša SoftMotion vyvinutá spoločnosťou AM.PM, priemer 35 mm. Keramická kartuša je mimoriadne ľahká na ovládanie a zabezpečuje presnú kontrolu teploty a tlaku vody aj pri nepravidelnom tlaku vody.
-• Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, miešaním prúdu vody so vzduchom.
-• Rýchle a praktické prepínanie medzi sprchou a vaňou funguje v 100% prípadov aj pri nízkom tlaku vody.
-• Biely matný povrch chráni pred mechanickým poškodením a je ľahko čistiteľný.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>112 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>178 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>215 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Mosadz</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>S termostatom</PARAM_NAME>
-<VAL>Nie</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>27398</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
 <EAN>4051343093477</EAN>
@@ -6149,15 +5729,15 @@ Vysokotlaková batéria umožňuje presnú kontrolu prietoku vody a teploty. Kuc
 • Zmiešavacia batéria a keramická kartuša majú 5 rokov záruky; pre ručnú hlavicu, hadicu a nástenný držiak je poskytovaná 2-ročná záruka.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>160 mm</VAL>
+<VAL>100 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>220 mm</VAL>
+<VAL>182 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>160 mm</VAL>
+<VAL>215 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -6210,15 +5790,15 @@ Vysokotlaková batéria umožňuje presnú kontrolu prietoku vody a teploty. Kuc
 • Zmiešavacia batéria a keramická kartuša majú 5 rokov záruky; pre ručnú hlavicu, hadicu a nástenný držiak je poskytovaná 2-ročná záruka.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>160 mm</VAL>
+<VAL>112 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>220 mm</VAL>
+<VAL>178 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>160 mm</VAL>
+<VAL>215 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -6721,16 +6301,12 @@ Táto sprchová batéria je ideálna pre všetkých, ktorí hľadajú komfort, b
 • TRVANLIVOSŤ: Chrómový povrch chráni pred koróziou, poškriabaním a nečistotami. Zmiešavacia batéria a keramická kartuša majú 5 rokov záruky.
 • ROZSAH DODÁVKY: 1x AM.PM Hit FTA20000 sprchová batéria bez výtokovej rúrky, 1x návod (nemčina, angličtina). Vhodná pre prietokové ohrievače vody.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>100 mm</VAL>
-</PARAM>
-<PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>182 mm</VAL>
+<VAL>149 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>215 mm</VAL>
+<VAL>218 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -6781,16 +6357,12 @@ KARTUŠA: Keramická kartuša SoftMotion 35 mm umožňuje optimálnu kontrolu te
 TRVANLIVOSŤ: Povrch chráni pred koróziou, poškriabaním a nečistotami. Zmiešavacia batéria a keramická kartuša majú 5 rokov záruky.
 ROZSAH DODÁVKY: 1x AM.PM Hit FTA20022 sprchová batéria bez výtokovej rúrky, 1x návod (nemčina, angličtina). Vhodná pre prietokové ohrievače vody.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>100 mm</VAL>
-</PARAM>
-<PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>182 mm</VAL>
+<VAL>149 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>215 mm</VAL>
+<VAL>218 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -6853,11 +6425,11 @@ ROZSAH DODÁVKY: 1x AM.PM Hit FTA20033 sprchová batéria bez výtokovej rúrky,
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>182 mm</VAL>
+<VAL>149 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>215 mm</VAL>
+<VAL>218 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -7085,10 +6657,6 @@ Sprchová batéria AM.PM Spike je nielen esteticky príťažlivá, ale aj funkč
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>98 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>150 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
@@ -7372,11 +6940,11 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>100 mm</VAL>
+<VAL>88 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>277 mm</VAL>
+<VAL>287 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -7444,11 +7012,11 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>100 mm</VAL>
+<VAL>88 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>277 mm</VAL>
+<VAL>287 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -7684,71 +7252,6 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
 <VAL>Nie</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>29789</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Doplnky k umývadlám|Stojany na kefky</CATEGORYTEXT>
-<EAN>4051343071741</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Sklenený pohár na zubné kefky Inspire 2.0 AIB343400 nástenný, dvojitý, chróm</PRODUCTNAME>
-<PRODUCT>AM.PM Sklenený pohár na zubné kefky Inspire 2.0 AIB343400 nástenný, dvojitý, chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/sklenen-poh-r-na-zubn-kefky-am-pm-inspire-2-0-aib343400-n-stenn-dvojit-chr-m/</URL>
-<PRICE_VAT>40</PRICE_VAT>
-<HEUREKA_CPC>0.4</HEUREKA_CPC>
-<IMGURL>https://ampm-store.com/upload/iblock/649/8azsi7nsw638vqdh7jm97nyoa4p0e2te.webp</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/065/v7hnoocfvzna50a064gia1xihdcm8qgc.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d71/xerkyjapvmc9a5915wf2uzi6saztjij6.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c3c/q9oi0vnn4w6xrjzcu076kmnfbuof420m.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b15/60uagfph1a2ubfb06wlpu9ubmqfq2o2p.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/315/frmxohtyxe4kt17utb7p0wopjrtgnh2e.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ec6/r6ezr5a4wlamwy6vipv1wjm3n1vildit.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/91f/j02p4cm5ccjz90umgwdcq2zaam67swae.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c55/voai18iiwa5j89suz8mjrhvcuuf5vb02.webp</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/261/33lxludpyfmjwlci87wedh1d42r5gtwx.webp</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[AIB343400 Inspire V2.0 Dvojitý sklenený pohár s nástenným držiakom
-
-• Atraktívny dizajn: Poháre na zubnú kefku (2 kusy) zo saténového skla, držané elegantným, chrómovaným držiakom – krásny kúpeľňový doplnok, ktorý dodáva elegantný akcent.
-• Jednoduchá, čistá nástenná montáž pomocou vŕtačky – spoľahlivé a bezpečné upevnenie na dlhý čas.
-• Použiteľný na mnohých povrchoch: Vhodný na dlaždice, kov, prírodný kameň, mramor, sklo, drevo.
-• Skvelá príležitosť zakúpiť ďalšie kúpeľňové doplnky z tejto kolekcie a vytvoriť dokonalé riešenia zariadenia v jednotnom štýle.
-• Záruka: 5 rokov.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Výška</PARAM_NAME>
-<VAL>100 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>100 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>150 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Chróm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Typ inštalácie</PARAM_NAME>
-<VAL>Na stenu</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Zliatina kovu, Sklo</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -8290,7 +7793,7 @@ Dostupná v širokom výbere rozmerov: 60, 80 a 100 cm.
 </PARAM>
 <PARAM>
 <PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>65 cm</VAL>
+<VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
@@ -10326,6 +9829,22 @@ Výška: 600 mm
 Hĺbka: 35 mm
 
 Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Priemer zrkadla (mm)</PARAM_NAME>
+<VAL>600 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka zrkadla (mm)</PARAM_NAME>
+<VAL>35 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Osvetlenie</PARAM_NAME>
+<VAL>LED s nastaviteľným jasom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Ovládanie</PARAM_NAME>
+<VAL>Bezdotykové</VAL>
+</PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
 <DELIVERY_PRICE>0</DELIVERY_PRICE>
@@ -10346,7 +9865,7 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <PRICE_VAT>76</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/692/53dry2d06maqpvj3odi39i90wz6me61s.jpg</IMGURL>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[AM.PM X-Joy FXA92033 Umývadlová batéria s jednopákovým mixerom (vysoká), keramická kartuša SoftMotion, perlátor Neoperl, odolná voči poškriabaniu, ľahko čistiteľná, trvácna, matná biela, výška výtoku 231 mm• DIZAJN: Elegantný dizajnový produkt s prispôsobeným pomerom výšky batérie, dĺžky výtoku a sklonu tela batérie pre pohodlné používanie na umývadlách so šírkou 50-120 cm. Elegantná umývadlová batéria je skvostom v každej kúpeľni!• ARMATÚRA: Zmiešavacia batéria má jednopákový mixer a batéria je namontovaná bleskovo na (umývadlo na dosku) pomocou 1-otvorovej inštalácie. Vhodná pre prietokové ohrievače vody.• KARTUŠA A AERÁTOR: Keramická kartuša SoftMotion 35 mm umožňuje optimálnu kontrolu teploty a odoláva poklesom tlaku. Vďaka perlátoru Neoperl je prúd vody obohacovaný vzduchom, čím rozstrekovanie vody patrí minulosti.• TRVANLIVOSŤ: Umývadlová batéria je vyrobená z chrómovanej mosadze, ktorá sa vyznačuje jednoduchým čistením, robustnosťou a dlhou životnosťou. Záručná doba je 5 rokov.• ROZSAH DODÁVKY: 1x AM.PM X-Joy FXA92033 vysoká umývadlová batéria s jednopákovým mixerom, 1x návod (nemčina, angličtina).]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Umývadlová batéria X-Joy s vysokou výpustnou hlavicou v bielej farbe od AM.PM (FXA92033) je určená pre umývadlá s vyšším výtokom. Jej vysoký dizajn poskytuje dodatočný priestor nad umývadlom a je ideálny pre skrinky pod umývadlo.Batéria je určená na inštaláciu do jedného otvoru pre batériu na umývadle. Keramická kartuša SoftMotion s priemerom 35 mm zaisťuje plynulé ovládanie prietoku a teploty vody. Perlátor Neoperl mieša vzduch s vodou, čím pomáha znižovať striekanie vody pri umývadle.Čisté línie a vyvážené proporcie dodávajú batérii moderný a decentný vzhľad. Matný biely povrch vytvára upokojujúci efekt a obzvlášť dobre sa hodí k svetlému kúpeľňovému nábytku.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>301 mm</VAL>
@@ -10377,358 +9896,741 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>40933</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
+<ITEM_ID>27278</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 100 cm, zrkadlo s LED podsvietením AM.PM Hit MTA1002WGCMO1 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 100 cm, zrkadlo s LED podsvietením AM.PM Hit MTA1002WGCMO1 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-100-cm-mirror-with-led-backlighting-am-pm-hit-mta1002wgcmo1-white/</URL>
-<PRICE_VAT>678</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/91e/b91kbxcf5z2n388h2ctbm9z31evkq2n7.jpg</IMGURL>
+<PRODUCTNAME>Umývadlová batéria AM.PM X-Joy FXA92222 vysoká s odtokovým ventilom, čierna</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM X-Joy FXA92222 vysoká s odtokovým ventilom, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/basin-mixer-am-pm-x-joy-fxa92222-tall-with-bottom-valve-black/</URL>
+<PRICE_VAT>89</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/9c4/14jefpwixfp00ybi6hzb4jfxmz2foq5j.jpg</IMGURL>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Hit collection stands for clear lines and functional design. Smooth surfaces and geometric shapes highlight its simplicity and visual purity. Premium design in the affordable segment. The creator of the wall-mounted vanity unit is modern well-known design studio DanelonMeroni (UK).
-Elegant furniture is constructed with 2 capacious unique drawers. Stylish metal handles are comfortable for daily life. The interior coating of the drawers features non-slip material, and the top drawer includes a functional organizer. Ceramic sink with a special rim protects from water splashes.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>100 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40924</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 60 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0601WGCMO1 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 60 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0601WGCMO1 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-60-cm-mirror-with-led-backlighting-am-pm-spike-mpa0601wgcmo1-white/</URL>
-<PRICE_VAT>409</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/d13/vgzrzw3gvf6maot7ue1jjv3x9cchvl9i.jpg</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The textured wooden finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-The vanity unit features two spacious shelves that comfortably hold all your bathroom essentials. Made of moisture-resistant laminated chipboard, it is both practical and durable. Its compact dimensions make it a perfect choice for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly drains excess water directly into the sewer, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>60 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40931</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Hit MTA0802WGCMO1 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Hit MTA0802WGCMO1 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-hit-mta0802wgcmo1-white/</URL>
-<PRICE_VAT>565</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/245/dn19ors6gdy4tcc1f5pn4zoy29m5tbev.jpg</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Hit collection stands for clear lines and functional design. Smooth surfaces and geometric shapes highlight its simplicity and visual purity. Premium design in the affordable segment. The creator of the wall-mounted vanity unit is modern well-known design studio DanelonMeroni (UK).
-Elegant furniture is constructed with 2 capacious unique drawers. Stylish metal handles are comfortable for daily life. The interior coating of the drawers features non-slip material, and the top drawer includes a functional organizer. Ceramic sink with a special rim protects from water splashes.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40932</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Hit MTA0802WGCMO4 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Hit MTA0802WGCMO4 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-hit-mta0802wgcmo4-white/</URL>
-<PRICE_VAT>598</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/e16/lp2o6j8soyh7btp7jwfltnd99ufnhmld.png</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Hit collection stands for clear lines and functional design. Smooth surfaces and geometric shapes highlight its simplicity and visual purity. Premium design in the affordable segment. The creator of the wall-mounted vanity unit is modern well-known design studio DanelonMeroni (UK).
-Elegant furniture is constructed with 2 capacious unique drawers. Stylish metal handles are comfortable for daily life. The interior coating of the drawers features non-slip material, and the top drawer includes a functional organizer. Ceramic sink with a special rim protects from water splashes.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40925</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0801WGCMO1 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0801WGCMO1 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-spike-mpa0801wgcmo1-white/</URL>
-<PRICE_VAT>498</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/562/bxt4txbufkxne38a3edl1szwwangyiki.jpg</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The textured wooden finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-The vanity unit features two spacious shelves that comfortably hold all your bathroom essentials. Made of moisture-resistant laminated chipboard, it is both practical and durable. Its compact dimensions make it a perfect choice for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly drains excess water directly into the sewer, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40926</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0801WGCMO4 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0801WGCMO4 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-spike-mpa0801wgcmo4-white/</URL>
-<PRICE_VAT>533</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/b80/2ixpx6my5vptiy843bt4jp5fefsirhry.png</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The textured wooden finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-The vanity unit features two spacious shelves that comfortably hold all your bathroom essentials. Made of moisture-resistant laminated chipboard, it is both practical and durable. Its compact dimensions make it a perfect choice for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly drains excess water directly into the sewer, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40927</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802HFCMO1 dub</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802HFCMO1 dub</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-spike-mpa0802hfcmo1-oak/</URL>
-<PRICE_VAT>508</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/37d/20x4v5vso3tl1kdko0bv3cyrznjtpb11.jpg</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The pure white glossy finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-Two spacious drawers in a deep anthracite shade with a non-slip coating ensure convenient and tidy storage. The soft-close system guarantees smooth and silent opening and closing, while concealed runners emphasize the clean, streamlined design.
-Inside the unit, cleverly arranged concealed communications simplify installation and preserve the bathroom’s aesthetics. Made of moisture-resistant laminated chipboard, the vanity is both practical and durable. Its compact dimensions make it an ideal solution for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly channels excess water directly into the drain, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Svetlý dub</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40928</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802HFCMO4 dub</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802HFCMO4 dub</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-spike-mpa0802hfcmo4-oak/</URL>
-<PRICE_VAT>541</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/85f/8hjcz9afb5adu97rs40pnkfettiq5g4t.png</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The pure white glossy finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-Two spacious drawers in a deep anthracite shade with a non-slip coating ensure convenient and tidy storage. The soft-close system guarantees smooth and silent opening and closing, while concealed runners emphasize the clean, streamlined design.
-Inside the unit, cleverly arranged concealed communications simplify installation and preserve the bathroom’s aesthetics. Made of moisture-resistant laminated chipboard, the vanity is both practical and durable. Its compact dimensions make it an ideal solution for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly channels excess water directly into the drain, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Svetlý dub</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40929</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802WGCMO1 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802WGCMO1 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-spike-mpa0802wgcmo1-white/</URL>
-<PRICE_VAT>537</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/26c/iu8m7a9e64hbqmxv5zbkuqkric19161a.jpg</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The pure white glossy finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-Two spacious drawers in a deep anthracite shade with a non-slip coating ensure convenient and tidy storage. The soft-close system guarantees smooth and silent opening and closing, while concealed runners emphasize the clean, streamlined design.
-Inside the unit, cleverly arranged concealed communications simplify installation and preserve the bathroom’s aesthetics. Made of moisture-resistant laminated chipboard, the vanity is both practical and durable. Its compact dimensions make it an ideal solution for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly channels excess water directly into the drain, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>40930</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802WGCMO4 biely</PRODUCTNAME>
-<PRODUCT>Nábytok: základňa pod umývadlo 80 cm, zrkadlo s LED podsvietením AM.PM Spike MPA0802WGCMO4 biely</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/furniture-set-sink-base-80-cm-mirror-with-led-backlighting-am-pm-spike-mpa0802wgcmo4-white/</URL>
-<PRICE_VAT>572</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/c51/8qt18322b4jlfojoeonyf5ifleg5njet.png</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Spike collection wall-hung vanity unit is a harmonious blend of minimalism and thoughtful design. The textured wooden finish combined with graphite accents gives the furniture a refined look, while the wall-mounted construction visually enlarges the space and helps maintain a sense of lightness in the interior.
-The vanity unit features two spacious shelves that comfortably hold all your bathroom essentials. Made of moisture-resistant laminated chipboard, it is both practical and durable. Its compact dimensions make it a perfect choice for small bathrooms where every centimeter counts.
-For even more storage space, the vanity comes with a well-designed and functional washbasin. The wide rim conveniently accommodates toiletries, a dispenser, or a soap dish — keeping everything within easy reach. The rectangular overflow neatly drains excess water directly into the sewer, keeping the surface dry and clean, while the deep bowl prevents splashing.
-Ceramic sink with a special rim protects from water splashes. Ergonomic shapes and soft lines in one Washbasin. The large-volume sink bowl and elegant contoured rim guarantee comfort and ease of use. The sink is made of snow-white sanitary porcelain – a durable material that is highly hygienic.
-The AGC mirror glass ensures high clarity of reflection and resistance to corrosion in high-humidity environments. The edges are finished with a polished euro-edge, providing enhanced durability and safe use.
-The Touchless sensor switch allows contactless operation – no fingerprints on the mirror surface. The light turns on with a simple wave of the hand. Three color temperature modes are available: warm, neutral, and cool white.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Veľkosť</PARAM_NAME>
-<VAL>80 cm</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>31587</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCTNAME>
-<PRODUCT>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-flash-aquaspin-tornado-rimless-with-microlift-seat-white-mechanical-flush-button/</URL>
-<PRICE_VAT>231</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/924/7os89d8svo5a7qhug0ktj10wjtmt5ue6.png</IMGURL>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, biele mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Flash CNA1901PSC Bezokrajová, s sedadlom softclose. Zavesená toaleta Flash so splachovacou technológiou AquaSpin: Nový inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. V porovnaní s konvenčnými splachovacími systémami táto technológia zabezpečuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50%, minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu vody – pre väčší komfort a hygienu v každodennom živote. Súčasťou dodávky je odnímateľné sedadlo z duroplastu s funkciou Soft-Close (Mikrolift). Duroplast je odolný proti poškriabaniu a v kombinácii s upevneniami z nehrdzavejcej ocele zabezpečuje sedadlo vysokú životnosť. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>360 mm</VAL>
-</PARAM>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>390 mm</VAL>
+<VAL>301 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>192 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Vysoké pre misky</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27282</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM X-Joy S FXB02100 jednopáková, chróm</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM X-Joy S FXB02100 jednopáková, chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/basin-mixer-am-pm-x-joy-s-fxb02100-single-lever-chrome/</URL>
+<PRICE_VAT>56</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/c23/ze0oozbdkbixmd8kbiv7cd7271y545b8.png</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Na umývadlo alebo dosku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Štandardné</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27286</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM X-Joy S FXB82100 jednopáková s odtokovým ventilom, chróm</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM X-Joy S FXB82100 jednopáková s odtokovým ventilom, chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/basin-mixer-am-pm-x-joy-s-fxb82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>67</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/a86/zodvmsqg8jm1al0wwtbeyrnwikbpzrtc.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Na umývadlo alebo dosku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Štandardné</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27287</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM X-Joy S FXB82122 jednopáková s odtokovým ventilom, čierna</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM X-Joy S FXB82122 jednopáková s odtokovým ventilom, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/basin-mixer-am-pm-x-joy-s-fxb82122-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>81</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/a97/3a5dujgn2yde2k0z6y2yzp22iuxun96w.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Na umývadlo alebo dosku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Štandardné</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27332</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vaňová a sprchová batéria AM.PM Gem FGA10022 jednopáková, čierna</PRODUCTNAME>
+<PRODUCT>Vaňová a sprchová batéria AM.PM Gem FGA10022 jednopáková, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/bath-shower-mixer-am-pm-gem-fga10022-single-lever-black/</URL>
+<PRICE_VAT>71</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/eb5/gex89h21y412ghy5k6x1pzcfxks75l5e.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/39c/qgzwd0091jsr96nljmkyndk4jeps0526.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Vaňová batéria Gem od AM.PM (FGA10022) je navrhnutá pre čistý a pohodlný kúpeľ. Slúži ako centrálny ovládací bod pre napúšťanie vane a reguláciu prietoku vody.Termostatické ovládanie kompenzuje kolísanie teploty a tlaku a zabezpečuje konštantnú teplotu vody. Integrované spätné ventily zabraňujú spätnému toku vody do potrubia. Šesťuholníková rukoväť zaisťuje jasné a intuitívne ovládanie.Čierna povrchová úprava dokonale dopĺňa výrazný dizajn kolekcie Gem a umožňuje bezproblémovú integráciu s ostatnými prvkami v každej kúpeľni.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>113 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>197 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>215 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27353</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vaňová a sprchová batéria AM.PM X-Joy FXA10000 jednopáková, chróm</PRODUCTNAME>
+<PRODUCT>Vaňová a sprchová batéria AM.PM X-Joy FXA10000 jednopáková, chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/bath-shower-mixer-am-pm-x-joy-fxa10000-single-lever-chrome/</URL>
+<PRICE_VAT>73</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/a29/v8r4410o5oqtqvoiv9nqpeybu8dlsks8.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>112 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>178 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>215 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27360</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vaňová a sprchová batéria AM.PM X-Joy S FXB10022 jednopáková, čierna</PRODUCTNAME>
+<PRODUCT>Vaňová a sprchová batéria AM.PM X-Joy S FXB10022 jednopáková, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/bath-shower-mixer-am-pm-x-joy-s-fxb10022-single-lever-black/</URL>
+<PRICE_VAT>73</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/f83/jeh11sw3d8vztkrci0867vb5zgmkjdu3.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/850/gr38ikwmskaxtkcr7xewl6appsp17nya.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Vaňová batéria X-Joy S od AM.PM (FXB10022) je navrhnutá pre čistý a pohodlný kúpeľ. Slúži ako centrálny ovládací bod pre napúšťanie vane a reguláciu prietoku vody.35 mm keramická kartuša SoftMotion zaisťuje presné a plynulé ovládanie. Ovládanie jednou pákou umožňuje nastaviť objem a teplotu vody jednou rukou. Perlátor mieša vzduch s vodou, čím zabezpečuje stály prúd a znižuje striekanie.Čierna povrchová úprava dokonale dopĺňa výrazný dizajn kolekcie X-Joy S a umožňuje bezproblémovú integráciu s ostatnými kúpeľňovými prvkami.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>112 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>178 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>215 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27146</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vstavaná batéria AM.PM X-Joy FXA65022 jednopáková, čierna</PRODUCTNAME>
+<PRODUCT>Vstavaná batéria AM.PM X-Joy FXA65022 jednopáková, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/concealed-installation-mixer-am-pm-x-joy-fxa65022-single-lever-black/</URL>
+<PRICE_VAT>68</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/413/75ilcpg0muzhzixcj414uydm318gkg24.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/503/96lyyt3zc2hztqymaddoookxe8tvdlg6.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Sprchová batéria X-Joy od AM.PM (FXA65022) je navrhnutá pre prehľadné rozloženie a pohodlné ovládanie v sprche. Slúži ako centrálny ovládací bod pre prietok a teplotu vody.35 mm keramická kartuša SoftMotion poskytuje presné a plynulé nastavenie. Ovládanie jednou pákou umožňuje nastaviť objem a teplotu vody jednou rukou. Dizajn získal ocenenie Red Dot Design Award.Čierna povrchová úprava dokonale dopĺňa výrazný štýl kolekcie X-Joy a umožňuje bezproblémovú integráciu s ostatnými prvkami v akomkoľvek dizajne kúpeľne.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>120 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>135 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>80 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27150</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vstavaná batéria AM.PM X-Joy S FXB45022 jednopáková, podomietková, čierna</PRODUCTNAME>
+<PRODUCT>Vstavaná batéria AM.PM X-Joy S FXB45022 jednopáková, podomietková, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb45022-single-lever-black/</URL>
+<PRICE_VAT>72</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/0e0/xxes2a9s2p4it3o84bv3v4stqs9ajqdt.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/524/n9kzkzxxouk6rl6ok5v0v0htjggcqfut.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Vaňová batéria X-Joy S od AM.PM (FXB45022) je navrhnutá pre čistý a pohodlný kúpeľ. Slúži ako centrálny ovládací bod pre napúšťanie vane a reguláciu prietoku vody.35 mm keramická kartuša SoftMotion zaisťuje presné a plynulé ovládanie. Ovládanie jednou pákou umožňuje nastaviť objem a teplotu vody jednou rukou. Mosadzné telo zaisťuje pevnú a odolnú konštrukciu.Čierna povrchová úprava dokonale dopĺňa výrazný dizajn kolekcie X-Joy S a umožňuje bezproblémovú integráciu s ostatnými kúpeľňovými prvkami.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>180 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>140 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27154</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vstavaná batéria AM.PM X-Joy S FXB65022 jednopáková, čierna</PRODUCTNAME>
+<PRODUCT>Vstavaná batéria AM.PM X-Joy S FXB65022 jednopáková, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb65022-single-lever-black/</URL>
+<PRICE_VAT>65</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/c40/59gcztdg4t2zty1708h17d3bnsukd2db.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dbd/l1tq1iw0g4bkhninc24o2bv5i935f58d.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Sprchová batéria X-Joy S od AM.PM (FXB65022) je navrhnutá pre čistý, prehľadný vzhľad a pohodlné ovládanie v sprche. Slúži ako centrálny ovládací bod pre prietok a teplotu vody.35 mm keramická kartuša SoftMotion poskytuje presné a plynulé nastavenie. Ovládanie jednou pákou umožňuje nastaviť objem a teplotu vody jednou rukou. Mosadzné telo zaisťuje pevnú a odolnú konštrukciu.Čierna povrchová úprava dokonale dopĺňa výrazný dizajn kolekcie X-Joy S a umožňuje bezproblémovú integráciu s ostatnými kúpeľňovými prvkami.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>120 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>135 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>80 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>29797</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Pultové umývadlo 43 AM.PM Func MFAWCC30430WG biele lesklé</PRODUCTNAME>
+<PRODUCT>Pultové umývadlo 43 AM.PM Func MFAWCC30430WG biele lesklé</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/countertop-washbasin-43-am-pm-func-mfawcc30430wg-white-glossy/</URL>
+<PRICE_VAT>75</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/372/h7ch1svrszcdtozewjpv2rh9q0mknd2c.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>135 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>430 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>430 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela lesklá</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Veľkosť</PARAM_NAME>
+<VAL>43 cm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelansko steklo</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>29799</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Pultové umývadlo 51 AM.PM Func MFAWCC10510WG biele lesklé</PRODUCTNAME>
+<PRODUCT>Pultové umývadlo 51 AM.PM Func MFAWCC10510WG biele lesklé</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/countertop-washbasin-51-am-pm-func-mfawcc10510wg-white-glossy/</URL>
+<PRICE_VAT>75</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/dc3/gs449e4y4kc3xhtubf0jrn020q2wsqy4.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>510 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>400 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela lesklá</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Veľkosť</PARAM_NAME>
+<VAL>51 cm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelansko steklo</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27400</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Kuchynská batéria AM.PM X-Joy FXB07000 chróm</PRODUCTNAME>
+<PRODUCT>Kuchynská batéria AM.PM X-Joy FXB07000 chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/kitchen-mixer-am-pm-x-joy-fxb07000-chrome/</URL>
+<PRICE_VAT>62</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/5c3/8umpvtmxhddellcke292pjgt52eoxuoy.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>29796</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sprchová batéria AM.PM X-Joy FXA20099 jednopáková, zlatá</PRODUCTNAME>
+<PRODUCT>Sprchová batéria AM.PM X-Joy FXA20099 jednopáková, zlatá</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/shower-faucet-am-pm-x-joy-fxa20099-single-lever-gold/</URL>
+<PRICE_VAT>82</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/c23/9gagpumwe2j7s4318f9u5n32a2m6c2a9.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Sprchová batéria X-Joy od AM.PM (FXA20099) je navrhnutá pre prehľadné a intuitívne rozloženie a užívateľsky prívetivé ovládanie v sprchovacom priestore. Slúži ako centrálny ovládací bod pre prietok a teplotu vody.Keramická kartuša SoftMotion (35 mm) zaisťuje presné a plynulé ovládanie. Ovládanie jednou pákou umožňuje jednoduché nastavenie objemu a teploty vody jednou rukou. Mosadzné telo poskytuje robustnú a odolnú konštrukciu.Zlatá povrchová úprava dopĺňa výrazný dizajn kolekcie X-Joy a umožňuje bezproblémovú integráciu s ostatnými prvkami v akomkoľvek dizajne kúpeľne.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>116 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>132 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>215 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Zlato</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31072</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sprchová batéria AM.PM Flash FNA40000 Termostatická, Chrome</PRODUCTNAME>
+<PRODUCT>Sprchová batéria AM.PM Flash FNA40000 Termostatická, Chrome</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/shower-mixer-am-pm-flash-fna40000-thermostatic-chrome/</URL>
+<PRICE_VAT>111</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/6dc/vfsu4unqjps3gtgda83cetawgdtrv1hb.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>55 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>87 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>274 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27456</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sprchová batéria AM.PM X-Joy S FXB20000 jednopáková, chróm</PRODUCTNAME>
+<PRODUCT>Sprchová batéria AM.PM X-Joy S FXB20000 jednopáková, chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/shower-mixer-am-pm-x-joy-s-fxb20000-single-lever-chrome/</URL>
+<PRICE_VAT>65</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/2c2/66deluh0k0c5r8ror5hk3cu6rjup930h.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/86e/r0yfq90j94wvqs42myuspdhk4jzca817.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Sprchová batéria X-Joy S od AM.PM (FXB20000) je navrhnutá pre prehľadné rozloženie a pohodlné ovládanie v sprche. Slúži ako centrálny ovládací bod pre prietok a teplotu vody.35 mm keramická kartuša SoftMotion poskytuje presné a rovnomerné ovládanie. Ovládanie jednou pákou umožňuje nastaviť objem a teplotu vody jednou rukou. Perlátor mieša vzduch s vodou, čím zabezpečuje stály prúd a znižuje striekanie.Chrómová povrchová úprava dokonale dopĺňa výrazný dizajn kolekcie X-Joy S a umožňuje bezproblémovú integráciu s ostatnými kúpeľňovými prvkami.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>116 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>215 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>S termostatom</PARAM_NAME>
+<VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -10746,11 +10648,22 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <PRODUCTNAME>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie</PRODUCTNAME>
 <PRODUCT>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-flash-tornado-rimless-with-microlift-seat-black-mechanical-flush-button/</URL>
-<PRICE_VAT>265</PRICE_VAT>
+<PRICE_VAT>362</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ffd/ktu7um4fq87gl86onxar604y81a2uzeo.png</IMGURL>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, čierna mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Flash CNA1901PSC Bezokrajová, s sedadlom softclose. Zavesená toaleta Flash so splachovacou technológiou AquaSpin: Nový inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. V porovnaní s konvenčnými splachovacími systémami táto technológia zabezpečuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50%, minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu vody – pre väčší komfort a hygienu v každodennom živote. Súčasťou dodávky je odnímateľné sedadlo z duroplastu s funkciou Soft-Close (Mikrolift). Duroplast je odolný proti poškriabaniu a v kombinácii s upevneniami z nehrdzavejcej ocele zabezpečuje sedadlo vysokú životnosť. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Maximálne kompletná dodávka vrátane všetkých potrebných upevňovacích prvkov, spojov, zvukovoizolačného tesnenia.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Závesné WC so sedadlom s pomalým zatváraním</PARAM_NAME>
+<VAL>1 × Flash CNA1901PSC</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Inštalačný rám</PARAM_NAME>
+<VAL>1 × Prime Fit II12709</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mechanické splachovacie tlačidlo</PARAM_NAME>
+<VAL>1 × II90138 · čierne</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>500 mm</VAL>
@@ -10764,7 +10677,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>390 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba WC misy</PARAM_NAME>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
@@ -10788,12 +10701,28 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba splachovacieho tlačidla</PARAM_NAME>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
 <VAL>ABS plast</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -10811,12 +10740,23 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <PRODUCTNAME>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, chrom Mechanické tlačidlo na splachovanie</PRODUCTNAME>
 <PRODUCT>Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, chrom Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-flash-tornado-rimless-with-microlift-seat-chrom-mechanical-flush-button/</URL>
-<PRICE_VAT>262</PRICE_VAT>
+<PRICE_VAT>355</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/7ed/t2ozg5q6rqxlok4vgqbvye8b9soy1dbq.png</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/69d/utiatydnm0gg1l7xmvz493vwy2zdwoik.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Flash tornado bezokrajové, so sedadlom Microlift, chrom Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, chrom mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Flash CNA1901PSC Bezokrajová, s sedadlom softclose. Zavesená toaleta Flash so splachovacou technológiou AquaSpin: Nový inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. V porovnaní s konvenčnými splachovacími systémami táto technológia zabezpečuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50%, minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu vody – pre väčší komfort a hygienu v každodennom živote. Súčasťou dodávky je odnímateľné sedadlo z duroplastu s funkciou Soft-Close (Mikrolift). Duroplast je odolný proti poškriabaniu a v kombinácii s upevneniami z nehrdzavejcej ocele zabezpečuje sedadlo vysokú životnosť. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Moderná závesná toaleta bez okraja – kompatibilná so všetkými bežnými inštalačnými systémami.Táto vysoko kvalitná toaleta bez okraja zaisťuje maximálnu hygienu, účinné splachovanie a mimoriadne jednoduché čistenie. Vďaka elegantnému dizajnu je táto závesná toaleta ideálna do moderných kúpeľní a kúpeľní pre hostí.Toaleta je plne kompatibilná s väčšinou bežných toaletných tyčí, ako aj so všetkými štandardnými skrytými a závesnými systémami splachovacích nádržiek od popredných značiek.Unikátna technológia splachovania – technológia splachovania AquaSpin – inovatívny systém, ktorý využíva rotujúci prúd vody pre najefektívnejšie čistenie toaletnej misy. Úspora vody až 50 %.Toaleta bez okraja – maximálna hygiena. Technológia bez okraja zabraňuje hromadeniu nečistôt a rastu baktérií. Otvorený splachovací golier zaisťuje dôkladné čistenie bez striekania]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Závesné WC so sedadlom s pomalým zatváraním</PARAM_NAME>
+<VAL>1 × Flash CNA1901PSC</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Inštalačný rám</PARAM_NAME>
+<VAL>1 × Prime Fit II12709</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mechanické splachovacie tlačidlo</PARAM_NAME>
+<VAL>1 × II90151 · chróm</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>500 mm</VAL>
@@ -10830,7 +10770,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>390 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba WC misy</PARAM_NAME>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
@@ -10854,12 +10794,84 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba splachovacieho tlačidla</PARAM_NAME>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
 <VAL>ABS plast</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27107</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Gem IIS90151.GA1700 Bezokrajové, so sedadlom microlift, chróm pneumatická splachovacie tlačidlo</PRODUCTNAME>
+<PRODUCT>Toaletný set s inštaláciou AM.PM Gem IIS90151.GA1700 Bezokrajové, so sedadlom microlift, chróm pneumatická splachovacie tlačidlo</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-gem-iis90151-ga1700-rimless-with-microlift-seat-chrome-pneumatic-flush-button/</URL>
+<PRICE_VAT>349</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/dd3/xvesz0fqd72wzptg6ncasd8oukkjdqck.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>345 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -10877,11 +10889,22 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <PRODUCTNAME>Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie</PRODUCTNAME>
 <PRODUCT>Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-gem-tornado-rimless-with-microlift-seat-black-mechanical-flush-button/</URL>
-<PRICE_VAT>211</PRICE_VAT>
+<PRICE_VAT>372</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/37d/qjbreonxjdj2yn6xv3qgrir4o55tsiep.png</IMGURL>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, čierna mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Gem CGA1901PSC Bezokrajová, s sedadlom softclose. Moderný dizajn a trendy, hranatá misa z vysoko kvalitnej keramiky AM.PM – navrhnutá interným dizajnérskym štúdiom AM.PM Design. Nový inovatívny splachovací systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. Technológia AquaSpin zabezpečuje dôkladnejšie zmáčanie povrchu misy ako konvenčné splachy a zároveň znižuje spotrebu vody až o 50%. Okrem toho minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu – pre väčší komfort a hygienu pri používaní. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Moderný dizajn a módna štvorcová misa vyrobená z vysoko kvalitnej keramiky AM.PM – navrhnutá interným dizajnérskym štúdiom AM.PM.Nový, inovatívny splachovací systém využíva rotujúci prúd vody na zabezpečenie najefektívnejšieho čistenia toaletnej misy. Technológia AquaSpin zaisťuje dôkladnejšie zmáčanie povrchu misy ako bežné splachovanie a zároveň znižuje spotrebu vody až o 50 %. Zároveň minimalizuje hluk splachovania a zabraňuje striekaniu – pre väčšie pohodlie a hygienu.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Závesné WC so sedadlom s pomalým zatváraním</PARAM_NAME>
+<VAL>1 × Gem CGA1901PSC</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Inštalačný rám</PARAM_NAME>
+<VAL>1 × Prime Fit II12709</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mechanické splachovacie tlačidlo</PARAM_NAME>
+<VAL>1 × II90138 · čierne</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>360 mm</VAL>
@@ -10895,7 +10918,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>345 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba WC misy</PARAM_NAME>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
@@ -10919,12 +10942,28 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba splachovacieho tlačidla</PARAM_NAME>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
 <VAL>ABS plast</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -10942,12 +10981,23 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <PRODUCTNAME>Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, chrom Mechanické tlačidlo na splachovanie</PRODUCTNAME>
 <PRODUCT>Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, chrom Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-gem-tornado-rimless-with-microlift-seat-chrom-mechanical-flush-button/</URL>
-<PRICE_VAT>208</PRICE_VAT>
+<PRICE_VAT>365</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/76e/5gzwcdpsgmd8elcc94nyrllu38ul0i6u.png</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/69d/utiatydnm0gg1l7xmvz493vwy2zdwoik.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, chrom Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, chrom mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Gem CGA1901PSC Bezokrajová, s sedadlom softclose. Moderný dizajn a trendy, hranatá misa z vysoko kvalitnej keramiky AM.PM – navrhnutá interným dizajnérskym štúdiom AM.PM Design. Nový inovatívny splachovací systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. Technológia AquaSpin zabezpečuje dôkladnejšie zmáčanie povrchu misy ako konvenčné splachy a zároveň znižuje spotrebu vody až o 50%. Okrem toho minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu – pre väčší komfort a hygienu pri používaní. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Moderný dizajn a módna štvorcová misa vyrobená z vysoko kvalitnej keramiky AM.PM – navrhnutá interným dizajnérskym štúdiom AM.PM.Nový, inovatívny splachovací systém využíva rotujúci prúd vody na zabezpečenie najefektívnejšieho čistenia toaletnej misy. Technológia AquaSpin zaisťuje dôkladnejšie zmáčanie povrchu misy ako bežné splachovanie a zároveň znižuje spotrebu vody až o 50 %. Zároveň minimalizuje hluk splachovania a zabraňuje striekaniu – pre väčšie pohodlie a hygienu.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Závesné WC so sedadlom s pomalým zatváraním</PARAM_NAME>
+<VAL>1 × Gem CGA1901PSC</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Inštalačný rám</PARAM_NAME>
+<VAL>1 × Prime Fit II12709</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mechanické splachovacie tlačidlo</PARAM_NAME>
+<VAL>1 × II90151 · chróm</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>360 mm</VAL>
@@ -10961,7 +11011,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>345 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba WC misy</PARAM_NAME>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
@@ -10985,12 +11035,28 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba splachovacieho tlačidla</PARAM_NAME>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
 <VAL>ABS plast</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -11002,28 +11068,91 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>31590</ITEM_ID>
+<ITEM_ID>27082</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCTNAME>
-<PRODUCT>Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-gem-tornado-rimless-with-microlift-seat-white-mechanical-flush-button/</URL>
-<PRICE_VAT>177</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/08b/j9wtv47y9g5raj0lmsww9hp3abvwym3t.png</IMGURL>
+<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Hit IIS70251.TA1700 bezokrajové, so sedadlom microlift, chróm mechanické tlačidlo na splachovanie</PRODUCTNAME>
+<PRODUCT>Toaletný set s inštaláciou AM.PM Hit IIS70251.TA1700 bezokrajové, so sedadlom microlift, chróm mechanické tlačidlo na splachovanie</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-hit-iis70251-ta1700-rimless-with-microlift-seat-chrome-mechanical-flush-button/</URL>
+<PRICE_VAT>289</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/970/b42uyd9jk2k2ygaiwx93cq1j32ircqcs.jpg</IMGURL>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Gem tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, biele mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Gem CGA1901PSC Bezokrajová, s sedadlom softclose. Moderný dizajn a trendy, hranatá misa z vysoko kvalitnej keramiky AM.PM – navrhnutá interným dizajnérskym štúdiom AM.PM Design. Nový inovatívny splachovací systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy. Technológia AquaSpin zabezpečuje dôkladnejšie zmáčanie povrchu misy ako konvenčné splachy a zároveň znižuje spotrebu vody až o 50%. Okrem toho minimalizuje hlučnosť splachovania a zabraňuje rozstrekovaniu – pre väčší komfort a hygienu pri používaní. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
+<PARAM_NAME>Výška</PARAM_NAME>
 <VAL>360 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>500 mm</VAL>
 </PARAM>
 <PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>365 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Glazovaný porcelán</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31056</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM Hit IIS90138.TA1700 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM Hit IIS90138.TA1700 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-hit-iis90138-ta1700-rimless-with-soft-close-seat-mechanical-flush-button-in-black/</URL>
+<PRICE_VAT>299</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/86c/570_570_0/fxtajddjivpc4ujfauanzkgaanb9g15s.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/bb9/570_570_0/d6awczx4s8jt4r79ol00y8hnq5wzaa4k.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/092/570_570_0/uh22gl7f8dyp8xrkmpdh4t1udu7wny93.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/581/570_570_0/dilg5piltf59r7rn2ror635yjckw0wkc.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/42f/570_570_0/2q6h70wwejao0cfe10pwr9twbppjupje.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/53a/570_570_0/x64apjlboqsc7z74c4axlsrt1dor5ias.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/719/570_570_0/u9e52rkqty7ci50w33c67pwzmk30tpfg.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/476/570_570_0/ctxeklcmbvk13xkclk3c0m6hk0jqcvan.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/aae/570_570_0/152y5z4dfz4by11x6y11fzx969vcrrvu.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>345 mm</VAL>
+<VAL>400 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>365 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
@@ -11031,7 +11160,111 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27110</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Hit IIS90151.TA1700 bezokrajové, so sedadlom microlift, chróm pneumatickésplachovacie tlačidlo</PRODUCTNAME>
+<PRODUCT>Toaletný set s inštaláciou AM.PM Hit IIS90151.TA1700 bezokrajové, so sedadlom microlift, chróm pneumatickésplachovacie tlačidlo</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-hit-iis90151-ta1700-rimless-with-microlift-seat-chrome-pneumatic-flush-button/</URL>
+<PRICE_VAT>414</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/cdb/rhl3jtm9a9irm940l3kyoei2ba2hwk56.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>365 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31061</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM Hit IIS90238.TA1700 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM Hit IIS90238.TA1700 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-hit-iis90238-ta1700-rimless-with-soft-close-seat-mechanical-flush-button-in-black/</URL>
+<PRICE_VAT>414</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/055/570_570_0/xtmm3rprlal0om0i24661g9o51b72n0c.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/fa4/570_570_0/rd2xzmvonphmhr12bi7ptq7m4in4jsh2.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/5f5/570_570_0/q5pvn94xsumeitkxl0az18kw0ie14xu1.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/f0f/570_570_0/rij5ob0p2oncpdcjjjyw4hazf1m5m0vn.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/02d/570_570_0/qp05ijf571ty9q6mapssd8zpogmq0y6k.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/53a/570_570_0/x64apjlboqsc7z74c4axlsrt1dor5ias.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/476/570_570_0/ctxeklcmbvk13xkclk3c0m6hk0jqcvan.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/2bf/570_570_0/3ivlskm3w8qj99d2v96n4q9bsoq7dzse.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/719/570_570_0/u9e52rkqty7ci50w33c67pwzmk30tpfg.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>400 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>365 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -11061,7 +11294,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/35d/570_570_0/wpkt7un3r1hr5wg4uetsgn9932zgfus7.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/3a2/570_570_0/89i1aw2smvaefubeim681fj9yjqh858b.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Detaily produktu\r\n\r\nSada IIS90251.LA1900 obsahuje závesnú toaletu (CLA1900PSC) s mechanizmom pomalého zatvárania, skrytý rám splachovacej nádržky (AM.PM II12709) a splachovacie tlačidlo (II90251). Táto kombinácia ponúka minimalistické a hygienické riešenie pre každú modernú kúpeľňu.\r\n\r\nToaletné sady sa dodávajú v dvoch samostatných baleniach.\r\n\r\nToaletné sedadlo nie je určené na použitie ako sedadlo; slúži len na zakrytie toaletnej misy.\r\nInformácie o tomto produkte\r\n\r\n• Podomietková splachovacia nádržka: Pre všetky toaletné misy, zvýšená odolnosť – rám toalety unesie až 400 kg. Ideálne pre malé kúpeľne alebo toalety pre hostí: Vďaka plytkej splachovacej nádržke – hĺbka 120 mm – šetrí miesto. Tichý napúšťací ventil – trieda II podľa európskej normy EN 14124. Zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojitý výpust a tesnenia prívodu vody. Pripojenie vody na zadnej strane, zhora.\r\n\r\n• Ovládacie tlačidlo: Ovládacie tlačidlo je vybavené dvoma režimami splachovania: 3 l a 6 l. Ovládacie tlačidlo je vyrobené z plastu. Rozmery: 240 x 160 mm. Kompatibilné iba so podomietkovými splachovacími nádržkami AM a PM.\r\n\r\n• Toaleta s inovatívnym systémom AquaSpin: Vírivý prúd vody zaisťuje obzvlášť účinné čistenie toaletnej misy – menej nečistôt, choroboplodných zárodkov a baktérií v oblasti toalety. Nová generácia splachovania AquaSpin – toalety bez okraja úplne bez plastu, 100 % bez plastu.\r\n\r\n• Rozsah dodávky: 1x Závesná toaleta Rimless (CLA1900PSC). Vrátane WC sedadla s pomalým zatváraním, 1x závesného rámu II12709, 1x dvojitého splachovacieho tlačidla II90251, 1x návodu na obsluhu (nemčina, angličtina). WC sety sa dodávajú v 2 samostatných baleniach.\r\nTechnické detaily\r\n\r\nMateriál: Porcelán, keramika, nehrdzavejúca oceľ, plast\r\n\r\nFarba: Biela, chróm\r\n\r\nZáruka: 5 rokov\r\n\r\nVýška: 370 mm\r\n\r\nŠírka: 370 mm\r\n\r\nHĺbka: 485 mm\r\n\r\nHrubá hmotnosť: 23,0 kg]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>370 mm</VAL>
@@ -11100,17 +11333,61 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>31059</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM PrimeFit IIS90238.GA1700 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM PrimeFit IIS90238.GA1700 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-primefit-iis90238-ga1700-rimless-with-soft-close-seat-mechanical-flush-button-in-black/</URL>
+<PRICE_VAT>497</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/23c/570_570_0/z03ebyid6h569crizyes4nn9giyh81j2.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/491/570_570_0/azbj1q0h1m0x798siib3hmk305yzd1yk.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/54a/570_570_0/v3y95eej1ldw5k117ebpj0lbzavitydg.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/3d1/570_570_0/fbwzohhsjtp7z3b2fdy85n67tft6ul1m.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/717/570_570_0/5cnw35ttr7t9av7zcthsj68ljqvcxj1c.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/b1b/570_570_0/bgsll7oqmvad9ek6415iidc3j3bwd0qr.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/746/570_570_0/1ad6sneqgujvbu879xqxlqcyndpz2q5h.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/b0e/570_570_0/tgknz1xlov5y4da7felvv8egjkd904e8.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/b84/570_570_0/ag2g2rkl2irfyb3u1ismbto3bugs0liw.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/6f5/570_570_0/7jqiwgiz5xed4up0m5l740xjopuk88wq.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>31585</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
 <PRODUCTNAME>Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie</PRODUCTNAME>
 <PRODUCT>Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-spirit-v2-0-tornado-rimless-with-microlift-seat-black-mechanical-flush-button/</URL>
-<PRICE_VAT>290</PRICE_VAT>
+<PRICE_VAT>392</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/941/wnokbh7st9sxhg0hots4sc295ua1hudq.png</IMGURL>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, čierna Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, čierna mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Spirit V2.0 Bezokrajová, s sedadlom softclose. Precízne geometrické dizajnérstvo – absolútne rovné plochy a bezchybne ostré hrany. Dizajn tejto toalety bol ocenený renomovanými cenami iF Design Award a Good Design Award. Teraz dostupná aj v matnej čiernej. Po prvýkrát v cenovo dostupnom segmente: unikátna technológia Twin Side – čierne toalety s dvoma typmi povrchu: matný vonkajší, lesklý vnútorný. Nová splachovacia technológia AquaSpin využíva vírivý prúd vody pre najúčinnejšie čistenie toaletnej misy. Táto technológia zabezpečuje dôkladnejšie spláchnutie ako konvenčné systémy a pri tom šetrí až 50% vody. Kompaktné dizajnérské riešenie: S odstupom 49 cm sa dokonale hodí do kúpeľní akejkoľvek veľkosti. Úplne skryté upevňovacie prvky a skrytý odpad zaisťujú esteticky čistý dizajn a uľahčujú čistenie keramiky. V dodávanom sete je rýchloodnímateľné sedadlo z duroplastu s funkciou Soft-Close. Po prvýkrát na trhu: sedadlo je kompletne vyrobené v hmote z matného čierneho duroplastu – bez povrchovej úpravy. Moderný, tenký dizajn s jedným tlačidlom na rýchle uvoľnenie. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Jeho precízny geometrický dizajn – s dokonale rovnými povrchmi a ostrými hranami – bol ocenený prestížnymi cenami iF Design Award a Good Design Award.Nový, inovatívny splachovací systém využíva rotujúci prúd vody na zabezpečenie najefektívnejšieho čistenia toaletnej misy. Technológia AquaSpin zaisťuje dôkladnejšie zmáčanie povrchu misy ako bežné splachovanie a zároveň znižuje spotrebu vody až o 50 %. Minimalizuje tiež hluk splachovania a zabraňuje striekaniu – pre väčšie pohodlie a hygienu.Vďaka kompaktnému dizajnu a hĺbke iba 49 cm sa táto toaleta perfektne hodí do kúpeľní všetkých veľkostí. Úplne skryté upevnenie a skrytý odtok poskytujú čistý, minimalistický vzhľad a výrazne zjednodušujú čistenie.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Závesné WC so sedadlom s pomalým zatváraním</PARAM_NAME>
+<VAL>1 × Spirit V2.0 CSB190P0SC</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Inštalačný rám</PARAM_NAME>
+<VAL>1 × Prime Fit II12709</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mechanické splachovacie tlačidlo</PARAM_NAME>
+<VAL>1 × II90138 · čierne</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>365 mm</VAL>
@@ -11124,12 +11401,28 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>350 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba WC misy</PARAM_NAME>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
@@ -11148,7 +11441,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba splachovacieho tlačidla</PARAM_NAME>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
@@ -11171,12 +11464,23 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <PRODUCTNAME>Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, chróm Mechanické tlačidlo na splachovanie</PRODUCTNAME>
 <PRODUCT>Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, chróm Mechanické tlačidlo na splachovanie</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-spirit-v2-0-tornado-rimless-with-microlift-seat-chrom-mechanical-flush-button/</URL>
-<PRICE_VAT>287</PRICE_VAT>
+<PRICE_VAT>385</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/f99/u20608ay1w3sqe6yiib8hgfa3i30tuiy.png</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/69d/utiatydnm0gg1l7xmvz493vwy2zdwoik.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, chróm Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, chróm mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Spirit V2.0 CSB190P0SC Bezokrajová, s sedadlom softclose. Precízne geometrické dizajnérstvo – absolútne rovné plochy a bezchybne ostré hrany. Dizajn tejto toalety bol ocenený renomovanými cenami iF Design Award a Good Design Award. Teraz dostupná aj v matnej čiernej. Po prvýkrát v cenovo dostupnom segmente: unikátna technológia Twin Side – čierne toalety s dvoma typmi povrchu: matný vonkajší, lesklý vnútorný. Nová splachovacia technológia AquaSpin využíva vírivý prúd vody pre najúčinnejšie čistenie toaletnej misy. Táto technológia zabezpečuje dôkladnejšie spláchnutie ako konvenčné systémy a pri tom šetrí až 50% vody. Kompaktné dizajnérské riešenie: S odstupom 49 cm sa dokonale hodí do kúpeľní akejkoľvek veľkosti. Úplne skryté upevňovacie prvky a skrytý odpad zaisťujú esteticky čistý dizajn a uľahčujú čistenie keramiky. V dodávanom sete je rýchloodnímateľné sedadlo z duroplastu s funkciou Soft-Close. Po prvýkrát na trhu: sedadlo je kompletne vyrobené v hmote z matného čierneho duroplastu – bez povrchovej úpravy. Moderný, tenký dizajn s jedným tlačidlom na rýchle uvoľnenie. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Jeho precízny geometrický dizajn – s dokonale rovnými povrchmi a ostrými hranami – bol ocenený prestížnymi cenami iF Design Award a Good Design Award.Nový, inovatívny splachovací systém využíva rotujúci prúd vody na zabezpečenie najefektívnejšieho čistenia toaletnej misy. Technológia AquaSpin zaisťuje dôkladnejšie zmáčanie povrchu misy ako bežné splachovanie a zároveň znižuje spotrebu vody až o 50 %. Minimalizuje tiež hluk splachovania a zabraňuje striekaniu – pre väčšie pohodlie a hygienu.Vďaka kompaktnému dizajnu a hĺbke iba 49 cm sa táto toaleta perfektne hodí do kúpeľní všetkých veľkostí. Úplne skryté upevnenie a skrytý odtok poskytujú čistý, minimalistický vzhľad a výrazne zjednodušujú čistenie.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Závesné WC so sedadlom s pomalým zatváraním</PARAM_NAME>
+<VAL>1 × Spirit V2.0 CSB190P0SC</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Inštalačný rám</PARAM_NAME>
+<VAL>1 × Prime Fit II12709</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mechanické splachovacie tlačidlo</PARAM_NAME>
+<VAL>1 × II90151 · chróm</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
 <VAL>365 mm</VAL>
@@ -11190,7 +11494,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>350 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba WC misy</PARAM_NAME>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
@@ -11214,12 +11518,28 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <VAL>2 roky</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
+<PARAM_NAME>Farba splachovacieho tlačidla</PARAM_NAME>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
 <VAL>ABS plast</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -11231,28 +11551,84 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>31584</ITEM_ID>
+<ITEM_ID>31058</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaletný set s inštaláciou AM.PM Spirit V2.0 aquaspin/tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCTNAME>
-<PRODUCT>Toaletný set s inštaláciou AM.PM Spirit V2.0 aquaspin/tornado bezokrajové, so sedadlom Microlift, biela Mechanické tlačidlo na splachovanie</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-spirit-v2-0-tornado-rimless-with-microlift-seat-white-mechanical-flush-button/</URL>
-<PRICE_VAT>256</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/f2d/sab3u01rbqaynngimnlywefrc84lvpg2.png</IMGURL>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM X-Joy S IIS90138.XB1700MB Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM X-Joy S IIS90138.XB1700MB Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90138-xb1700mb-rimless-with-soft-close-seat-mechanical-flush-button-in-black/</URL>
+<PRICE_VAT>473</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/963/570_570_0/ck5ojcwyd1aaafgpbos3vprgqu0b5f8a.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/b99/570_570_0/1hot6jtr6zxbj9tnaz6f42qcw2zay6br.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/030/570_570_0/onsxkyeixht1oy443v0v0x96tujnjsu6.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/a0d/570_570_0/g5ypmtg2bwxlpxmcn9kh1tiji0jz355c.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/3b2/570_570_0/yowrl74t4lshq0jhk8pg9gv0poo5yb32.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/d47/570_570_0/hwc352azwd5j0pndo9b0irh3i76wu3e8.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/2e8/570_570_0/j7gogr35jyv13a0423tt6s40ca6m3og7.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/77f/570_570_0/mqbrxdfs4tgl669ia9d61te7yit3eihg.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/ef6/570_570_0/rcxg29nla0dsv8kzmjhqxoxf0jwb20ji.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/d40/570_570_0/whwb1v26prp073s24caayib8hjfflefg.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Toaletný set s inštaláciou AM.PM Spirit V2.0 tornado bezokrajové, so sedadlom Microlift, biele Mechanické tlačidlo na splachovanie Súprava:: inštalácia AM.PM II12709 Prime Fit, biele mechanické splachovacie tlačidlo, stenná toaleta tornado AM.PM Spirit V2.0 Bezokrajová, s sedadlom softclose. Precízne geometrické dizajnérstvo – absolútne rovné plochy a bezchybne ostré hrany. Dizajn tejto toalety bol ocenený renomovanými cenami iF Design Award a Good Design Award. Teraz dostupná aj v matnej čiernej. Po prvýkrát v cenovo dostupnom segmente: unikátna technológia Twin Side – čierne toalety s dvoma typmi povrchu: matný vonkajší, lesklý vnútorný. Nová splachovacia technológia AquaSpin využíva vírivý prúd vody pre najúčinnejšie čistenie toaletnej misy. Táto technológia zabezpečuje dôkladnejšie spláchnutie ako konvenčné systémy a pri tom šetrí až 50% vody. Kompaktné dizajnérské riešenie: S odstupom 49 cm sa dokonale hodí do kúpeľní akejkoľvek veľkosti. Úplne skryté upevňovacie prvky a skrytý odpad zaisťujú esteticky čistý dizajn a uľahčujú čistenie keramiky. V dodávanom sete je rýchloodnímateľné sedadlo z duroplastu s funkciou Soft-Close. Po prvýkrát na trhu: sedadlo je kompletne vyrobené v hmote z matného čierneho duroplastu – bez povrchovej úpravy. Moderný, tenký dizajn s jedným tlačidlom na rýchle uvoľnenie. Kompletná inštalačná sada pre závesnú toaletu vrátane všetkých potrebných spojovacích prvkov, potrubí a zvukovoizolačného tesnenia. Úspora miesta vďaka úzkej nádržke s hĺbkou 120 mm. Tichý prívodný ventil triedy II podľa európskej normy EN 14124. Nosnosť do 400 kg. Vhodné pre toalety všetkých veľkostí. Vysoká pevnosť a odolnosť. Medzi vlastnosti patrí zvýšená hrúbka profilu, zosilnená prívodná hadica vody, dvojité splachovanie a tesnenie prívodu vody. Vrátane mechanického obojsmerného kľúča z ABS s lesklou chrómovou povrchovou úpravou. Pripojenie vody vzadu, hore.
-Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúpeľni;	funkcia mikrozdvihu dokáže plynulo a ticho spustiť sedadlo, čím sa zabráni nárazom materiálov a zníži sa opotrebovanie spojovacích prvkov.;	kovanie sedadla je vyrobené z nehrdzavejúcej ocele;	spoľahlivý mechanizmus tlmeného zatvárania je navrhnutý pre 100 000 zatvorení.;	Účinné odstraňovanie nečistôt (tornádo) - voda je privádzaná pod uhlom cez dve alebo tri trysky, čím sa vytvára silný kruhový prúd, ktorý naraz zmyje všetko z povrchu;	znesie zaťaženie až 400 kg.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>485 mm</VAL>
-</PARAM>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>350 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>345 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31080</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM X-Joy S IIS90138.XB1701 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM X-Joy S IIS90138.XB1701 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90138-xb1701-rimless-with-soft-close-seat-mechanical-flush-button-in-black/</URL>
+<PRICE_VAT>355</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/419/570_570_0/pmz11puukapmzbjv65hmt3fej4qjo6d2.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/79d/570_570_0/b8lp3txxi4asbyssldeiv5etporiixa0.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/af1/570_570_0/t6o6d04hiis96n025zne4qz7150ejiu3.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/ec9/570_570_0/5x4m7tfhqhbymdhvr0pqtper0290ygxk.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/254/570_570_0/610z16xl6ului0dvgl9hqiozojewy0rd.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/092/570_570_0/uh22gl7f8dyp8xrkmpdh4t1udu7wny93.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/615/570_570_0/p26z8esqrdekjjhrolaykr7owzbwgwnx.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/5e1/570_570_0/nz7t7dh01y03q2j1x4niqvun9dw2pd0o.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/aae/570_570_0/152y5z4dfz4by11x6y11fzx969vcrrvu.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>320 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>490 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
@@ -11260,7 +11636,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -11272,29 +11648,219 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>26623</ITEM_ID>
-<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
-<EAN>4051343071796</EAN>
+<ITEM_ID>31083</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Háčik na uteráky AM.PM Inspire 2.0 AIB35900 chróm</PRODUCTNAME>
-<PRODUCT>Háčik na uteráky AM.PM Inspire 2.0 AIB35900 chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-inspire-2-0-aib35900-chrome/</URL>
-<PRICE_VAT>26</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/f11/knci42d09wg521w6wn1bzgpdyn5q8o4n.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5bd/gocodpa57nqzamcqy6d0lsgz4pe15q4c.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM X-Joy S IIS90151.LA1900 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Chrome</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM X-Joy S IIS90151.LA1900 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Chrome</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90151-la1900-rimless-with-soft-close-seat-mechanical-flush-button-in-chrome/</URL>
+<PRICE_VAT>330</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/436/570_570_0/66k5xlqmoplgsrugg4so6w9ajst0deed.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/d82/570_570_0/vzbfchhk7vkfrlhhb5ciumbfzpah108g.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/cd3/570_570_0/5aecv3e1xb4wh60gdzirgntcn7frvlwf.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/261/570_570_0/ipnohm7k1vtvfxs7fdke2t0v4m3yjlpb.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/615/570_570_0/p26z8esqrdekjjhrolaykr7owzbwgwnx.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/697/570_570_0/v5atye3ig94ae3ed6ymc6w3qred8uirk.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/9d2/570_570_0/nz2vcck6oz483byi1r3i85dtx2o2jhjk.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/e5e/570_570_0/q9bkwub030us0s391n0o1vs1sfassc0d.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/b8d/570_570_0/75r9uxbmt3jgto5kyrdejmjk38lts4md.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[AIB35900 Inspire V2.0 Sada háčikov na uteráky• Jednoduchá, čistá nástenná montáž pomocou vŕtačky – spoľahlivé a bezpečné upevnenie na dlhý čas.• Odolnosť voči hrdzi: Vešiak na uteráky do kúpeľne a skrutky sú vyrobené z vysoko kvalitnej nehrdzavejúcej ocele, kovová konštrukcia zaisťuje kvalitu, dlhovekosť a trvanlivosť. Ideálne vhodný do vlhkých miest, ako je kúpeľňa, sprcha alebo kuchyňa.• Použiteľný na mnohých povrchoch: Vhodný na dlaždice, kov, prírodný kameň, mramor, sklo, drevo.• Skvelá príležitosť zakúpiť ďalšie kúpeľňové doplnky z tejto kolekcie a vytvoriť dokonalé riešenia zariadenia v jednotnom štýle.• Záruka: 5 rokov.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
-<VAL>58 mm</VAL>
+<VAL>370 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Hĺbka</PARAM_NAME>
-<VAL>30 mm</VAL>
+<VAL>485 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Šírka</PARAM_NAME>
-<VAL>290 mm</VAL>
+<VAL>370 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31079</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM X-Joy S IIS90151.XB1701 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Chrome</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM X-Joy S IIS90151.XB1701 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Chrome</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90151-xb1701-rimless-with-soft-close-seat-mechanical-flush-button-in-chrome/</URL>
+<PRICE_VAT>295</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/d81/570_570_0/qzqwdljtv6pf3tc4o3xorq73plg2wqpv.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/83d/570_570_0/fverkog8on5cb7afazkwy2bnl4q5z822.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/1fa/570_570_0/00gkk2n3eszc8ymcd217nrg5cpm4h2uk.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/e36/570_570_0/lkpzdi2uqbu809psa2tdwc13yk9mj720.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/bb4/570_570_0/h5h9zlgjt68b3iavcgsfopblx8javyz8.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/9c9/570_570_0/v1xrx8ld9ufs38g3742cpbq83hw0631j.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/5e1/570_570_0/nz7t7dh01y03q2j1x4niqvun9dw2pd0o.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/615/570_570_0/p26z8esqrdekjjhrolaykr7owzbwgwnx.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/55d/570_570_0/b2fiyr8extra08wbyljj2ip62zukv9bc.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>320 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>490 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31081</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Kompletné WC súpravy</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Sada toalety s inštaláciou AM.PM X-Joy S IIS90238.XB1701 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCTNAME>
+<PRODUCT>Sada toalety s inštaláciou AM.PM X-Joy S IIS90238.XB1701 Bezokrajová, s sedadlom Softclose, mechanické splachovacie tlačidlo v farbe Čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90238-xb1701-rimless-with-soft-close-seat-mechanical-flush-button-in-black/</URL>
+<PRICE_VAT>355</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/d9e/570_570_0/y8q9ps4o77gheax5pb3403xwnzu51zpb.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/235/570_570_0/y1eb7qf77ba9cvy8sb93yiihrkxr55cy.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/3e7/570_570_0/6jpoo1xf4oe7r5pehzkr5q54727kr49k.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/83f/570_570_0/812x02c7j0mfq9aqhc2cljdj4fivm92f.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/e7a/570_570_0/hawudsqj5df415ut3bzpidjw88ok8isf.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/5f5/570_570_0/q5pvn94xsumeitkxl0az18kw0ie14xu1.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/5e1/570_570_0/nz7t7dh01y03q2j1x4niqvun9dw2pd0o.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/615/570_570_0/p26z8esqrdekjjhrolaykr7owzbwgwnx.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/2bf/570_570_0/3ivlskm3w8qj99d2v96n4q9bsoq7dzse.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>320 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>490 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>26589</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Háčik na uteráky AM.PM Func A8F35522 čierny</PRODUCTNAME>
+<PRODUCT>Háčik na uteráky AM.PM Func A8F35522 čierny</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-func-a8f35522-black/</URL>
+<PRICE_VAT>9</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/426/shqelkaeekmwj2ngrz5f1z12vxdcn2v0.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>55 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>24 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>19 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Zliatina kovu</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>1 v rade</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>26592</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Háčik na uteráky AM.PM Func A8F35900 chróm</PRODUCTNAME>
+<PRODUCT>Háčik na uteráky AM.PM Func A8F35900 chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-func-a8f35900-chrome/</URL>
+<PRICE_VAT>46</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/3c7/89jhuge9ca45o7aawm331bpcecyax2x7.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>55 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>24 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>250 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Záruka</PARAM_NAME>
@@ -11322,6 +11888,237 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>26604</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Háčik na uteráky AM.PM Gem AGA35622 dvojitý. Čierny</PRODUCTNAME>
+<PRODUCT>Háčik na uteráky AM.PM Gem AGA35622 dvojitý. Čierny</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-gem-aga35622-double-black/</URL>
+<PRICE_VAT>16</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/405/c71ggcc2msfcbfa5nox5lhr2ixdj1snk.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/38e/9nqauiunr9okn59shsaqppv917evipqx.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[• Jednoduchá a čistá montáž na stenu pomocou vŕtačky – Spoľahlivé a bezpečné upevnenie pre dlhodobé používanie• Odolnosť voči hrdzi: Držiak na uteráky a skrutky do kúpeľne sú vyrobené z vysoko kvalitnej nehrdzavejúcej ocele. Kovová konštrukcia zaisťuje kvalitu, odolnosť a dlhú životnosť, vďaka čomu je ideálny do vlhkých priestorov, ako sú kúpeľne, sprchy a kuchyne.• Kompatibilné s mnohými povrchmi: Vhodné na dlaždice, kov, prírodný kameň, mramor, sklo a drevo• Skvelá príležitosť zakúpiť si ďalšie kúpeľňové doplnky z tejto kolekcie a vytvoriť si dokonalé, koordinované riešenie pre kúpeľňu• Záruka: 5 rokov]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>50 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>39 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>75 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Kovová zliatina</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>1 v rade</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>26620</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Háčik na uteráky AM.PM Inspire 2.0 AIB35622 dvojitý, čierny</PRODUCTNAME>
+<PRODUCT>Háčik na uteráky AM.PM Inspire 2.0 AIB35622 dvojitý, čierny</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-inspire-2-0-aib35622-double-black/</URL>
+<PRICE_VAT>21</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/684/eyayjrm838vazro17yxn39zl1yaqzu8e.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[• Jednoduchá a čistá montáž na stenu pomocou vŕtačky – Spoľahlivé a bezpečné upevnenie pre dlhodobé používanie• Odolnosť voči hrdzi: Držiak na uteráky a skrutky do kúpeľne sú vyrobené z vysoko kvalitnej nehrdzavejúcej ocele. Kovová konštrukcia zaisťuje kvalitu, odolnosť a dlhú životnosť, vďaka čomu je ideálny do vlhkých priestorov, ako sú kúpeľne, sprchy a kuchyne.• Kompatibilné s mnohými povrchmi: Vhodné na dlaždice, kov, prírodný kameň, mramor, sklo a drevo• Skvelá príležitosť zakúpiť si ďalšie kúpeľňové doplnky z tejto kolekcie a vytvoriť si dokonalé, koordinované riešenie pre kúpeľňu• Záruka: 5 rokov]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>58 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>30 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Kovová zliatina</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>2 v rade</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>26623</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
+<EAN>4051343071796</EAN>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Háčik na uteráky AM.PM Inspire 2.0 AIB35900 chróm</PRODUCTNAME>
+<PRODUCT>Háčik na uteráky AM.PM Inspire 2.0 AIB35900 chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/towel-hook-am-pm-inspire-2-0-aib35900-chrome/</URL>
+<PRICE_VAT>26</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/f11/knci42d09wg521w6wn1bzgpdyn5q8o4n.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5bd/gocodpa57nqzamcqy6d0lsgz4pe15q4c.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[• Jednoduchá a čistá montáž na stenu pomocou vŕtačky – Spoľahlivé a bezpečné upevnenie pre dlhodobé používanie• Odolnosť voči hrdzi: Držiak na uteráky a skrutky do kúpeľne sú vyrobené z vysoko kvalitnej nehrdzavejúcej ocele. Kovová konštrukcia zaisťuje kvalitu, odolnosť a dlhú životnosť, vďaka čomu je ideálny do vlhkých priestorov, ako sú kúpeľne, sprchy a kuchyne.• Kompatibilné s mnohými povrchmi: Vhodné na dlaždice, kov, prírodný kameň, mramor, sklo a drevo• Skvelá príležitosť zakúpiť si ďalšie kúpeľňové doplnky z tejto kolekcie a vytvoriť si dokonalé, koordinované riešenie pre kúpeľňu• Záruka: 5 rokov]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>58 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>30 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>290 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Kovová zliatina</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>4 v rade</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>26625</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Bytové doplnky|Kúpeľňové doplnky|Držiaky na uteráky</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Vešiak na uteráky AM.PM Func A8F346400 chróm</PRODUCTNAME>
+<PRODUCT>Vešiak na uteráky AM.PM Func A8F346400 chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/towel-rail-am-pm-func-a8f346400-chrome/</URL>
+<PRICE_VAT>31</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/9d8/06qwzyjwjmr3ibk7566fqxug6s457xtx.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>15 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>69 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>600 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Zliatina kovu</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Tyč</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>29802</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM Spike FPA92022 vysoká, čierna</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM Spike FPA92022 vysoká, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/um-vadlov-bat-ria-am-pm-spike-fpa92022-vysok-ierna/</URL>
+<PRICE_VAT>68</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/23c/ccxibjwyocj1absx99kry7yscwku4fhw.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>287 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>207 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>53 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>40923</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Nábytok|Kúpeľňový nábytok</CATEGORYTEXT>
 <EAN>4051343128858</EAN>
@@ -11333,10 +12130,7 @@ Výhody a vlastnosti:	funkcia proti striekajúcej vode zaisťuje čistotu v kúp
 <IMGURL>https://ampm-store.com/upload/iblock/db1/objw19ak8kmf75aanlvvwkqjkiglv8g0.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a03/k23r1u8axz9ely0w0dfitd1a0azae4r4.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[The Flash collection leaves a lasting impression from the very first moment. Clean, minimalist lines, combined with incredible functionality and flexibility designed for everyday use. The result? A bright flash of a collection that overshadows anything else at this market positioning. Design by Brandis, Germany and DanelonMeroni, UK
-Introducing the bathroom wall-mounted Bathroom cabinet with sink. Unrivaled design: clean lines, distinct shapes combined with usability. Two extra large drawers with a convenient internal storage system. Even more space and perfect organization. Internal anti-slip surface. Special cutout for siphon outlet. Vanity unit made from durable materials.
-Ready-to-install set. The vanity unit comes complete with a matching washbasin from the same collection. Unique ergonomic form of washbasin is created to prevent splashing. Maximum hygiene and extra white color are done thanks to highly qualitative material sanitary porcelain. Absolutely perfect geometric design with strict lines and soft shadows. Only a few brands in the world are capable of working at this level of complexity. 
-Wide range of compact and standard sizes: 60, 80, 100 cm]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Skrinka pod umývadlo AM.PM s umývadlom MNA-FHX1002WGSP-WCC1002WG je nástenná kúpeľňová súprava s nominálnou šírkou 100 cm a lesklou bielou povrchovou úpravou. Nástenná inštalácia udržiava podlahu čistú a uľahčuje čistenie okolo umývadla.Dve priestranné zásuvky ponúkajú dostatok miesta na uteráky, kozmetiku a ďalšie kúpeľňové potreby. Mechanizmus tlmeného zatvárania zaisťuje tiché a plynulé zatváranie zásuvky. Protišmykový vnútro pomáha udržiavať kozmetiku a uteráky usporiadané. Vyrezaný otvor pre sifón uľahčuje vedenie potrubia v skrinke.Skrinka je vyrobená z MDF a drevotriesky. Zladené umývadlo z glazovaného sanitárneho porcelánu sa vyznačuje ľahko čistiteľným povrchom a odolným voči striekajúcej vode. Skrinka sa dodáva v plochom balení pre svojpomocnú montáž. Záruka výrobcu je 2 roky.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>616 mm</VAL>
@@ -11378,24 +12172,7 @@ Wide range of compact and standard sizes: 60, 80, 100 cm]]></DESCRIPTION>
 <IMGURL>https://ampm-store.com/upload/iblock/f8b/pg2gtrc1yl4waru09mx1zm0vhei0z4fj.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/041/ohw3go10p7im1f27eq9pt3myzso28gk3.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Detaily produktu
-Závesná toaleta Flash s technológiou splachovania AquaSpin: Tento nový, inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie toaletnej misy.
-V porovnaní s bežnými splachovacími systémami táto technológia zaisťuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50 %, minimalizuje hluk splachovania a zabraňuje striekaniu – pre väčšie pohodlie a hygienu v každodennom živote.
-Súčasťou balenia je odnímateľné duroplastové sedadlo s funkciou tlmeného zatvárania (mikrolift). Duroplast je odolný voči poškriabaniu a v kombinácii s nerezovými úchytmi zaisťuje sedadlo dlhú životnosť.
-Informácie o tomto produkte
-• Bezokrajová toaleta: Bezokrajová toaleta pre menej nečistôt, choroboplodných zárodkov a baktérií a pre rýchle a jednoduché čistenie.
-• Technológia splachovania AquaSpin – inovatívny systém, ktorý využíva vírivý prúd vody pre najefektívnejšie čistenie misy. Úspora vody až 50 %.
-• Dizajn a inštalácia: Úplne skryté pripojenia a plochý výpust zabezpečujú elegantný dizajn a jednoduché čistenie.
-• Sedadlo toalety je vyrobené z vysoko kvalitného sanitárneho plastu a má automatický zatvárací mechanizmus.
-• Rozsah dodávky: 1x Závesná toaleta AM.PM CNA1901PMBSC Flash vrátane sedadla s pomalým zatváraním, 1x návod na inštaláciu
-Technické detaily
-Materiál: Porcelán, Keramika
-Farba: Čierna
-Záruka: 5 rokov
-Výška: 390 mm
-Šírka: 360 mm
-Hĺbka: 500 mm
-Hrubá hmotnosť: 23,0 kg]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Závesná toaleta Flash s technológiou splachovania AquaSpin: Tento nový, inovatívny systém využíva vírivý prúd vody pre najefektívnejšie čistenie misy toalety.V porovnaní s bežnými splachovacími systémami táto technológia zaisťuje dôkladnejšie zmáčanie povrchu misy, znižuje spotrebu vody až o 50 %, minimalizuje hluk splachovania a zabraňuje striekaniu – pre väčšie pohodlie a hygienu v každodennom živote.Súčasťou balenia je odnímateľné duroplastové sedadlo s funkciou tlmeného zatvárania (mikrolift). Duroplast je odolný voči poškriabaniu a v kombinácii s nerezovými úchytmi zaisťuje sedadlo dlhú životnosť.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>500 mm</VAL>
@@ -11446,35 +12223,75 @@ Hrubá hmotnosť: 23,0 kg]]></DESCRIPTION>
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>27086</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Závesné WC AM.PM Func CFA1700MBSC bezokrajové, so sedadlom Microlift, čierne</PRODUCTNAME>
+<PRODUCT>Závesné WC AM.PM Func CFA1700MBSC bezokrajové, so sedadlom Microlift, čierne</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-func-cfa1700mbsc-rimless-with-microlift-seat-black/</URL>
+<PRICE_VAT>341</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/16a/h430dgxoar89304ugab8brndz3qwmm63.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b7b/6f8jitw1figv80k2lx2szgmcteifhoup.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Súčasný kužeľovitý tvar toaletnej misy dopĺňa klasický aj moderný interiér. FlashClean je nová generácia bezokrajových toaliet vyrobených bez použitia plastu: 100 % hygiena, 0 % striekanie vody. Samostatne sa dodáva toaletné sedadlo s rýchloupínacím duroplastovým sedadlom s funkciou mikrozdvíhania.Toaletné sedadlo je vyrobené z duroplastu odolného voči poškriabaniu, ktorý v kombinácii s oceľovými podperami zaisťuje dlhú životnosť. Mechanizmus pomalého zatvárania, navrhnutý na 100 000 použití, a rýchloupínacie sedadlo zabezpečujú pohodlie a jednoduché používanie sedadla aj keramickej toaletnej misy.Toaletné sedadlo nie je určené na použitie ako toaletné sedadlo; slúži len ako kryt toaletnej misy.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>340 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>490 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Závesné</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>32110</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
 <EAN>4051343140348</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
 <PRODUCTNAME>Závesné WC AM.PM Func CFA1902PSC Tornado bezokrajové, so sedadlom Microlift, biela</PRODUCTNAME>
 <PRODUCT>Závesné WC AM.PM Func CFA1902PSC Tornado bezokrajové, so sedadlom Microlift, biela</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-func-CFA1902PSC-tornado-rimless-with-microlift-seat-white/</URL>
+<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-func-cfa1902psc-tornado-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>272</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1d3/8gf95vyn1wvhw31r2h09mosehz4bzyw1.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/944/w2zlp232x7xctz754msd2rqkmr4jppy3.jpg</IMGURL_ALTERNATIVE>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Detaily produktu
-Závesná toaleta Func s technológiou splachovania AquaSpin. Tento inovatívny systém využíva vírivý prúd vody na zabezpečenie najefektívnejšieho čistenia toaletnej misy.
-Táto technológia poskytuje dôkladnejšie spláchnutie ako bežné splachovacie systémy a šetrí až 50 % vody. Znižuje tiež hluk splachovania a zabraňuje striekaniu, čím zvyšuje pohodlie a hygienu.
-Súčasťou balenia je duroplastové sedadlo s mechanizmom pomalého zatvárania. Duroplast odolný voči poškriabaniu v kombinácii s úchytkami z nehrdzavejúcej ocele zaisťuje dlhú životnosť a vysokú spoľahlivosť.
-O tomto produkte
-• Bezokrajová toaleta: Bezokrajová toaleta znamená menej nečistôt, choroboplodných zárodkov a baktérií, ako aj rýchle a jednoduché čistenie.
-• Technológia splachovania AquaSpin – inovatívny systém, ktorý využíva rotujúci prúd vody na najefektívnejšie čistenie toaletnej misy. Úspora vody až 50 %.
-• Dizajn a inštalácia: Plne skryté pripojenia a plochý odtok zabezpečujú elegantný vzhľad a jednoduché čistenie.
-• WC sedadlo je vyrobené z vysoko kvalitného, ​​hygienického plastu a je vybavené mechanizmom pomalého zatvárania.
-• Rozsah dodávky: 1 x závesná toaleta AM.PM CFA1902PSC Func vrátane WC sedadla s pomalým zatváraním, 1 x návod na obsluhu.
-Technické špecifikácie
-Materiál: Porcelán, Keramika
-Farba: Biela
-Záruka: 5 rokov
-Výška: 360 mm
-Šírka: 355 mm
-Hĺbka: 490 mm
-Celková hmotnosť: 25,0 kg]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Závesná toaleta Func je vybavená technológiou splachovania AquaSpin. Tento inovatívny systém využíva vírivý prúd vody na zabezpečenie čo najefektívnejšieho čistenia toaletnej misy.Táto technológia poskytuje dôkladnejšie splachovanie ako bežné splachovacie systémy a šetrí až 50 % vody. Znižuje tiež hluk splachovania a zabraňuje striekaniu, čím zvyšuje pohodlie a hygienu.Súčasťou balenia je duroplastové sedadlo s mechanizmom pomalého zatvárania. Duroplast odolný voči poškriabaniu v kombinácii s úchytkami z nehrdzavejúcej ocele zaisťuje dlhú životnosť a vysokú spoľahlivosť.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>360 mm</VAL>
@@ -11514,6 +12331,164 @@ Celková hmotnosť: 25,0 kg]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
 <VAL>Oválna</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27088</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Závesné WC AM.PM Gem CGA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCTNAME>
+<PRODUCT>Závesné WC AM.PM Gem CGA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-gem-cga1700sc-rimless-with-microlift-seat-white/</URL>
+<PRICE_VAT>234</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/5e3/mr6kxe6h5rhr5lpie2h2d2afmwusgmjr.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/968/8kp64nvzdajw19fpajarex0d9950owe0.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Moderný dizajn a trendy štvorcový tvar vyrobený z keramiky AM.PM;FlashClean je nová generácia bezokrajových toaliet bez plastu: 100 % hygiena, 0 % striekanie.Dokonalý povrch: vyrobené z obzvlášť hygienického a vlhkosťodolného porcelánového kameniva s najnovšou generáciou tvarov;Vynikajúca odolnosť voči vlhkosti, škvrnám a pachom: perfektný smalt, aj v skrytých priestoroch.Rýchloupínací systém Duroplast s funkciou mikrozdvíhania je dostupný samostatne. Úzke sedadlo sa vyznačuje moderným dizajnom a mechanizmom rýchleho uvoľnenia jedným tlačidlom.Toto sedadlo na toaletu nie je určené na použitie ako sedadlo na toaletu; je určené výlučne na zakrytie misy toalety.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>345 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Závesné</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bidet funkcia</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27090</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Závesné WC AM.PM Hit CTA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCTNAME>
+<PRODUCT>Závesné WC AM.PM Hit CTA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-hit-cta1700sc-rimless-with-microlift-seat-white/</URL>
+<PRICE_VAT>114</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/740/pwv8lf6q5rq1dy9s754tg7nzfzbonjww.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>365 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Závesné</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bidet funkcia</PARAM_NAME>
+<VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31030</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Závesné WC AM.PM X-Joy S CXB1701SC Bezokrajová, s sedadlom Softclose, Biela</PRODUCTNAME>
+<PRODUCT>Závesné WC AM.PM X-Joy S CXB1701SC Bezokrajová, s sedadlom Softclose, Biela</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-x-joy-s-cxb1701sc-rimless-with-soft-close-seat-white/</URL>
+<PRICE_VAT>144</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/925/s801jepe7ewkx5ujvgxkif8wqwlw4e1s.png</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d5f/b9q11z2cmqzd66fuqainydte9l490rta.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[FlashClean – nová generácia bezokrajových toaliet, úplne bez plastu: 100 % hygiena, 0 % striekanie vody.Plne skrytý montážny materiál a neviditeľný odtok poskytujú čistý, minimalistický vzhľad a výrazne uľahčujú čistenie.Vyrobené z vysoko kvalitného sanitárneho porcelánu zaručuje výnimočnú odolnosť. Súčasťou balenia je odnímateľné duroplastové sedadlo, vďaka ktorému sa misa ľahko čistí a zaisťuje dlhotrvajúcu hygienu. Táto toaleta je navrhnutá pre spoľahlivé používanie po dobu najmenej 25 rokov.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>320 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>490 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>360 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
