@@ -9709,6 +9709,46 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>27221</ITEM_ID>
+<CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM Hit FTA82133 jednopáková s odtokovým ventilom, biela</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM Hit FTA82133 jednopáková s odtokovým ventilom, biela</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/basin-mixer-am-pm-hit-fta82133-single-lever-with-bottom-valve-white/</URL>
+<PRICE_VAT>49</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/464/rldd1sm31nkomhkjllud0ask1uufkb8u.png</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Na umývadlo alebo dosku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál</PARAM_NAME>
+<VAL>Mosadz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Štandardné</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>29793</ITEM_ID>
 <CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
 <EAN>4051343080774</EAN>
