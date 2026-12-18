@@ -48,7 +48,7 @@
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -115,7 +115,7 @@
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -182,7 +182,7 @@
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -247,7 +247,7 @@
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -314,7 +314,7 @@
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -371,7 +371,7 @@
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -426,8 +426,8 @@
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nerezová oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -484,8 +484,8 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nerezová oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -541,8 +541,8 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nerezová oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -608,7 +608,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -674,7 +674,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -740,7 +740,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -801,7 +801,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -863,7 +863,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -929,7 +929,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -994,7 +994,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -1056,7 +1056,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Na stenu</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina, sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -1113,7 +1113,7 @@ Kúpeľňová polica AM.PM Func A8F37622 čierna 26520]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <DELIVERY>
@@ -1190,7 +1190,7 @@ Objavte naše vysoko kvalitné držiaky na toaletný papier na montáž na stenu
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <DELIVERY>
@@ -1269,7 +1269,7 @@ Držiak na toaletný papier AM.PM Gem AGA341422 s vekom, čierny 26574]]></DESCR
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <DELIVERY>
@@ -1328,7 +1328,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <DELIVERY>
@@ -1384,7 +1384,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -1444,7 +1444,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -1501,7 +1501,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1563,7 +1563,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1628,7 +1628,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1695,7 +1695,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1760,7 +1760,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1823,7 +1823,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1888,7 +1888,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -1955,7 +1955,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -2009,7 +2009,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -2064,7 +2064,7 @@ Držiak na toaletný papier AM.PM Inspire 2.0 AIB34122 čierny 26580]]></DESCRIP
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Zliatina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -2139,7 +2139,7 @@ Objavte naše vysoko kvalitné vešiaky na uteráky v rôznych prevedeniach do v
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -2207,7 +2207,7 @@ Objavte naše vysoko kvalitné vešiaky na uteráky v rôznych prevedeniach do v
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová zliatina</VAL>
 </PARAM>
 <PARAM>
@@ -2299,8 +2299,8 @@ Objavte naše vysoko kvalitné vešiaky na uteráky v rôznych prevedeniach do v
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -2346,8 +2346,8 @@ Objavte naše vysoko kvalitné vešiaky na uteráky v rôznych prevedeniach do v
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -2414,15 +2414,15 @@ Sprchová hlavica má režim prúdu Spray. Pôsobí cielene a poskytuje bodové 
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nehrdzavejúca oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
@@ -2480,15 +2480,15 @@ Hlavica zaisťuje rovnomerný prietok vody a svojím moderným dizajnom dodáva 
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nehrdzavejúca oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
@@ -2584,7 +2584,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -2592,7 +2592,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -2684,7 +2684,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -2692,7 +2692,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -2758,8 +2758,8 @@ Funkcia Rub&Clean pre jednoduché čistenie sprchových trysiek.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nehrdzavejúca oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -2819,15 +2819,15 @@ Vyrobená z vysoko kvalitných materiálov, sprchová súprava AM.PM X-Joy zaru�
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nehrdzavejúca oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
@@ -2883,15 +2883,15 @@ Vyrobená z vysoko kvalitných materiálov, sprchová súprava AM.PM X-Joy zaru�
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Nehrdzavejúca oceľ, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Nehrdzavejúca oceľ, plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
@@ -2948,7 +2948,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -2956,7 +2956,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3011,7 +3011,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -3019,7 +3019,7 @@ ROZSAH DODÁVKY: 1x AM.PM sprchový termostat, 1x AM.PM sprchová súprava, 1x n
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3084,7 +3084,7 @@ Sprchová súprava AM.PM v chrómovej farbe je ideálnou voľbou pre všetkých,
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3096,74 +3096,12 @@ Sprchová súprava AM.PM v chrómovej farbe je ideálnou voľbou pre všetkých,
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>27001</ITEM_ID>
-<CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|Sprchy a príslušenstvo|Sprchové hlavice</CATEGORYTEXT>
-<EAN>4051343073509</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Dažďová sprchová hlavica Gem F05GA000 chróm</PRODUCTNAME>
-<PRODUCT>AM.PM Dažďová sprchová hlavica Gem F05GA000 chróm</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/da-ov-sprchov-hlavica-am-pm-gem-f05ga000-chr-m/</URL>
-<PRICE_VAT>37</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/525/jjas9b20m1lybid7r51gagqvroldjapp.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5a2/h1ht9xqepqryk80m4znml3p33606rgj8.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c02/0ji1ghwu354r0p0nrjlp6qkw9e30lptk.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f3d/c9paby273t49m2sr7a7h32fkzkz3cwma.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/50b/5j6rx6upp309ogdhdkr40h49e8s6tx0x.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/696/3gdnil7211uax0uvgwp9b031pru232lq.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/816/25lsxp7csp8nck23md3uwcha1mh4hczw.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/217/cyv1dmtmh36ghj0tu3ka6i5r8ff9dlsu.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Trendový dizajn: jednoduché a elegantné produkty, ktoré sú okamžite rozpoznateľné.
-
-Jedinečné vzory trysiek a priemery – dizajn zaisťuje maximálny pôžitok zo sprchovania a rovnomerné rozvádzanie vody pri akomkoľvek tlaku.
-
-Premyslené detaily pre komfort obsluhy: funkcia Rub&Clean umožňuje jednoduché čistenie sprchových trysiek.
-
-Jeden režim dažďovej sprchy.
-
-• DIZAJN: Trendový dizajn: jednoduché a elegantné produkty, ktoré sú okamžite rozpoznateľné. Vyvinuté spoločnosťou GP designpartners, Rakúsko.
-• EKOLOGICKÉ: Inovatívna technológia Air in vytvára silný prúd vody pri nízkom tlaku, čím znižuje spotrebu vody o 30%.
-• ĽAHKÁ ÚDRŽBA: Vďaka funkcii Rub&Clean je sprchová hlavica odolná voči poškriabaniu a ľahko čistiteľná.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>výška</PARAM_NAME>
-<VAL>69 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>hĺbka</PARAM_NAME>
-<VAL>225 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
-<VAL>225 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>2 roky</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Chróm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -3218,7 +3156,7 @@ Jeden režim dažďovej sprchy.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -3272,8 +3210,8 @@ Jeden režim dažďovej sprchy.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Mosadz, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosadz, plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
@@ -3284,11 +3222,11 @@ Jeden režim dažďovej sprchy.
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3338,8 +3276,8 @@ Jeden režim dažďovej sprchy.
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Mosadz, ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosadz, plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>S termostatom</PARAM_NAME>
@@ -3350,11 +3288,11 @@ Jeden režim dažďovej sprchy.
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3419,7 +3357,7 @@ Premyslené detaily pre váš komfort: Teleskopická otočná tyč s výškovým
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3435,11 +3373,11 @@ Premyslené detaily pre váš komfort: Teleskopická otočná tyč s výškovým
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3506,7 +3444,7 @@ Funkcia Rub&Clean udržuje trysky bez vodného kameňa bez námahy, ako nikdy pr
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3518,11 +3456,11 @@ Funkcia Rub&Clean udržuje trysky bez vodného kameňa bez námahy, ako nikdy pr
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
@@ -3585,7 +3523,7 @@ Inovatívny povlak spoľahlivo chráni chrómovaný povrch sprchového systému 
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3597,11 +3535,11 @@ Inovatívny povlak spoľahlivo chráni chrómovaný povrch sprchového systému 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
@@ -3666,7 +3604,7 @@ Vaňová a sprchová batéria s termostatom: termostatická kartuša s vysoko ci
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3678,11 +3616,11 @@ Vaňová a sprchová batéria s termostatom: termostatická kartuša s vysoko ci
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3745,7 +3683,7 @@ Inovatívny povlak spoľahlivo chráni chrómovaný povrch sprchového systému 
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3761,11 +3699,11 @@ Inovatívny povlak spoľahlivo chráni chrómovaný povrch sprchového systému 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3839,7 +3777,7 @@ Sprchový systém X-Joy je vytvorený tak, aby vám každý deň robil radosť.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3851,11 +3789,11 @@ Sprchový systém X-Joy je vytvorený tak, aby vám každý deň robil radosť.
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3907,7 +3845,7 @@ Sprchový systém X-Joy je vytvorený tak, aby vám každý deň robil radosť.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3919,11 +3857,11 @@ Sprchový systém X-Joy je vytvorený tak, aby vám každý deň robil radosť.
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -3977,7 +3915,7 @@ Tento sprchový systém AM.PM v matnej čiernej je ideálnou voľbou pre všetk�
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -3989,11 +3927,11 @@ Tento sprchový systém AM.PM v matnej čiernej je ideálnou voľbou pre všetk�
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -4050,7 +3988,7 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -4066,11 +4004,11 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S výlevkou</PARAM_NAME>
+<PARAM_NAME>S výtokom</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérom</PARAM_NAME>
+<PARAM_NAME>S batériou</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -4136,7 +4074,7 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Závesné</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Laminovaná drevotrieska</VAL>
 </PARAM>
 <DELIVERY>
@@ -4199,7 +4137,7 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Závesné</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Laminovaná drevotrieska</VAL>
 </PARAM>
 <DELIVERY>
@@ -4261,7 +4199,7 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Závesné</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Laminovaná drevotrieska</VAL>
 </PARAM>
 <DELIVERY>
@@ -4323,7 +4261,7 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Závesné</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Laminovaná drevotrieska</VAL>
 </PARAM>
 <DELIVERY>
@@ -4386,15 +4324,15 @@ Sprchový systém X-Joy je navrhnutý tak, aby vám každý deň robil radosť.
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Glazovaný porcelán</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -4460,15 +4398,15 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -4544,92 +4482,15 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
-<VAL>Áno</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bidet funkcia</PARAM_NAME>
-<VAL>Nie</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>27090</ITEM_ID>
-<CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
-<EAN>4051343090254</EAN>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>AM.PM Závesné WC Hit CTA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCTNAME>
-<PRODUCT>AM.PM Závesné WC Hit CTA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCT>
-<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-hit-cta1700sc-rimless-with-microlift-seat-white/</URL>
-<PRICE_VAT>114</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/740/pwv8lf6q5rq1dy9s754tg7nzfzbonjww.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/736/tpy60ew95mxtefjnzf9p8n2me2f9l9qk.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3fd/2c62mqrc4yh0so7n7t09pi3o05mnn1ob.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0ea/6de8sh26t3slgmvwn8cgq1dq95cg0pwh.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/33a/8l5bq3hitj8omdxlk4rzcavin7mwvsvn.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/39b/nmazl5esz2bzhnbr9yoqtap55am3ssnw.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/37c/rpcbgnusifbjy3blw12ib2q0v7njiond.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/439/ebu80qt3cxb7808dsef96s78rwjdsud4.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/dfb/ppw3f5ljs39lq1vjeeebf4fi0mni6ouy.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/363/001d99wzdppsz1ndn7k57sf371obx77p.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/743/kghajo9vna2cyydlkdaiz0z4ndy6oxlv.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1d2/qufz37y9w69jjvwxsllbu9gso6n4jnyt.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e24/23wgtmcauhp8lw5m9rgs20lxdt3e39q3.jpg</IMGURL_ALTERNATIVE>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Módny, dynamický, organický dizajn v trendovej forme. Misa ohromí na prvý pohľad prirodzenými tvarmi, harmonickými proporciami a dynamickými líniami.FlashClean je nová generácia bezokrajových WC bez použitia plastu: 100% hygieny, 0% rozstrekovania.Moderný dizajn štíhlej dosky typu sandwich s mechanizmom rýchleho sňatia na jedno tlačidlo. Materiál dosky je duroplast odolný voči poškriabaniu, ktorý spolu s oceľovými úchytmi zaisťuje trvanlivosť dosky.
-
-Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie misy WC.
-
-• TOALETA BEZ OKRAJA: Bezokrajová toaleta pre menej nečistôt, baktérií a mikróbov vo WC a rýchle a jednoduché čistenie.
-• EKOLOGICKÉ: Nová generácia bezokrajových WC FlashClean bez použitia plastov, 100% bez plastu.
-• ROZMERY A ROZSAH DODÁVKY: 1x Bezokrajové nástenné WC (CTA1700SC). V BALENÍ doska s mäkkým zatváraním. Rozmery: 390mm x 365mm x 500mm. *Predstienkový prvok pre podomietkovú splachovačku na montáž na stenu II12707 je potrebné dokúpiť samostatne.
-• WC dosky sú vyrobené z vysoko kvalitného sanitárneho plastu a vybavené automatickým spúšťaním.
-• ZÁRUKA: 10 rokov záruky výrobcu.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 rokov</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farba</PARAM_NAME>
-<VAL>Biela</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Typ inštalácie</PARAM_NAME>
-<VAL>Závesné</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bez okrajov</PARAM_NAME>
-<VAL>Áno</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
-<VAL>Áno</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
@@ -4699,15 +4560,15 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
@@ -4780,15 +4641,15 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -4836,7 +4697,7 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Duroplast</VAL>
 </PARAM>
 <DELIVERY>
@@ -4906,15 +4767,15 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -5003,8 +4864,8 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -5048,8 +4909,8 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -5096,7 +4957,7 @@ Doska WC nie je určená na sedenie ako nábytok, slúži výhradne na zakrytie 
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Duroplast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5198,7 +5059,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5265,7 +5126,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5333,7 +5194,7 @@ Komplexné riešenie X-Joy-S zahŕňa elegantnú sprchovú batériu na nástenn�
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -5395,7 +5256,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5463,7 +5324,7 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5530,7 +5391,7 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5599,7 +5460,7 @@ Objavte eleganciu umývadlových batérií AM.PM pre vašu kúpeľňu! Vysokokva
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5673,7 +5534,7 @@ Vďaka širokému rozsahu pohybu páky môžete bez námahy ovládať teplotu vo
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5730,7 +5591,7 @@ Objavte eleganciu umývadlových batérií AM.PM pre vašu kúpeľňu! Vysokokva
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5788,7 +5649,7 @@ Objavte eleganciu umývadlových batérií AM.PM pre vašu kúpeľňu! Vysokokva
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -5906,7 +5767,7 @@ Najjednoduchšie ovládanie teploty vody pre všetkých, ktorí nechcú nič nas
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -5971,7 +5832,7 @@ Bezpečnosť: vyrobená z ekologickej a neškodnej, nízko-olovnatej mosadze.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6056,12 +5917,12 @@ Flexibilné pripojovacie hadice G ⅜
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6125,12 +5986,12 @@ Vďaka širokému rozsahu pohybu rukoväte je ovládanie teploty vody ešte jedn
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6206,12 +6067,12 @@ Umývadlová batéria AM.PM Gem FGA92200 vysoká s odtokovým ventilom, chróm 2
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6270,12 +6131,12 @@ Umývadlová batéria AM.PM Gem FGA92222 jednopáková, vysoká, s odtokovým ve
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6343,7 +6204,7 @@ Jedinečný prevzdušňovač Spike mieša prúd vody so vzduchom, čím znižuje
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -6413,7 +6274,7 @@ Pre tých, ktorí preferujú moderné klasiky.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6486,7 +6347,7 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6560,7 +6421,7 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6628,7 +6489,7 @@ Sedemkrát prevyšuje normy EN: testovaná na 500 000 cyklov.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6700,7 +6561,7 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6770,7 +6631,7 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6823,7 +6684,7 @@ Pre tých, ktorí preferujú moderné klasiky.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6875,7 +6736,7 @@ Pre tých, ktorí preferujú moderné klasiky.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6926,7 +6787,7 @@ Pre tých, ktorí preferujú moderné klasiky.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -6983,7 +6844,7 @@ Sedemkrát prevyšuje normy EN: testovaná na 500 000 cyklov.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7034,7 +6895,7 @@ Sedemkrát prevyšuje normy EN: testovaná na 500 000 cyklov.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7105,12 +6966,12 @@ Dizajn „Smart Angle”.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7179,7 +7040,7 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7228,7 +7089,7 @@ Sedemkrát prekračuje normy EN: testované na 500 000 použití.
 <VAL>5 rokov</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7279,7 +7140,7 @@ Sedemkrát prevyšuje normy EN: testovaná na 500 000 cyklov.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7330,12 +7191,12 @@ Sedemkrát prekračuje normy EN: testované na 500 000 cyklov.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7501,7 +7362,7 @@ Umývadlová batéria AM.PM Like FLA82100 jednopáková s odtokovým ventilom, c
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7559,12 +7420,12 @@ Ideálna na použitie s umývadlom na dosku alebo vaňou.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7622,7 +7483,7 @@ Umývadlová batéria AM.PM Spike je nielen vizuálne atraktívna, ale aj funkč
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7687,7 +7548,7 @@ Umývadlová batéria AM.PM Spike je nielen vizuálne atraktívna, ale aj funkč
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7759,12 +7620,12 @@ Táto batéria je vytvorená tak, aby vám slúžila mnoho rokov.
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7825,12 +7686,12 @@ Umývadlová batéria AM.PM Spike spája vizuálnu estetiku s funkcionalitou a s
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7896,7 +7757,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -7966,7 +7827,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8024,7 +7885,7 @@ Podľa štandardu SA (Smart Angle) sme vyvinuli ideálnu geometriu – matematic
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8090,7 +7951,7 @@ Podľa štandardu SA (Smart Angle) sme vyvinuli ideálnu geometriu – matematic
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8162,7 +8023,7 @@ Konštrukcia zmiešavacej batérie umožňuje jednoduchú montáž vnútornej aj
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -8221,7 +8082,7 @@ Konštrukcia zmiešavacej batérie umožňuje jednoduchú montáž vnútornej aj
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8286,7 +8147,7 @@ Konštrukcia zmiešavacej batérie umožňuje jednoduchú montáž vnútornej aj
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8349,7 +8210,7 @@ Konštrukcia zmiešavacej batérie umožňuje jednoduchú montáž vnútornej aj
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8416,12 +8277,12 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -8480,12 +8341,12 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -8540,12 +8401,12 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -8609,12 +8470,12 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pre misky</VAL>
+<VAL>Vysoké pre umývadlá na dosku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -8680,7 +8541,7 @@ Umývadlová batéria AM.PM X-Joy je nielen vizuálne atraktívna, ale aj funkč
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8749,7 +8610,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8817,7 +8678,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8882,7 +8743,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -8944,7 +8805,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Na umývadlo alebo dosku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9006,7 +8867,7 @@ Vaňová batéria AM.PM Flash je nielen estetická, ale aj funkčná a spoľahli
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9077,7 +8938,7 @@ Vyrobená z ekologickej a bezpečnej mosadze s nízkym obsahom olova.
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9142,7 +9003,7 @@ Termostatická kartuša s vysoko citlivým termoelektrickým prvkom a rýchlou r
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9231,7 +9092,7 @@ Vzdialenosť vodných pripojok: 150 mm ± 15 mm
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9296,7 +9157,7 @@ Presná technika pre váš komfort: vďaka širokému rozsahu pohybu sa ovládan
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9359,7 +9220,7 @@ Vaňová a sprchová batéria AM.PM Gem FGA10400 chróm 27333]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9425,7 +9286,7 @@ Model perfektne pasuje do moderne zariadenej kúpeľne. Vďaka 30 mm keramickej 
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9496,7 +9357,7 @@ Model perfektne pasuje do moderne zariadenej kúpeľne. Vďaka 30 mm keramickej 
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9569,7 +9430,7 @@ Vaňová a sprchová batéria AM.PM Hit FTA10033 jednopáková, biela 27338]]></
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9640,7 +9501,7 @@ Inovatívny povlak EverLast spoľahlivo chráni chrómovaný povrch umývadlovej
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9703,7 +9564,7 @@ Vaňová batéria AM.PM Spike je nielen vizuálnym hitom, ale aj funkčná a spo
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9765,7 +9626,7 @@ Vaňová batéria AM.PM Spike je nielen vizuálnym hitom, ale aj funkčná a spo
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9834,7 +9695,7 @@ Sprchová hadica je k dispozícii samostatne.
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9897,7 +9758,7 @@ Podľa štandardu SA (Smart Angle) sme vyvinuli ideálnu geometriu – matematic
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -9962,7 +9823,7 @@ Batéria bola navrhnutá rakúskou dizajnovou agentúrou GP designpartners. Bat�
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10028,7 +9889,7 @@ Kuchynská batéria AM.PM X-Joy S je nielen vizuálnym hitom, ale aj funkčná a
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -10089,7 +9950,7 @@ Vysokotlaková batéria umožňuje presnú kontrolu prietoku vody a teploty. Kuc
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -10144,7 +10005,7 @@ Kuchynská batéria AM.PM X-Joy S je nielen vizuálnym hitom, ale aj funkčná a
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -10202,7 +10063,7 @@ Kuchynská batéria AM.PM X-Joy S je nielen vizuálnym hitom, ale aj funkčná a
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10262,7 +10123,7 @@ Kuchynská batéria AM.PM X-Joy S je nielen vizuálnym hitom, ale aj funkčná a
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10335,7 +10196,7 @@ Vďaka širokému rozsahu pohybu páky môžete bez námahy ovládať teplotu vo
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10409,7 +10270,7 @@ Vďaka širokému rozsahu pohybu páky môžete bez námahy ovládať teplotu vo
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10474,7 +10335,7 @@ Termostatická kartuša s vysoko citlivým termoelektrickým prvkom a rýchlou r
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10562,7 +10423,7 @@ Vzdialenosť vodných pripojok: 150 mm ± 15 mm
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10635,7 +10496,7 @@ Presná technika pre váš komfort: vďaka širokému rozsahu pohybu sa ovládan
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10704,7 +10565,7 @@ Táto sprchová batéria je ideálna pre všetkých, ktorí hľadajú komfort, b
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10763,7 +10624,7 @@ Táto sprchová batéria je ideálna pre všetkých, ktorí hľadajú komfort, b
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10818,7 +10679,7 @@ ROZSAH DODÁVKY: 1x AM.PM Hit FTA20022 sprchová batéria bez výtokovej rúrky,
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10884,7 +10745,7 @@ ROZSAH DODÁVKY: 1x AM.PM Hit FTA20033 sprchová batéria bez výtokovej rúrky,
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -10959,7 +10820,7 @@ ROZSAH DODÁVKY: 1x AM.PM Hit FTA20033 sprchová batéria bez výtokovej rúrky,
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11051,7 +10912,7 @@ ROZSAH DODÁVKY: 1x AM.PM Hit FTA20033 sprchová batéria bez výtokovej rúrky,
 <VAL>5 rokov</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -11112,7 +10973,7 @@ Sprchová batéria AM.PM Spike je nielen esteticky príťažlivá, ale aj funkč
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11177,7 +11038,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11250,7 +11111,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11323,7 +11184,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11392,7 +11253,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11463,7 +11324,7 @@ Batéria X-Joy je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou šp
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11535,7 +11396,7 @@ Táto sprchová batéria je ideálna pre všetkých, ktorí hľadajú komfort, b
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11608,7 +11469,7 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11680,7 +11541,7 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11752,7 +11613,7 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <PARAM>
@@ -11815,7 +11676,7 @@ Batéria X-Joy-S je vybavená keramickou kartušou SoftMotion 35 mm, vyvinutou �
 <VAL>215 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -11871,7 +11732,7 @@ Perlátor Neoperl využíva technológiu šetrenia vody bez rozstrekovania, mie�
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -11930,7 +11791,7 @@ Telo batérie X-Joy je vyrobené z masívnej mosadze. Povlak Everlast – dvojn�
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -11996,8 +11857,8 @@ Odtok pop-up je k dispozícii samostatne.
 <VAL>43 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelansko steklo</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Sanitárna keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12061,8 +11922,8 @@ Odtok pop-up je k dispozícii samostatne.
 <VAL>51 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelansko steklo</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Sanitárna keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12132,7 +11993,7 @@ Inovatívny povlak PVD zaisťuje odolnosť voči nečistotám a odtlačkom prsto
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -12202,7 +12063,7 @@ Tento mixer je vytvorený tak, aby vám slúžil mnoho rokov.
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -12264,8 +12125,8 @@ Mechanizmus mäkkého zatvárania je navrhnutý na 100 000 cyklov zatvárania a 
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12342,8 +12203,8 @@ Výška sedadla: 30 mm.
 <VAL>Stojaca</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12414,8 +12275,8 @@ Prípojka vody zospodu.
 <VAL>Stojaca</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12481,8 +12342,8 @@ Dostupná v širokom výbere rozmerov: 60, 80 a 100 cm.
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>MDF, drevotrieska</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>MDF, drevotrieskové dosky</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12539,7 +12400,7 @@ Podľa štandardu SA (SA = Smart Angle) sme vyvinuli ideálnu geometriu – mate
 <VAL>Ružové zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -12599,8 +12460,8 @@ Kompaktné konštrukčné riešenie vďaka hĺbke iba 49 cm sa perfektne hodí d
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12661,7 +12522,7 @@ Povlak Everlast dvojnásobne prevyšuje priemyselné štandardy v oblasti trvanl
 <VAL>Satén</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -12728,8 +12589,8 @@ Bezokrajové WC – maximálna hygiena. Technológia rimless zabraňuje usadzova
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12787,8 +12648,8 @@ Nový inovatívny splachovací systém využíva vírivý prúd vody na najefekt
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12848,8 +12709,8 @@ Vyrobené z vysoko kvalitného sanitárneho porcelánu zaručuje výnimočnú tr
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12910,7 +12771,7 @@ Inovatívna technológia Rub&Clean robí čistenie trysiek mimoriadne jednoduch�
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -12942,16 +12803,16 @@ Hladký povrch. Dĺžka: 1200 mm.
 • Jednoduchá inštalácia a pohodlné používanie: Sprchové hadice sú univerzálne a vhodné pre všetky typy sprchových hlavíc.
 • Hadica sa otáča o 360°, nekrúti sa, neláme sa a nepraská.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
-<VAL>1250 mm</VAL>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
+<VAL>1200 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Farba</PARAM_NAME>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>PVC</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Polyvinylchlorid (PVC)</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -12982,7 +12843,7 @@ Hladký povrch. Dĺžka: 1500 mm.
 • Jednoduchá inštalácia a pohodlné používanie: Sprchové hadice sú univerzálne a vhodné pre všetky typy sprchových hlavíc.
 • Hadica sa otáča o 360°, nekrúti sa, neláme sa a nepraská.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
 <VAL>1500 mm</VAL>
 </PARAM>
 <PARAM>
@@ -12990,8 +12851,8 @@ Hladký povrch. Dĺžka: 1500 mm.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>PVC</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Polyvinylchlorid (PVC)</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -13022,7 +12883,7 @@ Rebrovaný povrch. Dĺžka: 1500 mm.
 • Jednoduchá inštalácia a pohodlné používanie: Sprchové hadice sú univerzálne a vhodné pre všetky typy sprchových hlavíc.
 • Hadica sa otáča o 360°, nekrúti sa, neláme sa a nepraská.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
 <VAL>1500 mm</VAL>
 </PARAM>
 <PARAM>
@@ -13030,8 +12891,8 @@ Rebrovaný povrch. Dĺžka: 1500 mm.
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>PVC</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Polyvinylchlorid (PVC)</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -13064,7 +12925,7 @@ Rebrovaný povrch. Dĺžka: 1500 mm.
 
 Sprchová hadica AM.PM F0415C00 Chrome 31036]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
 <VAL>1500 mm</VAL>
 </PARAM>
 <PARAM>
@@ -13072,7 +12933,7 @@ Sprchová hadica AM.PM F0415C00 Chrome 31036]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nehrdzavejúca oceľ</VAL>
 </PARAM>
 <DELIVERY>
@@ -13104,7 +12965,7 @@ Hladký povrch. Dĺžka: 1750 mm.
 • Jednoduchá inštalácia a pohodlné používanie: Sprchové hadice sú univerzálne a vhodné pre všetky typy sprchových hlavíc.
 • Hadica sa otáča o 360°, nekrúti sa, neláme sa a nepraská.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
 <VAL>1750 mm</VAL>
 </PARAM>
 <PARAM>
@@ -13112,8 +12973,8 @@ Hladký povrch. Dĺžka: 1750 mm.
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>PVC</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Polyvinylchlorid (PVC)</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -13144,7 +13005,7 @@ Rebrovaný povrch. Dĺžka: 2000 mm.
 • Jednoduchá inštalácia a pohodlné používanie: Sprchové hadice sú univerzálne a vhodné pre všetky typy sprchových hlavíc.
 • Hadica sa otáča o 360°, nekrúti sa, neláme sa a nepraská.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
 <VAL>1750 mm</VAL>
 </PARAM>
 <PARAM>
@@ -13152,7 +13013,7 @@ Rebrovaný povrch. Dĺžka: 2000 mm.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nehrdzavejúca oceľ</VAL>
 </PARAM>
 <DELIVERY>
@@ -13184,7 +13045,7 @@ Rebrovaný povrch. Dĺžka: 1750 mm.
 • Jednoduchá inštalácia a pohodlné používanie: Sprchové hadice sú univerzálne a vhodné pre všetky typy sprchových hlavíc.
 • Hadica sa otáča o 360°, nekrúti sa, neláme sa a nepraská.]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>šírka</PARAM_NAME>
+<PARAM_NAME>Dĺžka hadice (mm)</PARAM_NAME>
 <VAL>2000 mm</VAL>
 </PARAM>
 <PARAM>
@@ -13192,7 +13053,7 @@ Rebrovaný povrch. Dĺžka: 1750 mm.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nehrdzavejúca oceľ</VAL>
 </PARAM>
 <DELIVERY>
@@ -13242,7 +13103,7 @@ Rebrovaný povrch. Dĺžka: 1750 mm.
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -13312,7 +13173,7 @@ Funkcia Rub&Clean umožňuje bezproblémové čistenie nástavcov trysiek.
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -13378,7 +13239,7 @@ Ručná hlavica s tromi režimami sprchovania: Spray
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -13447,7 +13308,7 @@ Tento sprchový systém AM.PM v zlate je ideálnou voľbou pre všetkých, ktor�
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz, ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -13511,7 +13372,7 @@ Exkluzívne vyhotovenie Everlast dvojnásobne prevyšuje priemyselné štandardy
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -13574,7 +13435,7 @@ Exkluzívne vyhotovenie Everlast dvojnásobne prevyšuje priemyselné štandardy
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -13632,7 +13493,7 @@ Jedinečná technológia EcoStart zaisťuje, že po otvorení batérie v stredne
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -13681,7 +13542,7 @@ Jedinečná technológia EcoStart zaisťuje, že po otvorení batérie v stredne
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -13740,7 +13601,7 @@ Podľa štandardu SA (SA = Smart Angle; inteligentný uhol) sme vyvinuli ideáln
 <VAL>Ružové zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -13804,8 +13665,8 @@ Ešte viac úložného priestoru: Skrinka je vybavená funkčným a premysleným
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>MDF, drevotrieska</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>MDF, drevotrieskové dosky</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -13898,8 +13759,8 @@ Výhody na prvý pohľad
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>MDF, drevotrieska</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>MDF, drevotrieskové dosky</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -13955,7 +13816,7 @@ Hlavica dažďovej sprchy ponúka jeden režim prúdu so zväčšeným priemerom
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -14010,7 +13871,7 @@ Veľké rozmery hlavice sprchy sprostredkúvajú plný zážitok z vysoko kvalit
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -14065,7 +13926,7 @@ Veľké rozmery hlavice sprchy sprostredkúvajú plný zážitok z vysoko kvalit
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -14119,7 +13980,7 @@ Umývadlová batéria AM.PM Spike je nielen vizuálne atraktívna, ale aj funkč
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -14173,7 +14034,7 @@ Umývadlová batéria AM.PM Spike je nielen vizuálne atraktívna, ale aj funkč
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -14232,7 +14093,7 @@ Umývadlová batéria AM.PM Spike je nielen vizuálne atraktívna, ale aj funkč
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -14292,7 +14153,7 @@ Zažite s touto batériou spojenie estetiky a praktickosti, ktoré zvyšuje hodn
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -14357,8 +14218,8 @@ Dodatočný úložný priestor poskytuje funkčné a dobre premyslené umývadlo
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>MDF, drevotrieska</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>MDF, drevotrieskové dosky</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -14422,8 +14283,8 @@ Dodatočný úložný priestor poskytuje funkčné a dobre premyslené umývadlo
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>MDF, drevotrieska</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>MDF, drevotrieskové dosky</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -14515,8 +14376,8 @@ Výhody na prvý pohľad
 <VAL>100 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>MDF, drevotrieska</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>MDF, drevotrieskové dosky</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -14593,15 +14454,15 @@ Súčasťou dodávky je odnímateľná doska z duroplastu s funkciou mäkkého z
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
@@ -15059,7 +14920,7 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -15075,8 +14936,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <ITEM_ID>31072</ITEM_ID>
 <CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová batéria AM.PM Flash FNA40000 Termostatická, Chrome</PRODUCTNAME>
-<PRODUCT>Sprchová batéria AM.PM Flash FNA40000 Termostatická, Chrome</PRODUCT>
+<PRODUCTNAME>Termostatická sprchová batéria AM.PM Flash FNA40000, chróm</PRODUCTNAME>
+<PRODUCT>Termostatická sprchová batéria AM.PM Flash FNA40000, chróm</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/shower-mixer-am-pm-flash-fna40000-thermostatic-chrome/</URL>
 <PRICE_VAT>111</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/6dc/vfsu4unqjps3gtgda83cetawgdtrv1hb.jpg</IMGURL>
@@ -15099,7 +14960,7 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -15151,8 +15012,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15175,8 +15036,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15244,8 +15105,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15268,8 +15129,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15336,8 +15197,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15360,8 +15221,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15429,8 +15290,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15453,8 +15314,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15517,8 +15378,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -15565,8 +15426,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -15618,11 +15479,11 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <DELIVERY>
@@ -15707,8 +15568,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15747,8 +15608,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -15800,8 +15661,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15824,8 +15685,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Chróm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>ABS plast</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Plast ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>hĺbka</PARAM_NAME>
@@ -15889,8 +15750,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -15937,8 +15798,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -15985,8 +15846,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -16033,8 +15894,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -16081,8 +15942,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Biela</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika, Nehrdzavejúca oceľ, plastika</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika, nehrdzavejúca oceľ, plast</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -16121,7 +15982,7 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Čierna</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
@@ -16213,15 +16074,15 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Glazovaný porcelán</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
@@ -16242,8 +16103,8 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
 <EAN>4051343140348</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závesné WC AM.PM Func CFA1902PSC Tornado bezokrajové, so sedadlom Microlift, biela</PRODUCTNAME>
-<PRODUCT>Závesné WC AM.PM Func CFA1902PSC Tornado bezokrajové, so sedadlom Microlift, biela</PRODUCT>
+<PRODUCTNAME>Závesné WC AM.PM Func CFA1902PSC Tornado bezokrajové, so sedadlom Microlift, biele</PRODUCTNAME>
+<PRODUCT>Závesné WC AM.PM Func CFA1902PSC Tornado bezokrajové, so sedadlom Microlift, biele</PRODUCT>
 <URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-func-cfa1902psc-tornado-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>272</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1d3/8gf95vyn1wvhw31r2h09mosehz4bzyw1.jpg</IMGURL>
@@ -16275,20 +16136,66 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Glazovaný porcelán</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrovýťah</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Anti-splash system</PARAM_NAME>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
 <VAL>Áno</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
 <VAL>Oválna</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>31052</ITEM_ID>
+<CATEGORYTEXT>Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM X-Joy FXT82500, chróm</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM X-Joy FXT82500, chróm</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/washbasin-tap-am-pm-x-joy-fxt82500-chrome/</URL>
+<PRICE_VAT>133</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/resize_cache/iblock/045/570_570_0/kz48ff4rusii7z04vnituhw7hqvcatz1.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/6fa/570_570_0/97y2kt5j7hv6wlpcvsp8ktdxkf55ug2x.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/81c/570_570_0/vjv2vbfs5b58a24hllp75hdbqp3ka97k.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/965/570_570_0/y2a5b2afo9owi5xm0t8m4nsa2i75bxfy.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/78e/570_570_0/fdb9ahpyzq33v4uj0o1h6kw31w9pz329.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/2e9/570_570_0/3d10n9ke6yi10lxmekczaa092032j8t0.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/resize_cache/iblock/c5e/570_570_0/v40jpu5ovhtowsdwa6banaclm0s2js67.jpg</IMGURL_ALTERNATIVE>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>výška</PARAM_NAME>
+<VAL>141 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>hĺbka</PARAM_NAME>
+<VAL>136 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>šírka</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Chróm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosadz</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>

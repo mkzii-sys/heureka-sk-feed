@@ -31,7 +31,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -73,7 +73,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -122,7 +122,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -175,7 +175,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -228,7 +228,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -281,7 +281,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -335,12 +335,12 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pro misky</VAL>
+<VAL>Vysoké pro umyvadla na desku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -381,7 +381,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -432,12 +432,12 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pro misky</VAL>
+<VAL>Vysoké pro umyvadla na desku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -481,12 +481,12 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pro misky</VAL>
+<VAL>Vysoké pro umyvadla na desku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -536,12 +536,12 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>Vysoké pro misky</VAL>
+<VAL>Vysoké pro umyvadla na desku</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -595,7 +595,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -648,7 +648,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -703,7 +703,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -756,7 +756,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -809,7 +809,7 @@
 <VAL>Na umyvadlo nebo desku</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -830,8 +830,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343066389</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Vanová a sprchová baterie AM.PM X-Joy FXA10022 Černá</PRODUCTNAME>
-<PRODUCT>Vanová a sprchová baterie AM.PM X-Joy FXA10022 Černá</PRODUCT>
+<PRODUCTNAME>Vanová a sprchová baterie AM.PM X-Joy FXA10022, černá</PRODUCTNAME>
+<PRODUCT>Vanová a sprchová baterie AM.PM X-Joy FXA10022, černá</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/bath-and-shower-mixer-am-pm-x-joy-fxa10022-black/</URL>
 <PRICE_VAT>1490</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/9a9/lnqyr28c5ho8cmgtd59dws0zxa4wov53.jpg</IMGURL>
@@ -856,7 +856,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -895,7 +895,7 @@
 <VAL>215 mm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -942,7 +942,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -993,7 +993,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1044,7 +1044,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1095,7 +1095,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1145,7 +1145,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1196,7 +1196,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1247,7 +1247,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1298,7 +1298,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1349,7 +1349,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1400,7 +1400,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1452,7 +1452,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1503,7 +1503,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1552,7 +1552,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1603,7 +1603,7 @@
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1654,7 +1654,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1705,7 +1705,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1755,7 +1755,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1776,8 +1776,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343093309</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Podomítková umyvadlová baterie AM.PM Gem FPA72600 jednopáková, podomítková, chrom</PRODUCTNAME>
-<PRODUCT>Podomítková umyvadlová baterie AM.PM Gem FPA72600 jednopáková, podomítková, chrom</PRODUCT>
+<PRODUCTNAME>Podomítková umyvadlová baterie AM.PM Gem FPA72600 jednopáková, chrom</PRODUCTNAME>
+<PRODUCT>Podomítková umyvadlová baterie AM.PM Gem FPA72600 jednopáková, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/concealed-installation-basin-mixer-am-pm-gem-fpa72600-single-lever-chrome/</URL>
 <PRICE_VAT>1840</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/158/c1in8io4f8hdcwsr2ypg2lv5axyacp5o.jpg</IMGURL>
@@ -1806,7 +1806,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -1853,7 +1853,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -1900,7 +1900,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1950,7 +1950,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -1971,8 +1971,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343067614</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Podomítková baterie AM.PM X-Joy S FXB45000 jednopáková, podomítková, chrom</PRODUCTNAME>
-<PRODUCT>Podomítková baterie AM.PM X-Joy S FXB45000 jednopáková, podomítková, chrom</PRODUCT>
+<PRODUCTNAME>Podomítková baterie AM.PM X-Joy S FXB45000 jednopáková, chrom</PRODUCTNAME>
+<PRODUCT>Podomítková baterie AM.PM X-Joy S FXB45000 jednopáková, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb45000-single-lever-chrome/</URL>
 <PRICE_VAT>1326</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/24e/y5pwvo1t2ggkwf3zy3qxufqv4z5518q4.jpg</IMGURL>
@@ -2001,7 +2001,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2021,8 +2021,8 @@
 <ITEM_ID>43159</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Podomítková baterie AM.PM X-Joy S FXB45022 jednopáková, podomítková, černá</PRODUCTNAME>
-<PRODUCT>Podomítková baterie AM.PM X-Joy S FXB45022 jednopáková, podomítková, černá</PRODUCT>
+<PRODUCTNAME>Podomítková baterie AM.PM X-Joy S FXB45022 jednopáková, černá</PRODUCTNAME>
+<PRODUCT>Podomítková baterie AM.PM X-Joy S FXB45022 jednopáková, černá</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb45022-single-lever-black/</URL>
 <PRICE_VAT>2072</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/0e0/xxes2a9s2p4it3o84bv3v4stqs9ajqdt.jpg</IMGURL>
@@ -2051,7 +2051,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2101,7 +2101,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2121,8 +2121,8 @@
 <ITEM_ID>43485</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Nábytek | Koupelnový nábytek</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Pultové umyvadlo 43 AM.PM Func MFAWCC30430WG bílé lesklé</PRODUCTNAME>
-<PRODUCT>Pultové umyvadlo 43 AM.PM Func MFAWCC30430WG bílé lesklé</PRODUCT>
+<PRODUCTNAME>Umyvadlo na desku 43 cm AM.PM Func MFAWCC30430WG bílé lesklé</PRODUCTNAME>
+<PRODUCT>Umyvadlo na desku 43 cm AM.PM Func MFAWCC30430WG bílé lesklé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/countertop-washbasin-43-am-pm-func-mfawcc30430wg-white-glossy/</URL>
 <PRICE_VAT>2066</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/372/h7ch1svrszcdtozewjpv2rh9q0mknd2c.jpg</IMGURL>
@@ -2150,8 +2150,8 @@
 <VAL>43 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelánové sklo</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Sanitární keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -2166,8 +2166,8 @@
 <ITEM_ID>43487</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Nábytek | Koupelnový nábytek</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Pultové umyvadlo 51 AM.PM Func MFAWCC10510WG bílé lesklé</PRODUCTNAME>
-<PRODUCT>Pultové umyvadlo 51 AM.PM Func MFAWCC10510WG bílé lesklé</PRODUCT>
+<PRODUCTNAME>Umyvadlo na desku 51 cm AM.PM Func MFAWCC10510WG bílé lesklé</PRODUCTNAME>
+<PRODUCT>Umyvadlo na desku 51 cm AM.PM Func MFAWCC10510WG bílé lesklé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/countertop-washbasin-51-am-pm-func-mfawcc10510wg-white-glossy/</URL>
 <PRICE_VAT>2066</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/dc3/gs449e4y4kc3xhtubf0jrn020q2wsqy4.jpg</IMGURL>
@@ -2195,8 +2195,8 @@
 <VAL>51 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelánové sklo</VAL>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Sanitární keramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -2212,8 +2212,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <EAN>4051343123884</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Podlahové WC AM.PM Flash CNA8600PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCTNAME>
-<PRODUCT>Podlahové WC AM.PM Flash CNA8600PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCT>
+<PRODUCTNAME>Stojící WC AM.PM Flash CNA8600PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCTNAME>
+<PRODUCT>Stojící WC AM.PM Flash CNA8600PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/floor-standing-toilet-am-pm-flash-cna8600psc-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>7703</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/86e/dj1f7ja695k9pn88g61lc6ox0c5ocz7e.png</IMGURL>
@@ -2242,7 +2242,7 @@
 <VAL>Stojící</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
@@ -2259,8 +2259,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <EAN>4051343123877</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Podlahové WC AM.PM Gem CGA8601PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCTNAME>
-<PRODUCT>Podlahové WC AM.PM Gem CGA8601PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCT>
+<PRODUCTNAME>Stojící WC AM.PM Gem CGA8601PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCTNAME>
+<PRODUCT>Stojící WC AM.PM Gem CGA8601PSC bezokrajové, se sedátkem Microlift, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/floor-standing-toilet-am-pm-gem-cga8601psc-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>9021</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/424/n6cdem20e40xaytg67w5svjuts6jclr3.png</IMGURL>
@@ -2289,7 +2289,7 @@
 <VAL>Stojící</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
@@ -2340,7 +2340,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -2390,7 +2390,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -2440,7 +2440,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -2490,7 +2490,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -2536,7 +2536,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nerezová ocel, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -2544,7 +2544,7 @@
 <VAL>Ne</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ne</VAL>
 </PARAM>
 <DELIVERY>
@@ -2591,7 +2591,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nerezová ocel, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -2599,7 +2599,7 @@
 <VAL>Ne</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ne</VAL>
 </PARAM>
 <DELIVERY>
@@ -2642,7 +2642,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2650,7 +2650,7 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <DELIVERY>
@@ -2693,7 +2693,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2701,7 +2701,7 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <DELIVERY>
@@ -2747,7 +2747,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nerezová ocel, ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -2794,7 +2794,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nerezová ocel, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -2802,7 +2802,7 @@
 <VAL>Ne</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ne</VAL>
 </PARAM>
 <DELIVERY>
@@ -2849,7 +2849,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Nerezová ocel, ABS plast</VAL>
 </PARAM>
 <PARAM>
@@ -2857,7 +2857,7 @@
 <VAL>Ne</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ne</VAL>
 </PARAM>
 <DELIVERY>
@@ -2874,15 +2874,15 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchy a sprchové panely</CATEGORYTEXT>
 <EAN>4051343085496</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Ruční Sprchová Souprava AM.PM X-Joy F408XA46 s Termostatickou sprchovou baterií, chrom</PRODUCTNAME>
-<PRODUCT>Ruční Sprchová Souprava AM.PM X-Joy F408XA46 s Termostatickou sprchovou baterií, chrom</PRODUCT>
+<PRODUCTNAME>Ruční sprchová souprava AM.PM X-Joy F408XA46 s termostatickou sprchovou baterií, chrom</PRODUCTNAME>
+<PRODUCT>Ruční sprchová souprava AM.PM X-Joy F408XA46 s termostatickou sprchovou baterií, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/handheld-shower-set-am-pm-x-joy-f408xa46-with-thermostatic-shower-mixer-chrome/</URL>
 <PRICE_VAT>4341</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/640/ss308f4cjg7tuufqdjx0uy8mkhq3pmwv.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/915/mugy1li8ty54ge1f8ktb9t366tg878f9.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F408XA46</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromová sprchová souprava AM.PM F408XA46 kombinuje termostatickou baterii se sprchovou hlavicí. Toto funkční řešení zahrnuje regulaci vody, ruční sprchu, sprchovou tyč a sprchovou hadici, ideální pro každodenní použití.Termostat udržuje stabilní teplotu a pomocí bezpečnostního zámku ji omezuje na 38 °C. Ruční sprcha nabízí tři režimy proudu: Spray, EnerJet a Spray + Massage. Sprchová tyč o délce 70 cm a hadice o délce 175 cm poskytují svobodu pohybu.Baterie je vyrobena z mosazi a sprchová hlavice kombinuje odolné materiály vhodné pro použití ve sprše. Systém Rub&Clean usnadňuje čištění trysek.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromová sprchová souprava AM.PM F408XA46 kombinuje termostatickou baterii se sprchovou hlavicí. Toto funkční řešení zahrnuje regulaci vody, ruční sprchu, sprchovou tyč a sprchovou hadici, ideální pro každodenní použití.Termostat udržuje stabilní teplotu a pomocí bezpečnostního zámku ji omezuje na 38 °C. Ruční sprcha nabízí tři režimy proudu: Spray, EnerJet a Spray + Massage. Sprchová tyč o délce 70 cm a hadice o délce 175 cm poskytují svobodu pohybu.Baterie je vyrobena z mosazi a sprchová hlavice kombinuje odolné materiály vhodné pro použití ve sprše. Systém Rub\u0026Clean usnadňuje čištění trysek.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2900,7 +2900,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2908,7 +2908,7 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <DELIVERY>
@@ -2951,7 +2951,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -2959,7 +2959,7 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>S mixérem</PARAM_NAME>
+<PARAM_NAME>S baterií</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <DELIVERY>
@@ -3006,7 +3006,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3053,7 +3053,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3086,7 +3086,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3129,7 +3129,7 @@
 <VAL>Satén</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3146,8 +3146,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343107853</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Kuchyňská baterie AM.PM X-Joy S F85B07500 Chrome</PRODUCTNAME>
-<PRODUCT>Kuchyňská baterie AM.PM X-Joy S F85B07500 Chrome</PRODUCT>
+<PRODUCTNAME>Kuchyňská baterie AM.PM X-Joy S F85B07500, chrom</PRODUCTNAME>
+<PRODUCT>Kuchyňská baterie AM.PM X-Joy S F85B07500, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/kitchen-tap-am-pm-x-joy-s-f85b07500-chrome/</URL>
 <PRICE_VAT>791</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/138/ox1mbb59mtmjzuk36xxcrebhguxl8nl1.png</IMGURL>
@@ -3172,7 +3172,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3189,8 +3189,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343107860</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Kuchyňská baterie AM.PM X-Joy S F85B07522 Černá</PRODUCTNAME>
-<PRODUCT>Kuchyňská baterie AM.PM X-Joy S F85B07522 Černá</PRODUCT>
+<PRODUCTNAME>Kuchyňská baterie AM.PM X-Joy S F85B07522, černá</PRODUCTNAME>
+<PRODUCT>Kuchyňská baterie AM.PM X-Joy S F85B07522, černá</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/kitchen-tap-am-pm-x-joy-s-f85b07522-black/</URL>
 <PRICE_VAT>1016</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/a22/1wxlxxptm9nh4cqoxxsmmc38yz5bmg20.png</IMGURL>
@@ -3215,7 +3215,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3495,12 +3495,12 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>1 v Radě</VAL>
+<VAL>1 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -3542,7 +3542,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3583,7 +3583,7 @@
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3600,14 +3600,14 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice</CATEGORYTEXT>
 <EAN>4051343124041</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová hlavice AM.PM Hit F059Y100 Chrome</PRODUCTNAME>
-<PRODUCT>Sprchová hlavice AM.PM Hit F059Y100 Chrome</PRODUCT>
+<PRODUCTNAME>Sprchová hlavice AM.PM Hit F059Y100, chrom</PRODUCTNAME>
+<PRODUCT>Sprchová hlavice AM.PM Hit F059Y100, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/shower-head-am-pm-hit-f059y100-chrome/</URL>
 <PRICE_VAT>712</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/361/9np2npn2vyhg8ske36gb8mgeg884drvt.jpg</IMGURL>
 <PRODUCTNO>F059Y100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromovaná dešťová sprcha AM.PM F059Y100 je určena k použití jako velkoplošná dešťová sprcha. Její průměr 200 mm poskytuje pohodlný střík. Proud vody rovnoměrně dopadá na sprchovou hlavici shora.Konstrukce trysky zajišťuje rovnoměrné rozložení vody během sprchování. Systém Air-In mísí vzduch s vodou, čímž zajišťuje plný střík a zároveň snižuje spotřebu vody.Tělo sprchové hlavice je vyrobeno z ABS plastu. Funkce Rub&Clean usnadňuje odstraňování vodního kamene z trysek. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromovaná dešťová sprcha AM.PM F059Y100 je určena k použití jako velkoplošná dešťová sprcha. Její průměr 200 mm poskytuje pohodlný střík. Proud vody rovnoměrně dopadá na sprchovou hlavici shora.Konstrukce trysky zajišťuje rovnoměrné rozložení vody během sprchování. Systém Air-In mísí vzduch s vodou, čímž zajišťuje plný střík a zároveň snižuje spotřebu vody.Tělo sprchové hlavice je vyrobeno z ABS plastu. Funkce Rub\u0026Clean usnadňuje odstraňování vodního kamene z trysek. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>200 mm</VAL>
@@ -3625,7 +3625,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -3642,14 +3642,14 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice</CATEGORYTEXT>
 <EAN>4051343123907</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová hlavice AM.PM Play F028Y000 Chrome</PRODUCTNAME>
-<PRODUCT>Sprchová hlavice AM.PM Play F028Y000 Chrome</PRODUCT>
+<PRODUCTNAME>Sprchová hlavice AM.PM Play F028Y000, chrom</PRODUCTNAME>
+<PRODUCT>Sprchová hlavice AM.PM Play F028Y000, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/shower-head-am-pm-play-f028y000-chrome/</URL>
 <PRICE_VAT>227</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/8a9/uspxlu3jkj925n9uoe0lxh0q5m5rbksy.png</IMGURL>
 <PRODUCTNO>F028Y000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromová ruční sprcha AM.PM F028Y000 je navržena pro všestranné použití. Její průměr 105 mm poskytuje pohodlný proud vody. Kompaktní velikost umožňuje přesné ovládání.Pět režimů proudu - Sprej, EnerJet, Sprej + EnerJet, Masáž a Sprej + Masáž - vám umožňuje přepínat mezi stálým proudem a cílenějšími možnostmi. Systém Air-In mísí vzduch s vodou a zajišťuje plný proud při menší spotřebě vody.Sprchová hlavice je vyrobena z ABS plastu. Funkce Rub&Clean usnadňuje odstraňování vodního kamene z trysek. Povrchová úprava Everlast chrání povrch během každodenního používání. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromová ruční sprcha AM.PM F028Y000 je navržena pro všestranné použití. Její průměr 105 mm poskytuje pohodlný proud vody. Kompaktní velikost umožňuje přesné ovládání.Pět režimů proudu - Sprej, EnerJet, Sprej + EnerJet, Masáž a Sprej + Masáž - vám umožňuje přepínat mezi stálým proudem a cílenějšími možnostmi. Systém Air-In mísí vzduch s vodou a zajišťuje plný proud při menší spotřebě vody.Sprchová hlavice je vyrobena z ABS plastu. Funkce Rub\u0026Clean usnadňuje odstraňování vodního kamene z trysek. Povrchová úprava Everlast chrání povrch během každodenního používání. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>240 mm</VAL>
@@ -3667,7 +3667,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -3684,14 +3684,14 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice</CATEGORYTEXT>
 <EAN>4051343139007</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová hlavice AM.PM Play F029Y100 Chrome</PRODUCTNAME>
-<PRODUCT>Sprchová hlavice AM.PM Play F029Y100 Chrome</PRODUCT>
+<PRODUCTNAME>Sprchová hlavice AM.PM Play F029Y100, chrom</PRODUCTNAME>
+<PRODUCT>Sprchová hlavice AM.PM Play F029Y100, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/shower-head-am-pm-play-f029y100-chrome/</URL>
 <PRICE_VAT>454</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/7e4/iaziz1gjc9fs0qecvzr2cj1gky9pyvzi.jpg</IMGURL>
 <PRODUCTNO>F029Y100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Pohodlná velikost – průměr 118 mm poskytuje příjemný proud.3 typy proudu – Sprej, EnerJet a Sprej + Masáž; mezi nimi se jednoduše přepíná stisknutím tlačítka.Optimalizovaný tvar trysky – zajišťuje rovnoměrné rozložení vody během sprchování.Jednoduchá údržba trysky – Rub&Clean usnadňuje odstraňování vodního kamene.Lehká, pevná konstrukce – tělo sprchové hlavice je vyrobeno z ABS plastu.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Pohodlná velikost – průměr 118 mm poskytuje příjemný proud.3 typy proudu – Sprej, EnerJet a Sprej + Masáž; mezi nimi se jednoduše přepíná stisknutím tlačítka.Optimalizovaný tvar trysky – zajišťuje rovnoměrné rozložení vody během sprchování.Jednoduchá údržba trysky – Rub\u0026Clean usnadňuje odstraňování vodního kamene.Lehká, pevná konstrukce – tělo sprchové hlavice je vyrobeno z ABS plastu.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>265 mm</VAL>
@@ -3705,7 +3705,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -3722,14 +3722,14 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice</CATEGORYTEXT>
 <EAN>4051343139021</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová hlavice AM.PM Play F029Y122 Černá</PRODUCTNAME>
-<PRODUCT>Sprchová hlavice AM.PM Play F029Y122 Černá</PRODUCT>
+<PRODUCTNAME>Sprchová hlavice AM.PM Play F029Y122, černá</PRODUCTNAME>
+<PRODUCT>Sprchová hlavice AM.PM Play F029Y122, černá</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/shower-head-am-pm-play-f029y122-black/</URL>
 <PRICE_VAT>505</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ffa/oanrh5oynejfc1ku4sbe39n8nydd326u.jpg</IMGURL>
 <PRODUCTNO>F029Y122</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Pohodlná velikost – průměr 118 mm poskytuje příjemný proud.3 typy proudu – Sprej, EnerJet a Sprej + Masáž; mezi nimi se jednoduše přepíná stisknutím tlačítka.Optimalizovaný tvar trysky – zajišťuje rovnoměrné rozložení vody během sprchování.Jednoduchá údržba trysky – Rub&Clean usnadňuje odstraňování vodního kamene.Lehká, pevná konstrukce – tělo sprchové hlavice je vyrobeno z ABS plastu.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Pohodlná velikost – průměr 118 mm poskytuje příjemný proud.3 typy proudu – Sprej, EnerJet a Sprej + Masáž; mezi nimi se jednoduše přepíná stisknutím tlačítka.Optimalizovaný tvar trysky – zajišťuje rovnoměrné rozložení vody během sprchování.Jednoduchá údržba trysky – Rub\u0026Clean usnadňuje odstraňování vodního kamene.Lehká, pevná konstrukce – tělo sprchové hlavice je vyrobeno z ABS plastu.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>265 mm</VAL>
@@ -3743,7 +3743,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -3760,14 +3760,14 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice</CATEGORYTEXT>
 <EAN>4051343123969</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová hlavice AM.PM Play F058Y000 Chrome</PRODUCTNAME>
-<PRODUCT>Sprchová hlavice AM.PM Play F058Y000 Chrome</PRODUCT>
+<PRODUCTNAME>Sprchová hlavice AM.PM Play F058Y000, chrom</PRODUCTNAME>
+<PRODUCT>Sprchová hlavice AM.PM Play F058Y000, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/shower-head-am-pm-play-f058y000-chrome/</URL>
 <PRICE_VAT>584</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/7a0/1l22n51jneph82iirlni1uln85q5dp8m.jpg</IMGURL>
 <PRODUCTNO>F058Y000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromovaná sprchová hlavice AM.PM F058Y000 je určena k použití jako velkoplošná sprchová hlavice. Její průměr 250 mm poskytuje pohodlný stříkací proud. Proud vody rovnoměrně dopadá na sprchovou hlavici shora.Konstrukce trysky zajišťuje rovnoměrné rozložení vody během sprchování. Systém Air-In mísí vzduch s vodou, čímž zajišťuje plný stříkací proud a zároveň snižuje spotřebu vody.Tělo sprchové hlavice je vyrobeno z ABS plastu. Čistící funkce Rub&Clean usnadňuje odstraňování vodního kamene z trysek. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromovaná sprchová hlavice AM.PM F058Y000 je určena k použití jako velkoplošná sprchová hlavice. Její průměr 250 mm poskytuje pohodlný stříkací proud. Proud vody rovnoměrně dopadá na sprchovou hlavici shora.Konstrukce trysky zajišťuje rovnoměrné rozložení vody během sprchování. Systém Air-In mísí vzduch s vodou, čímž zajišťuje plný stříkací proud a zároveň snižuje spotřebu vody.Tělo sprchové hlavice je vyrobeno z ABS plastu. Čistící funkce Rub\u0026Clean usnadňuje odstraňování vodního kamene z trysek. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>250 mm</VAL>
@@ -3785,7 +3785,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -3832,7 +3832,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -3883,7 +3883,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -3903,8 +3903,8 @@
 <ITEM_ID>43552</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchová baterie AM.PM Flash FNA40000 Termostatická, Chrome</PRODUCTNAME>
-<PRODUCT>Sprchová baterie AM.PM Flash FNA40000 Termostatická, Chrome</PRODUCT>
+<PRODUCTNAME>Termostatická sprchová baterie AM.PM Flash FNA40000, chrom</PRODUCTNAME>
+<PRODUCT>Termostatická sprchová baterie AM.PM Flash FNA40000, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/shower-mixer-am-pm-flash-fna40000-thermostatic-chrome/</URL>
 <PRICE_VAT>5441</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/6dc/vfsu4unqjps3gtgda83cetawgdtrv1hb.jpg</IMGURL>
@@ -3928,7 +3928,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -3975,7 +3975,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4026,7 +4026,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4077,7 +4077,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4128,7 +4128,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4175,7 +4175,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4222,7 +4222,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4273,7 +4273,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4324,7 +4324,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4371,7 +4371,7 @@
 <VAL>5 let</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -4414,7 +4414,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4465,7 +4465,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4516,7 +4516,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4567,7 +4567,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4618,7 +4618,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4669,7 +4669,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4720,7 +4720,7 @@
 <VAL>Zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4770,7 +4770,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4821,7 +4821,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4850,7 +4850,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/86e/r0yfq90j94wvqs42myuspdhk4jzca817.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB20033</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[X-Joy S]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Bílá sprchová baterie AM.PM X-Joy S FXB20033 má mosazné tělo. Jednou pákou nastavíte průtok i teplotu vody. Šířka baterie je 215 mm.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>116 mm</VAL>
@@ -4872,7 +4872,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <PARAM>
@@ -4921,7 +4921,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -4938,15 +4938,15 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Sprchy a příslušenství | Sprchové hlavice</CATEGORYTEXT>
 <EAN>4051343100250</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Sprchový Systém AM.PM Hit F05TA100 chrom</PRODUCTNAME>
-<PRODUCT>Sprchový Systém AM.PM Hit F05TA100 chrom</PRODUCT>
+<PRODUCTNAME>Sprchový systém AM.PM Hit F05TA100 chrom</PRODUCTNAME>
+<PRODUCT>Sprchový systém AM.PM Hit F05TA100 chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/showerspot-am-pm-hit-f05ta100-chrome/</URL>
 <PRICE_VAT>507</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e54/36l72ugpqaia8522jzk4e0d1vpllflne.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b37/pb7wj3kdvt4r7ovhwhfm5tsg8gh6arkz.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F05TA100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromovaná dešťová sprcha AM.PM F05TA100 je určena k použití jako velkoplošná dešťová sprcha. Průměr 200 mm zajišťuje pohodlný proud vody. Proud vody je rovnoměrně rozložen po celém těle sprchy.Konstrukce trysek zajišťuje rovnoměrné rozložení vody během sprchování. Systém Air-In mísí vzduch s vodou, čímž zajišťuje plný proud a zároveň snižuje spotřebu vody.Tělo sprchy je vyrobeno z ABS plastu. Funkce Rub&Clean usnadňuje odstraňování vodního kamene z trysek. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromovaná dešťová sprcha AM.PM F05TA100 je určena k použití jako velkoplošná dešťová sprcha. Průměr 200 mm zajišťuje pohodlný proud vody. Proud vody je rovnoměrně rozložen po celém těle sprchy.Konstrukce trysek zajišťuje rovnoměrné rozložení vody během sprchování. Systém Air-In mísí vzduch s vodou, čímž zajišťuje plný proud a zároveň snižuje spotřebu vody.Tělo sprchy je vyrobeno z ABS plastu. Funkce Rub\u0026Clean usnadňuje odstraňování vodního kamene z trysek. Na tento model se vztahuje 2letá záruka výrobce.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Výška</PARAM_NAME>
 <VAL>57 mm</VAL>
@@ -4968,7 +4968,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>ABS plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5018,7 +5018,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5069,7 +5069,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5120,7 +5120,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5169,7 +5169,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5220,7 +5220,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5271,7 +5271,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5322,7 +5322,7 @@
 <VAL>Na zeď</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Kovová slitina, Sklo</VAL>
 </PARAM>
 <DELIVERY>
@@ -5369,7 +5369,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <DELIVERY>
@@ -5416,7 +5416,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <DELIVERY>
@@ -5465,11 +5465,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -5521,7 +5521,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5570,11 +5570,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -5626,7 +5626,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5679,7 +5679,7 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -5767,7 +5767,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5816,7 +5816,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5864,7 +5864,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5914,7 +5914,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -5963,7 +5963,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika, Nerezová ocel, Plast</VAL>
 </PARAM>
 <DELIVERY>
@@ -6008,12 +6008,12 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>4 v Radě</VAL>
+<VAL>4 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6058,12 +6058,12 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>1 v Radě</VAL>
+<VAL>1 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6109,12 +6109,12 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>5 v Radě</VAL>
+<VAL>5 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6159,12 +6159,12 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>5 v Radě</VAL>
+<VAL>5 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6204,12 +6204,12 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>2 v Radě</VAL>
+<VAL>2 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6254,12 +6254,12 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>1 v Radě</VAL>
+<VAL>1 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6305,12 +6305,12 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
-<VAL>4 v Radě</VAL>
+<VAL>4 v řadě</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -6355,7 +6355,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -6406,7 +6406,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -6457,7 +6457,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -6508,7 +6508,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -6558,7 +6558,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Slitina kovu</VAL>
 </PARAM>
 <PARAM>
@@ -6603,7 +6603,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -6697,11 +6697,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -6760,11 +6760,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Glazovaný porcelán</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -6789,8 +6789,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <EAN>4051343123891</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závěsné WC AM.PM Flash CNA1901PSC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCTNAME>
-<PRODUCT>Závěsné WC AM.PM Flash CNA1901PSC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCT>
+<PRODUCTNAME>Závěsné WC AM.PM Flash CNA1901PSC, bezokrajové, se sedátkem Softclose, bílé</PRODUCTNAME>
+<PRODUCT>Závěsné WC AM.PM Flash CNA1901PSC, bezokrajové, se sedátkem Softclose, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/wall-hung-toilet-am-pm-flash-cna1901psc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>3903</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/a8b/pdd51k9eu895mtqwg8lyhe0l00lyxjos.png</IMGURL>
@@ -6815,7 +6815,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
@@ -6865,11 +6865,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -6890,8 +6890,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <EAN>4051343140348</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závěsné WC AM.PM Func CFA1902PSC Tornado bezokrajové, se sedátkem Microlift, bílá</PRODUCTNAME>
-<PRODUCT>Závěsné WC AM.PM Func CFA1902PSC Tornado bezokrajové, se sedátkem Microlift, bílá</PRODUCT>
+<PRODUCTNAME>Závěsné WC AM.PM Func CFA1902PSC Tornado bezokrajové, se sedátkem Microlift, bílé</PRODUCTNAME>
+<PRODUCT>Závěsné WC AM.PM Func CFA1902PSC Tornado bezokrajové, se sedátkem Microlift, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/wall-hung-toilet-am-pm-func-cfa1902psc-tornado-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>4583</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1d3/8gf95vyn1wvhw31r2h09mosehz4bzyw1.jpg</IMGURL>
@@ -6924,11 +6924,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Glazovaný porcelán</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -6986,11 +6986,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -7015,8 +7015,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <EAN>4051343123860</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závěsné WC AM.PM Gem CGA1901PSC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCTNAME>
-<PRODUCT>Závěsné WC AM.PM Gem CGA1901PSC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCT>
+<PRODUCTNAME>Závěsné WC AM.PM Gem CGA1901PSC, bezokrajové, se sedátkem Softclose, bílé</PRODUCTNAME>
+<PRODUCT>Závěsné WC AM.PM Gem CGA1901PSC, bezokrajové, se sedátkem Softclose, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/wall-hung-toilet-am-pm-gem-cga1901psc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>4270</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/178/6sgupovbvt1qu3xv7eqoskk3j50qeve0.png</IMGURL>
@@ -7041,65 +7041,8 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>DPD</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-<DELIVERY>
-<DELIVERY_ID>DHL</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>43101</ITEM_ID>
-<CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závěsné WC AM.PM Hit CTA1700SC bezokrajové, se sedátkem Microlift, bílé</PRODUCTNAME>
-<PRODUCT>Závěsné WC AM.PM Hit CTA1700SC bezokrajové, se sedátkem Microlift, bílé</PRODUCT>
-<URL>https://ampm-store.com/cz_cz/catalog/wall-hung-toilet-am-pm-hit-cta1700sc-rimless-with-microlift-seat-white/</URL>
-<PRICE_VAT>3931</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/740/pwv8lf6q5rq1dy9s754tg7nzfzbonjww.jpg</IMGURL>
-<PRODUCTNO>CTA1700SC</PRODUCTNO>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Šířka</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Záruka</PARAM_NAME>
-<VAL>5 let</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Barva</PARAM_NAME>
-<VAL>Bílá</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Typ instalace</PARAM_NAME>
-<VAL>Závěsné</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bez okrajů</PARAM_NAME>
-<VAL>Ano</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
-<VAL>Porcelán, Keramika</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
-<VAL>Ano</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Systém proti rozstřiku</PARAM_NAME>
-<VAL>Ano</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bidet funkce</PARAM_NAME>
-<VAL>Ne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
@@ -7141,7 +7084,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
@@ -7158,8 +7101,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <EAN>4051343123853</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závěsné WC AM.PM Spirit V2.0 CSB190P0SC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCTNAME>
-<PRODUCT>Závěsné WC AM.PM Spirit V2.0 CSB190P0SC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCT>
+<PRODUCTNAME>Závěsné WC AM.PM Spirit V2.0 CSB190P0SC, bezokrajové, se sedátkem Softclose, bílé</PRODUCTNAME>
+<PRODUCT>Závěsné WC AM.PM Spirit V2.0 CSB190P0SC, bezokrajové, se sedátkem Softclose, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/wall-hung-toilet-am-pm-spirit-v2-0-csb190p0sc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>4315</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/c70/vh28axnluork0iz248ru8vncy22hbmto.png</IMGURL>
@@ -7184,7 +7127,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
@@ -7236,11 +7179,11 @@
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Microlift</PARAM_NAME>
+<PARAM_NAME>Pomalé sklápění sedátka</PARAM_NAME>
 <VAL>Ano</VAL>
 </PARAM>
 <PARAM>
@@ -7264,8 +7207,8 @@
 <ITEM_ID>43510</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | WC a příslušenství | Záchody</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Závěsné WC AM.PM X-Joy S CXB1701SC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCTNAME>
-<PRODUCT>Závěsné WC AM.PM X-Joy S CXB1701SC Bezokrajová, se sedátkem Softclose, Bílá</PRODUCT>
+<PRODUCTNAME>Závěsné WC AM.PM X-Joy S CXB1701SC, bezokrajové, se sedátkem Softclose, bílé</PRODUCTNAME>
+<PRODUCT>Závěsné WC AM.PM X-Joy S CXB1701SC, bezokrajové, se sedátkem Softclose, bílé</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/wall-hung-toilet-am-pm-x-joy-s-cxb1701sc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>5033</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/925/s801jepe7ewkx5ujvgxkif8wqwlw4e1s.png</IMGURL>
@@ -7290,7 +7233,7 @@
 <VAL>Bílá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Porcelán, Keramika</VAL>
 </PARAM>
 <DELIVERY>
@@ -7337,7 +7280,7 @@
 <VAL>100 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>MDF, dřevotřískové desky</VAL>
 </PARAM>
 <DELIVERY>
@@ -7384,7 +7327,7 @@
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>MDF, dřevotřískové desky</VAL>
 </PARAM>
 <DELIVERY>
@@ -7431,7 +7374,7 @@
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>MDF, dřevotřískové desky</VAL>
 </PARAM>
 <DELIVERY>
@@ -7478,7 +7421,7 @@
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>MDF, dřevotřískové desky</VAL>
 </PARAM>
 <DELIVERY>
@@ -7525,7 +7468,7 @@
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>MDF, dřevotřískové desky</VAL>
 </PARAM>
 <DELIVERY>
@@ -7572,7 +7515,7 @@
 <VAL>60 cm</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>MDF, dřevotřískové desky</VAL>
 </PARAM>
 <DELIVERY>
@@ -7589,8 +7532,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343121415</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM Flash FNA91000 Vysoký, Chrome</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM Flash FNA91000 Vysoký, Chrome</PRODUCT>
+<PRODUCTNAME>Vysoká umyvadlová baterie AM.PM Flash FNA91000, chrom</PRODUCTNAME>
+<PRODUCT>Vysoká umyvadlová baterie AM.PM Flash FNA91000, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-flash-fna91000-high-chrome/</URL>
 <PRICE_VAT>2434</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/830/knmcbkx5zv33vbjkd30xgyhf8aiernps.jpg</IMGURL>
@@ -7615,7 +7558,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7632,8 +7575,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343121026</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM Hit FTA02800 Chrome</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM Hit FTA02800 Chrome</PRODUCT>
+<PRODUCTNAME>Umyvadlová baterie AM.PM Hit FTA02800, chrom</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM Hit FTA02800, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-hit-fta02800-chrome/</URL>
 <PRICE_VAT>1190</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/c84/59hypmte7esrkl2e7n4a0niz180l1nzl.png</IMGURL>
@@ -7658,7 +7601,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7675,8 +7618,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343123174</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM Hit FTA02822 Černá</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM Hit FTA02822 Černá</PRODUCT>
+<PRODUCTNAME>Umyvadlová baterie AM.PM Hit FTA02822, černá</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM Hit FTA02822, černá</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-hit-fta02822-black/</URL>
 <PRICE_VAT>1311</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/179/7ub7oeat9tl3wy9glqq9bvotagja6ng2.png</IMGURL>
@@ -7701,7 +7644,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7718,8 +7661,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343093279</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM Spike FPA02100 Chrome</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM Spike FPA02100 Chrome</PRODUCT>
+<PRODUCTNAME>Umyvadlová baterie AM.PM Spike FPA02100, chrom</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM Spike FPA02100, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-spike-fpa02100-chrome/</URL>
 <PRICE_VAT>854</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/f0f/80z0l4zzssriahyn0hdma9mqkxqs9u9d.jpg</IMGURL>
@@ -7744,7 +7687,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7761,8 +7704,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343099219</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM Spike FPA02122 Černá</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM Spike FPA02122 Černá</PRODUCT>
+<PRODUCTNAME>Umyvadlová baterie AM.PM Spike FPA02122, černá</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM Spike FPA02122, černá</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-spike-fpa02122-black/</URL>
 <PRICE_VAT>1165</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/de4/b9ugsbm669orscglkvlle3hdll4mahjy.jpg</IMGURL>
@@ -7787,7 +7730,7 @@
 <VAL>Černá</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7803,8 +7746,8 @@
 <ITEM_ID>43530</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM X-Joy FXA02144 Růžové zlato</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM X-Joy FXA02144 Růžové zlato</PRODUCT>
+<PRODUCTNAME>Umyvadlová baterie AM.PM X-Joy FXA02144, růžové zlato</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM X-Joy FXA02144, růžové zlato</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-x-joy-fxa02144-rose-gold/</URL>
 <PRICE_VAT>2087</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/bfb/uj6a5ij2pz342uvq7hms2y2gz2c5nd19.png</IMGURL>
@@ -7828,7 +7771,7 @@
 <VAL>Růžové zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7845,8 +7788,8 @@
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343073349</EAN>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM X-Joy FXA92044 Vysoký, Růžové zlato</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM X-Joy FXA92044 Vysoký, Růžové zlato</PRODUCT>
+<PRODUCTNAME>Vysoká umyvadlová baterie AM.PM X-Joy FXA92044, růžové zlato</PRODUCTNAME>
+<PRODUCT>Vysoká umyvadlová baterie AM.PM X-Joy FXA92044, růžové zlato</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-x-joy-fxa92044-high-rose-gold/</URL>
 <PRICE_VAT>1981</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/2b6/4cudoewngt3u29n57grkbjg90rxmjpco.png</IMGURL>
@@ -7871,7 +7814,7 @@
 <VAL>Růžové zlato</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>
@@ -7887,8 +7830,8 @@
 <ITEM_ID>43532</ITEM_ID>
 <CATEGORYTEXT>Heureka.cz | Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Umyvadlový ventil AM.PM X-Joy FXT82500 Chrome</PRODUCTNAME>
-<PRODUCT>Umyvadlový ventil AM.PM X-Joy FXT82500 Chrome</PRODUCT>
+<PRODUCTNAME>Umyvadlová baterie AM.PM X-Joy FXT82500, chrom</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM X-Joy FXT82500, chrom</PRODUCT>
 <URL>https://ampm-store.com/cz_cz/catalog/washbasin-tap-am-pm-x-joy-fxt82500-chrome/</URL>
 <PRICE_VAT>1837</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/resize_cache/iblock/d99/570_570_0/81kkf3qh01mxqg1127gecpqmg6nugqlq.jpg</IMGURL>
@@ -7917,7 +7860,7 @@
 <VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Materiál</PARAM_NAME>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
 <VAL>Mosaz</VAL>
 </PARAM>
 <DELIVERY>

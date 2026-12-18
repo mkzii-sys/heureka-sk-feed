@@ -35,11 +35,11 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Wysoko do misek</VAL>
+<VAL>Wysoka do umywalki nablatowej</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -81,7 +81,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
@@ -127,7 +127,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -135,7 +135,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Wysoko do misek</VAL>
+<VAL>Wysoka do umywalki nablatowej</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -181,7 +181,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -219,7 +219,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -235,18 +235,17 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>30871</ITEM_ID>
+<ITEM_ID>30867</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
-<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
-<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa82122-single-lever-with-bottom-valve-black/</URL>
-<PRICE_VAT>247</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/d05/p05vn0v3pd2zq7gupyalz2lhnlpo7cpx.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ae3/6fanvpkeci4w41611mcvnpdzzxmptgkm.jpg</IMGURL_ALTERNATIVE>
-<PRODUCTNO>FXA82122</PRODUCTNO>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA02199 jednouchwytowa, złota</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA02199 jednouchwytowa, złota</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa02199-single-lever-gold/</URL>
+<PRICE_VAT>298</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/af3/bniiasbqdtgafmfaeh10ex5tpesd9zph.png</IMGURL>
+<PRODUCTNO>FXA02199</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Złota bateria umywalkowa X-Joy marki AM.PM (FXA02199) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, wspomagając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Proporcje, zoptymalizowane zgodnie z zasadą Smart-Angle, łączą wysokość, zasięg i kąt baterii w harmonijną formę. Złote wykończenie nadaje ciepły, wyrazisty akcent w obszarze umywalki.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>149 mm</VAL>
@@ -257,7 +256,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>44 mm</VAL>
+<VAL>40 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Gwarancja</PARAM_NAME>
@@ -265,11 +264,11 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
-<VAL>Czarny</VAL>
+<VAL>Złoto</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -319,7 +318,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -369,7 +368,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -377,7 +376,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Wysoko do misek</VAL>
+<VAL>Wysoka do umywalki nablatowej</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -388,8 +387,8 @@
 <ITEM_ID>30875</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA92099 wysoki, zlatá</PRODUCTNAME>
-<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA92099 wysoki, zlatá</PRODUCT>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA92099 wysoka, złota</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA92099 wysoka, złota</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa92099-tall-gold/</URL>
 <PRICE_VAT>515</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/0f4/6y47ebht0i95muxts4hkpmaewg3v5txc.jpg</IMGURL>
@@ -419,7 +418,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -427,7 +426,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Wysoko do misek</VAL>
+<VAL>Wysoka do umywalki nablatowej</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -465,7 +464,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -473,7 +472,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Wysoko do misek</VAL>
+<VAL>Wysoka do umywalki nablatowej</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -515,7 +514,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -523,7 +522,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Wysoko do misek</VAL>
+<VAL>Wysoka do umywalki nablatowej</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -569,7 +568,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -619,7 +618,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -669,7 +668,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -719,7 +718,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -769,7 +768,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Do zlewu lub blatu</VAL>
+<VAL>Na umywalce lub blacie</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -1433,8 +1432,8 @@
 <ITEM_ID>30905</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie wannowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM X-Joy FXA10099 jednouchwytowa, zlatá</PRODUCTNAME>
-<PRODUCT>Bateria wannowa i prysznicowa AM.PM X-Joy FXA10099 jednouchwytowa, zlatá</PRODUCT>
+<PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM X-Joy FXA10099 jednouchwytowa, złota</PRODUCTNAME>
+<PRODUCT>Bateria wannowa i prysznicowa AM.PM X-Joy FXA10099 jednouchwytowa, złota</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-x-joy-fxa10099-single-lever-white/</URL>
 <PRICE_VAT>387</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1f9/r0ffhofjd72xx5rqaqxkztcw4x3a01df.jpg</IMGURL>
@@ -1479,8 +1478,8 @@
 <ITEM_ID>30929</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie wannowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM X-Joy FXA15000 s ručnou sprchou, chrom</PRODUCTNAME>
-<PRODUCT>Bateria wannowa i prysznicowa AM.PM X-Joy FXA15000 s ručnou sprchou, chrom</PRODUCT>
+<PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM X-Joy FXA15000 z rączką prysznicową, chrom</PRODUCTNAME>
+<PRODUCT>Bateria wannowa i prysznicowa AM.PM X-Joy FXA15000 z rączką prysznicową, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-x-joy-fxa15000-with-hand-shower-chrome/</URL>
 <PRICE_VAT>460</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/7e1/nlvobxxv06cr8h3w3xbvuj9rao4ejwt1.jpg</IMGURL>
@@ -1620,8 +1619,8 @@
 <ITEM_ID>30832</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie podtynkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Wbudowana bateria umywalkowa AM.PM Gem FPA72600 jednouchwytowa, ukryty, chrom</PRODUCTNAME>
-<PRODUCT>Wbudowana bateria umywalkowa AM.PM Gem FPA72600 jednouchwytowa, ukryty, chrom</PRODUCT>
+<PRODUCTNAME>Bateria umywalkowa podtynkowa AM.PM Gem FPA72600 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa podtynkowa AM.PM Gem FPA72600 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-basin-mixer-am-pm-gem-fpa72600-single-lever-chrome/</URL>
 <PRICE_VAT>491</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/aa5/dahqt9p55qmzzxeiy3a95ig9xgzg77ov.jpg</IMGURL>
@@ -1663,8 +1662,8 @@
 <ITEM_ID>30869</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie podtynkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Wbudowana bateria umywalkowa AM.PM X-Joy FXA72600 chrom</PRODUCTNAME>
-<PRODUCT>Wbudowana bateria umywalkowa AM.PM X-Joy FXA72600 chrom</PRODUCT>
+<PRODUCTNAME>Bateria umywalkowa podtynkowa AM.PM X-Joy FXA72600 chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa podtynkowa AM.PM X-Joy FXA72600 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-basin-mixer-am-pm-x-joy-fxa72600-chrome/</URL>
 <PRICE_VAT>427</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ada/ec237vyh6wmngkd82ue82phx9w316gti.jpg</IMGURL>
@@ -1799,8 +1798,8 @@
 <ITEM_ID>30815</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie podtynkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria podtynkowa AM.PM X-Joy S FXB45000 jednouchwytowa, ukryty, chrom</PRODUCTNAME>
-<PRODUCT>Bateria podtynkowa AM.PM X-Joy S FXB45000 jednouchwytowa, ukryty, chrom</PRODUCT>
+<PRODUCTNAME>Bateria podtynkowa AM.PM X-Joy S FXB45000 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria podtynkowa AM.PM X-Joy S FXB45000 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb45000-single-lever-chrome/</URL>
 <PRICE_VAT>354</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/059/8m0u9t2a081voe4tfk7i6lbm9ckcx2gg.jpg</IMGURL>
@@ -1844,8 +1843,8 @@
 <ITEM_ID>30816</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie podtynkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria podtynkowa AM.PM X-Joy S FXB45022 jednouchwytowa, ukryty, czarna</PRODUCTNAME>
-<PRODUCT>Bateria podtynkowa AM.PM X-Joy S FXB45022 jednouchwytowa, ukryty, czarna</PRODUCT>
+<PRODUCTNAME>Bateria podtynkowa AM.PM X-Joy S FXB45022 jednouchwytowa, czarna</PRODUCTNAME>
+<PRODUCT>Bateria podtynkowa AM.PM X-Joy S FXB45022 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb45022-single-lever-black/</URL>
 <PRICE_VAT>311</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/659/zdhurpo1b1zti452kcyb95na23ihclv8.jpg</IMGURL>
@@ -1954,7 +1953,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -1996,7 +1995,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -2229,8 +2228,8 @@
 <ITEM_ID>30644</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Akcesoria łazienkowe | Kubki na szczoteczki</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Szklany kubek na szczoteczki AM.PM Gem AGA34322 montowany na ścianie, czarna</PRODUCTNAME>
-<PRODUCT>Szklany kubek na szczoteczki AM.PM Gem AGA34322 montowany na ścianie, czarna</PRODUCT>
+<PRODUCTNAME>Szklany kubek na szczoteczki AM.PM Gem AGA34322, ścienny, czarny</PRODUCTNAME>
+<PRODUCT>Szklany kubek na szczoteczki AM.PM Gem AGA34322, ścienny, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/glass-toothbrush-cup-am-pm-gem-aga34322-wall-mounted-black/</URL>
 <PRICE_VAT>67</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1b7/7utwc3b38xtyymvr5cpjn2r0k0pjw3sf.jpg</IMGURL>
@@ -2449,7 +2448,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Stal nierdzewna, Bez rdzy, Tworzywo ABS</VAL>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -2500,7 +2499,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Stal nierdzewna, Bez rdzy, Tworzywo ABS</VAL>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -2644,7 +2643,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Stal nierdzewna, Bez rdzy, Tworzywo ABS</VAL>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -2686,7 +2685,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Stal nierdzewna, Bez rdzy, Tworzywo ABS</VAL>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -2736,7 +2735,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Stal nierdzewna, Bez rdzy, Tworzywo ABS</VAL>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -3483,8 +3482,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>1250 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>1200</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -3513,8 +3512,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>1500 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>1500</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -3543,8 +3542,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>1500 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>1500</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -3573,8 +3572,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>1500 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>1500</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -3602,8 +3601,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>1750 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>1750</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -3632,8 +3631,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>1750 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>1750</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -3661,8 +3660,8 @@
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
 <PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>2000 mm</VAL>
+<PARAM_NAME>Długość węża (mm)</PARAM_NAME>
+<VAL>2000</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
@@ -4497,8 +4496,8 @@
 <ITEM_ID>30951</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie prysznicowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Bateria prysznicowa AM.PM X-Joy FXA40099 termostat, zlatá</PRODUCTNAME>
-<PRODUCT>Bateria prysznicowa AM.PM X-Joy FXA40099 termostat, zlatá</PRODUCT>
+<PRODUCTNAME>Bateria prysznicowa AM.PM X-Joy FXA40099 termostatyczna, złota</PRODUCTNAME>
+<PRODUCT>Bateria prysznicowa AM.PM X-Joy FXA40099 termostatyczna, złota</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-x-joy-fxa40099-thermostat-chrome/</URL>
 <PRICE_VAT>734</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/c41/e7s7pvmluxcwveknzmdd7j244mtd2hqk.jpg</IMGURL>
@@ -4764,7 +4763,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -4826,7 +4825,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -4888,7 +4887,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -4951,7 +4950,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5013,7 +5012,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5152,7 +5151,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5244,7 +5243,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5387,7 +5386,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5403,15 +5402,15 @@
 <ITEM_ID>30746</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Prysznice | Drążki prysznicowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>System prysznicowy AM.PM Hit F07TA422 czarna</PRODUCTNAME>
-<PRODUCT>System prysznicowy AM.PM Hit F07TA422 czarna</PRODUCT>
+<PRODUCTNAME>System prysznicowy AM.PM Hit F07TA422 czarny</PRODUCTNAME>
+<PRODUCT>System prysznicowy AM.PM Hit F07TA422 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-hit-f07ta422-with-thermostatic-shower-mixer-black/</URL>
 <PRICE_VAT>898</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/623/i4xrg4zo3ad6n0omss99sf151xesezv9.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/867/aczr1413flw5eizvoq10qw9w5chhr32a.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07TA422</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Zestaw prysznicowy AM.PM Gem oferuje nowy wymiar komfortu podczas kąpieli. Prostota, funkcjonalność i innowacja.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw prysznicowy AM.PM oferuje nowy wymiar komfortu podczas kąpieli. Prostota, funkcjonalność i innowacja.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>1030 mm</VAL>
@@ -5445,7 +5444,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5492,7 +5491,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Typ wylewki</PARAM_NAME>
-<VAL>Krátky rotačný</VAL>
+<VAL>Krótka, obrotowa</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -5503,7 +5502,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -5561,7 +5560,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5618,7 +5617,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5676,7 +5675,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5726,7 +5725,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Typ wylewki</PARAM_NAME>
-<VAL>Krátky rotačný</VAL>
+<VAL>Krótka, obrotowa</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -5737,7 +5736,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -5790,7 +5789,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5840,7 +5839,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5856,8 +5855,8 @@
 <ITEM_ID>30762</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Prysznice | Drążki prysznicowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>System prysznicowy AM.PM X-Joy F07XA422 z termostatyczną baterią prysznicową, czarna</PRODUCTNAME>
-<PRODUCT>System prysznicowy AM.PM X-Joy F07XA422 z termostatyczną baterią prysznicową, czarna</PRODUCT>
+<PRODUCTNAME>System prysznicowy AM.PM X-Joy F07XA422 z termostatyczną baterią prysznicową, czarny</PRODUCTNAME>
+<PRODUCT>System prysznicowy AM.PM X-Joy F07XA422 z termostatyczną baterią prysznicową, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-x-joy-f07xa422-with-thermostatic-shower-mixer-black/</URL>
 <PRICE_VAT>1330</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/79d/wabct4t45nqt3z88rty36qkibnbpbd3c.jpg</IMGURL>
@@ -5890,7 +5889,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Nie</VAL>
 </PARAM>
 <PARAM>
@@ -5937,7 +5936,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Typ wylewki</PARAM_NAME>
-<VAL>Krátky rotačný</VAL>
+<VAL>Krótka, obrotowa</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
@@ -5948,7 +5947,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Z wyciąganą wylewką</PARAM_NAME>
+<PARAM_NAME>Z wylewką</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -6245,8 +6244,8 @@
 <ITEM_ID>31635</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM Above CAB1900PSC Tornado bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM Above CAB1900PSC Tornado bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Above CAB1900PSC Tornado, bezkołnierzowa, z deską Microlift, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Above CAB1900PSC Tornado, bezkołnierzowa, z deską Microlift, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toaleta-podwieszana-wc-am-pm-above-cab1900psc-tornado-bezobrze-owa-z-siedziskiem-microlift-bia-a/</URL>
 <PRICE_VAT>985</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/76d/6w5bnu714lylxuu35p8l6j6w432jizal.png</IMGURL>
@@ -6283,7 +6282,7 @@
 <VAL>Porcelana, Ceramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -6381,7 +6380,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Stop metali</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -6509,7 +6508,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Stop metali</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -6739,10 +6738,10 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -6980,7 +6979,7 @@
 <VAL>Porcelana szkliwiona</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -7024,7 +7023,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7071,10 +7070,10 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -7118,7 +7117,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7158,7 +7157,7 @@
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -7406,7 +7405,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7443,7 +7442,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7480,7 +7479,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7517,7 +7516,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7554,7 +7553,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Plastikowy</VAL>
+<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -7596,7 +7595,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Stop metali</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
@@ -7642,7 +7641,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Stop metali</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
@@ -8015,11 +8014,11 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Stop metali</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Słupiek</VAL>
+<VAL>Drążek</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -8061,11 +8060,11 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Zliatina kovu</VAL>
+<VAL>Stop metali</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Słupiek</VAL>
+<VAL>Drążek</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -8112,7 +8111,7 @@
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
-<VAL>Słupiek</VAL>
+<VAL>Drążek</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -8581,8 +8580,8 @@
 <ITEM_ID>32136</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM Flash CNA1901PMBSC Tornado bezobrzeżowa, z siedziskiem Microlift, czarna</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM Flash CNA1901PMBSC Tornado bezobrzeżowa, z siedziskiem Microlift, czarna</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Flash CNA1901PMBSC Tornado, bezkołnierzowa, z deską Microlift, czarna</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Flash CNA1901PMBSC Tornado, bezkołnierzowa, z deską Microlift, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-flash-cna1901pmbsc-tornado-rimless-with-microlift-seat-black/</URL>
 <PRICE_VAT>1480</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/f8b/pg2gtrc1yl4waru09mx1zm0vhei0z4fj.jpg</IMGURL>
@@ -8619,7 +8618,7 @@
 <VAL>Porcelana szkliwiona</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -8639,8 +8638,8 @@
 <ITEM_ID>31089</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Wisząca toaleta AM.PM Flash CNA1901PSC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCTNAME>
-<PRODUCT>Wisząca toaleta AM.PM Flash CNA1901PSC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Flash CNA1901PSC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Flash CNA1901PSC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-flash-cna1901psc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>1030</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/442/4f7jr6ud8wig2b7ohctko6z4j89wc0xq.jpg</IMGURL>
@@ -8677,8 +8676,8 @@
 <ITEM_ID>30778</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM Func CFA1700MBSC bezobrzeżowa, z siedziskiem Microlift, czarna</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM Func CFA1700MBSC bezobrzeżowa, z siedziskiem Microlift, czarna</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Func CFA1700MBSC, bezkołnierzowa, z deską Microlift, czarna</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Func CFA1700MBSC, bezkołnierzowa, z deską Microlift, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-func-cfa1700mbsc-rimless-with-microlift-seat-black/</URL>
 <PRICE_VAT>1453</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/664/hzyjqkgcxwnkmmalo5k2iuvaor8xc97e.jpg</IMGURL>
@@ -8716,7 +8715,7 @@
 <VAL>Porcelana, Ceramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -8732,8 +8731,8 @@
 <ITEM_ID>32102</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM Func CFA1902PSC Tornado bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM Func CFA1902PSC Tornado bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Func CFA1902PSC Tornado, bezkołnierzowa, z deską Microlift, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Func CFA1902PSC Tornado, bezkołnierzowa, z deską Microlift, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-func-cfa1902psc-tornado-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>1210</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1d3/8gf95vyn1wvhw31r2h09mosehz4bzyw1.jpg</IMGURL>
@@ -8766,7 +8765,7 @@
 <VAL>Porcelana szkliwiona</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -8786,8 +8785,8 @@
 <ITEM_ID>30780</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM Gem CGA1700SC bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM Gem CGA1700SC bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Gem CGA1700SC, bezkołnierzowa, z deską Microlift, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Gem CGA1700SC, bezkołnierzowa, z deską Microlift, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-gem-cga1700sc-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>1040</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/5c6/d2qljj9hpaiwsoq6wfwvh06cez3gf8sx.jpg</IMGURL>
@@ -8824,7 +8823,7 @@
 <VAL>Porcelana, Ceramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -8844,8 +8843,8 @@
 <ITEM_ID>31090</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Wisząca toaleta AM.PM Gem CGA1901PSC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCTNAME>
-<PRODUCT>Wisząca toaleta AM.PM Gem CGA1901PSC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Gem CGA1901PSC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Gem CGA1901PSC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-gem-cga1901psc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>789</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b0f/51wkxc1go5hrrxy0wkqx0dnunofeqhra.jpg</IMGURL>
@@ -8879,69 +8878,11 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>30781</ITEM_ID>
-<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM Hit CTA1700SC bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM Hit CTA1700SC bezobrzeżowa, z siedziskiem Microlift, biała</PRODUCT>
-<URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-hit-cta1700sc-rimless-with-microlift-seat-white/</URL>
-<PRICE_VAT>484</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/93c/vujlu8wm2g6bywztmh3mlvzukhtyy3ye.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e24/23wgtmcauhp8lw5m9rgs20lxdt3e39q3.jpg</IMGURL_ALTERNATIVE>
-<PRODUCTNO>CTA1700SC</PRODUCTNO>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Modny, dynamiczny, organiczny design o modnym kształcie. Miska zachwyca już na pierwszy rzut oka naturalnymi formami, harmonijnymi proporcjami i dynamicznymi liniami.FlashClean to nowa generacja toalet bezkołnierzowych bez użycia plastiku: 100% higieny, 0% rozpryskiwania.Nowoczesny design smukłej deski sedesowej typu sandwich z mechanizmem szybkiego demontażu za pomocą jednego przycisku. Deska sedesowa wykonana jest z odpornego na zarysowania duroplastu, który w połączeniu z uchwytami ze stali nierdzewnej zapewnia trwałość deski.Pokrowiec na deskę sedesową nie jest przeznaczony do użytku jako deska sedesowa; służy jedynie do przykrycia muszli klozetowej.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>wysokość</PARAM_NAME>
-<VAL>360 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>głębokość</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Kolor</PARAM_NAME>
-<VAL>Biały</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Sposób montażu</PARAM_NAME>
-<VAL>Podwieszane</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bez obrzeża</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>System antyrozpryskowy</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Funkcja bidetu</PARAM_NAME>
-<VAL>Nie</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>Kurier</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>31619</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta wisząca AM.PM Like CLA1900PSC Tornado bezramkowe, z siedziskiem Microlift, białe</PRODUCTNAME>
-<PRODUCT>Toaleta wisząca AM.PM Like CLA1900PSC Tornado bezramkowe, z siedziskiem Microlift, białe</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Like CLA1900PSC Tornado, bezkołnierzowa, z deską Microlift, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Like CLA1900PSC Tornado, bezkołnierzowa, z deską Microlift, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-like-cla1900psc-rimless-with-microlift-seat-white/</URL>
 <PRICE_VAT>883</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/f9e/p8qaoc0808qvkcoth88eu3zuvp1j7cgh.png</IMGURL>
@@ -8978,7 +8919,7 @@
 <VAL>Porcelana, Ceramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -8998,8 +8939,8 @@
 <ITEM_ID>31087</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Wisząca toaleta AM.PM Spirit V2.0 CSB190P0SC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCTNAME>
-<PRODUCT>Wisząca toaleta AM.PM Spirit V2.0 CSB190P0SC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM Spirit V2.0 CSB190P0SC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM Spirit V2.0 CSB190P0SC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-spirit-v2-0-csb190p0sc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>1139</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e23/qmulhomh3ssozht0a89uv3g6ofxapdt8.jpg</IMGURL>
@@ -9036,15 +8977,15 @@
 <ITEM_ID>30787</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Toaleta podwieszana WC AM.PM X-Joy CXB1700MBSC bezobrzeżowa, z siedziskiem Microlift, czarna</PRODUCTNAME>
-<PRODUCT>Toaleta podwieszana WC AM.PM X-Joy CXB1700MBSC bezobrzeżowa, z siedziskiem Microlift, czarna</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM X-Joy CXB1700MBSC, bezkołnierzowa, z deską Microlift, czarna</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM X-Joy CXB1700MBSC, bezkołnierzowa, z deską Microlift, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-x-joy-cxb1700mbsc-rimless-with-microlift-seat-black/</URL>
 <PRICE_VAT>1842</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/338/wr06qmrzjnbbdg1n74wr05fxa6h5rl6v.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a6d/ehrpoi7wsfybenovalgobdmhwdulqx3y.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>CXB1700MBSC</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[X-Joy]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Czarna miska WC wisząca AM.PM X-Joy CXB1700MBSC ma 345 mm szerokości i 500 mm głębokości. Bezkołnierzowa konstrukcja ułatwia czyszczenie wnętrza miski.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>350 mm</VAL>
@@ -9078,7 +9019,7 @@
 <VAL>Porcelana, Ceramika</VAL>
 </PARAM>
 <PARAM>
-<PARAM_NAME>Mikrolift</PARAM_NAME>
+<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
 <VAL>Tak</VAL>
 </PARAM>
 <PARAM>
@@ -9098,8 +9039,8 @@
 <ITEM_ID>31091</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Miski WC wiszące</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Wisząca toaleta AM.PM X-Joy S CXB1701SC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCTNAME>
-<PRODUCT>Wisząca toaleta AM.PM X-Joy S CXB1701SC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCT>
+<PRODUCTNAME>Miska WC wisząca AM.PM X-Joy S CXB1701SC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCTNAME>
+<PRODUCT>Miska WC wisząca AM.PM X-Joy S CXB1701SC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-x-joy-s-cxb1701sc-rimless-with-soft-close-seat-white/</URL>
 <PRICE_VAT>751</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/9ce/jxzrdqedygaoc9c70z9b1nzacil3gsy8.jpg</IMGURL>
