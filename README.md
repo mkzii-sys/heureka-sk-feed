@@ -26,3 +26,14 @@ Feed URLs:
 https://mkzii-sys.github.io/heureka-sk-feed/biano.xml
 https://mkzii-sys.github.io/heureka-sk-feed/biano_cz.xml
 https://mkzii-sys.github.io/heureka-sk-feed/biano_pl.xml
+
+## Favi.sk feed
+`fix_feed_biano.py favi_sk` builds `docs/favi.xml` from the checked `docs/heureka.xml` (Heureka format, which Favi reads):
+same product codes as the site (`item_id` in dataLayer, used by the FAVI pixel), dimensions as params, no Heureka CPC.
+Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/favi.xml
+
+## Ceneo PL feed (Onet Ads / Skąpiec)
+`fix_feed_ceneo.py` + `config_ceneo.json` build `docs/ceneo_pl.xml` (Ceneo format) from `docs/biano_pl.xml`:
+product ids = site item ids (as in the old Bitrix ceneo_pl.xml), prices in PLN from the site, all photos, params,
+EAN by product code (`config_cz.json` → `ean`, plus `config_ceneo.json` → `ean_extra`). Log: `docs/log_ceneo_pl.txt`.
+Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/ceneo_pl.xml

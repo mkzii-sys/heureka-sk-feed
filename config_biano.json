@@ -28,5 +28,20 @@
       "Délka": "délka",
       "Průměr": "průměr"
     }
+  },
+  "favi_sk": {
+    "source": "docs/heureka.xml",
+    "out": "docs/favi.xml",
+    "log": "log_favi.txt",
+    "min_items": 120,
+    "skip_item_ids": [],
+    "delivery_date": 3,
+    "dims": {
+      "Šírka": "šírka",
+      "Výška": "výška",
+      "Hĺbka": "hĺbka",
+      "Dĺžka": "dĺžka",
+      "Priemer": "priemer"
+    }
   }
 }

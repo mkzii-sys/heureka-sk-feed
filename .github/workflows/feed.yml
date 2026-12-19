@@ -1,4 +1,4 @@
-name: Heureka SK + CZ, Biano SK + CZ + PL feeds
+name: Heureka SK + CZ, Biano SK + CZ + PL, Favi SK, Ceneo PL feeds
 on:
   schedule:
     - cron: '17 */2 * * *'
@@ -21,6 +21,10 @@ jobs:
       - run: python fix_feed_biano.py cz
         continue-on-error: true
       - run: python fix_feed_pl.py docs/biano_pl.xml
+        continue-on-error: true
+      - run: python fix_feed_biano.py favi_sk
+        continue-on-error: true
+      - run: python fix_feed_ceneo.py
         continue-on-error: true
       - run: |
           git config user.name feed-bot
