@@ -15278,6 +15278,58 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>27223</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umývadlová batéria AM.PM Hit FTA82222 jednopáková s odtokovým ventilom, čierna</PRODUCTNAME>
+<PRODUCT>Umývadlová batéria AM.PM Hit FTA82222 jednopáková s odtokovým ventilom, čierna</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/basin-mixer-am-pm-hit-fta82222-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>50</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/3c5/l4xj3ppolhxc4cqskynwkpf3kql81y9t.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Výška</PARAM_NAME>
+<VAL>165 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Hĺbka</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>50 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Čierna</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Na umývadlo alebo dosku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Medenina</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Štandardné</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>29793</ITEM_ID>
 <CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|Vodovodné batérie</CATEGORYTEXT>
 <EAN>4051343080774</EAN>
@@ -16440,6 +16492,62 @@ Hrubá hmotnosť: 6,0 kg]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Tvar</PARAM_NAME>
 <VAL>Oválna</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27090</ITEM_ID>
+<CATEGORYTEXT>Heureka.sk|Bývanie a doplnky|Sanita a vybavenie kúpeľní|WC a príslušenstvo|Záchody</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Závesné WC AM.PM Hit CTA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCTNAME>
+<PRODUCT>Závesné WC AM.PM Hit CTA1700SC bezokrajové, so sedadlom Microlift, biele</PRODUCT>
+<URL>https://ampm-store.com/sk_sk/catalog/wall-hung-toilet-am-pm-hit-cta1700sc-rimless-with-microlift-seat-white/</URL>
+<PRICE_VAT>114</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/740/pwv8lf6q5rq1dy9s754tg7nzfzbonjww.jpg</IMGURL>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Šírka</PARAM_NAME>
+<VAL>365 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 rokov</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farba</PARAM_NAME>
+<VAL>Biela</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ inštalácie</PARAM_NAME>
+<VAL>Závesné</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bez okrajov</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Porcelán, keramika</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Pomalé sklápanie WC dosky</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Systém proti rozstrekovaniu vody</PARAM_NAME>
+<VAL>Áno</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Bidet funkcia</PARAM_NAME>
+<VAL>Nie</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>DPD</DELIVERY_ID>
