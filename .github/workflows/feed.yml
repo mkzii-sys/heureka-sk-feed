@@ -1,4 +1,4 @@
-name: Heureka SK + CZ, Biano SK + CZ + PL, Favi SK, Ceneo PL feeds
+name: Heureka SK + CZ, Biano SK + CZ + PL + HU, Favi SK + CZ + HU, Ceneo PL feeds
 on:
   schedule:
     - cron: '17 */2 * * *'
@@ -22,7 +22,13 @@ jobs:
         continue-on-error: true
       - run: python fix_feed_pl.py docs/biano_pl.xml
         continue-on-error: true
+      - run: python fix_feed_site.py hu
+        continue-on-error: true
       - run: python fix_feed_biano.py favi_sk
+        continue-on-error: true
+      - run: python fix_feed_biano.py favi_cz
+        continue-on-error: true
+      - run: python fix_feed_biano.py favi_hu
         continue-on-error: true
       - run: python fix_feed_ceneo.py
         continue-on-error: true

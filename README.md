@@ -37,3 +37,16 @@ Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/favi.xml
 product ids = site item ids (as in the old Bitrix ceneo_pl.xml), prices in PLN from the site, all photos, params,
 EAN by product code (`config_cz.json` → `ean`, plus `config_ceneo.json` → `ean_extra`). Log: `docs/log_ceneo_pl.txt`.
 Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/ceneo_pl.xml
+
+## HU feeds (Biano HU, Favi HU) and Favi CZ
+- `fix_feed_site.py hu` + `config_hu.json` crawl the /hu_hu/ catalog (all pages of each section, prices in HUF from
+  product pages, photos, params, EAN by product code, free courier delivery) and build `docs/biano_hu.xml`.
+- `fix_feed_biano.py favi_hu` → `docs/favi_hu.xml` (from biano_hu.xml), `fix_feed_biano.py favi_cz` → `docs/favi_cz.xml` (from heureka_cz.xml).
+
+Feed URLs:
+https://mkzii-sys.github.io/heureka-sk-feed/biano_hu.xml
+https://mkzii-sys.github.io/heureka-sk-feed/favi_hu.xml
+https://mkzii-sys.github.io/heureka-sk-feed/favi_cz.xml
+
+Note (21 Dec 2026): CZ and PL product pages no longer carry `"item_id"` in the HTML, so the crawlers also read the
+item id from `'EL':{'ID':'…'}` / "Kód: …". The CZ and PL crawlers now also follow section pages (`?PAGEN_1=2…`).

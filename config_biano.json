@@ -43,5 +43,29 @@
       "Dĺžka": "dĺžka",
       "Priemer": "priemer"
     }
+  },
+  "favi_cz": {
+    "source": "docs/heureka_cz.xml",
+    "out": "docs/favi_cz.xml",
+    "log": "log_favi_cz.txt",
+    "min_items": 100,
+    "skip_item_ids": [],
+    "delivery_date": 3,
+    "dims": {
+      "Šířka": "šířka",
+      "Výška": "výška",
+      "Hloubka": "hloubka",
+      "Délka": "délka",
+      "Průměr": "průměr"
+    }
+  },
+  "favi_hu": {
+    "source": "docs/biano_hu.xml",
+    "out": "docs/favi_hu.xml",
+    "log": "log_favi_hu.txt",
+    "min_items": 100,
+    "skip_item_ids": [],
+    "delivery_date": 3,
+    "dims": {}
   }
 }

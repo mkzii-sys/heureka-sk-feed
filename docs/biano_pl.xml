@@ -1,6 +1,190 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <SHOP>
 <SHOPITEM>
+<ITEM_ID>47047</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie wannowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria wannowo-prysznicowa AM.PM Spike FPA10022, czarna</PRODUCTNAME>
+<PRODUCT>Bateria wannowo-prysznicowa AM.PM Spike FPA10022, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/am-pm-spike-fpa10022-single-lever-bath-and-shower-mixer-black/</URL>
+<PRICE_VAT>346</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/7c3/1pb369z58gpl38rnija0sq17llg3j41e.jpg</IMGURL>
+<PRODUCTNO>FPA10022</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria AM.PM Spike FPA10022 pozwala przełączać strumień wody między wylewką wannową a prysznicem. Temperaturę i przepływ reguluje się jednym uchwytem.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>109 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>190 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>210 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30818</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Flash FNA02100 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Flash FNA02100 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-flash-fna02100-single-lever-chrome/</URL>
+<PRICE_VAT>245</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/571/h07pdtm5jmfeq70767agq0f7g0kxuxpz.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/bfd/ikg4bveiuxdez1rbsj7mprqnysqz1djg.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FNA02100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa Flash marki AM.PM (FNA02100) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, ułatwiając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Chromowane wykończenie można łatwo dopasować do różnorodnych mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>138 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>96</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30819</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Flash FNA02122 jednouchwytowa, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Flash FNA02122 jednouchwytowa, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-flash-fna02122-single-lever-black/</URL>
+<PRICE_VAT>336</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/981/5hzg8hmajknfbx4lvnl5lo2oi1839lcn.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7af/nftukx8scuovgvkg2ccvy9qqbp2ggxga.jpg</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/04f/uir3x7mqxpf8ni5bsz2xc1m7p0qhcpkx.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FNA02122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria umywalkowa Flash w kolorze czarnym od AM.PM (FNA02122) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, wspomagając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste, geometryczne linie i precyzyjne proporcje nadają baterii nowoczesny, uporządkowany wygląd. Czarne wykończenie tworzy wyrazisty kontrast przy umywalce.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>138 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30820</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Flash FNA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Flash FNA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-flash-fna82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>367</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/90f/dw5i3lgfg86u2tfp4l1i6go61m0v1g2g.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8ae/llecexgv08jtcm91r4a9d5b7ulnstmpx.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FNA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Perlator z funkcją Rub\u0026Clean jest łatwy do czyszczenia z kamienia i nasyca strumień wody powietrzem, aby oszczędzać wodę.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>30821</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -47,6 +231,55 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>47046</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Func F8F02122, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Func F8F02122, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-func-f8f02122-single-lever-black/</URL>
+<PRICE_VAT>249</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/ce2/mjfrfc8ttrnt43kfdr6rihctfsnfi1xf.jpg</IMGURL>
+<PRODUCTNO>F8F02122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Czarną baterię AM.PM Func F8F02122 można zamontować na umywalce lub na blacie. Jeden uchwyt pozwala regulować temperaturę i strumień wody.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>180 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>148 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>50 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Do zlewu lub blatu</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>30824</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -58,7 +291,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b48/1m7j29e398i9eh904jujwwky1il3zaqp.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FGA02122</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Design autorów tożsamości produktowej AM.PM – GP designpartners, Austria. Teraz również w modnym kolorze czarnym. Unikalny sześciokątny kształt uchwytu odróżnia baterię od monotonnych, standardowych modeli w przystępnym segmencie cenowym. Ekskluzywny rozwój: ceramiczna kaseta SoftMotion (śr. 35 mm) specjalnie opracowana dla AM.PM zapewnia optymalną regulację temperatury i radzi sobie z wahaniami ciśnienia. Precyzyjna technologia dla Twojej wygody: dzięki szerokiemu zakresowi ruchu regulacja temperatury wody stała się jeszcze łatwiejsza.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>163 mm</VAL>
@@ -82,6 +315,106 @@
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
 <VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30825</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Gem FGA02400 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Gem FGA02400 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-gem-fga02400-single-lever-chrome/</URL>
+<PRICE_VAT>342</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/b9a/75lzoaq1zc32l5k8pk89u6yuib6c1bht.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5dd/zanao93ri7ul5b6i8kgez0ncl31z4so6.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FGA02400</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa Gem z wyświetlaczem temperatury od AM.PM (FGA02400) została zaprojektowana z myślą o codziennym użytkowaniu przy umywalce. Służy jako centralny punkt kontroli ilości i temperatury wody, usprawniając codzienne czynności przy umywalce.Zintegrowany wskaźnik wyświetla aktualną temperaturę wody bezpośrednio na uchwycie. TouchReel umożliwia włączanie i wyłączanie przepływu wody za pomocą jednego dotknięcia. Korpus baterii wykonany jest z wytrzymałego mosiądzu.Wyrazisty kształt uchwytu tworzy wyrazisty akcent stylistyczny, a pozostałe linie są celowo stonowane. Chromowane wykończenie pasuje do szerokiej gamy stylów mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>168 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>140 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>50 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30827</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Gem FGA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Gem FGA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-gem-fga82122-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>524</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/b35/6v9wev309bkjnzon34idwd8a0mq5lrz9.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3e2/bmxcmj4m29whyci7j7j1pucweh0olm2d.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FGA82122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Sześciokątne kształty i nowoczesny europejski design.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>163 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>138 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Kształt</PARAM_NAME>
@@ -143,6 +476,260 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>30829</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Gem FGA92022 wysoki, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Gem FGA92022 wysoki, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-gem-fga92022-tall-black/</URL>
+<PRICE_VAT>584</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/e86/2h3bn52mwnvl7f3f36b0b3s43oubtaci.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ac4/5fexasgv45dwna4q2e0qiomnn28olb59.png</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FGA92022</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Wysoka bateria umywalkowa Gem w kolorze czarnym od AM.PM (FGA92022) została zaprojektowana do rozwiązań umywalkowych z wyższą wylewką. Jej wysoka konstrukcja zapewnia dodatkową przestrzeń nad umywalką i idealnie nadaje się do szafek podumywalkowych.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację przepływu i temperatury wody. Perlator miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Wyrazisty kształt uchwytu tworzy efektowny element wzornictwa, a pozostałe linie są celowo stonowane. Matowe, czarne wykończenie tworzy wyraźny kontrast z umywalką.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>287 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>196 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>45 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30830</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Gem FGA92200 wysoki z zaworem spustowym, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Gem FGA92200 wysoki z zaworem spustowym, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-gem-fga92200-tall-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>674</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/b37/p52sxulp0u2597huutkms4ca75h0nc0f.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/27f/9vpo7imezyvhl8q5bnabxm61y5zrkyc2.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FGA92200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Design baterii mieszaczowej został opracowany przez autorów tożsamości produktowej marki AM.PM – przez GP designpartners, Austria, i został nagrodzony renomowaną nagrodą Good Design Award.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>281 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>196 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>45 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30831</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Gem FGA92222 jednouchwytowa, wysoki, z zaworem spustowym, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Gem FGA92222 jednouchwytowa, wysoki, z zaworem spustowym, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-gem-fga92222-gem-single-lever-tall-with-bottom-valve-black/</URL>
+<PRICE_VAT>772</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/4bf/ww0ija442d87yz8lxoyjhajp8gtnbnnn.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/27f/9vpo7imezyvhl8q5bnabxm61y5zrkyc2.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FGA92222</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Design baterii mieszaczowej został opracowany przez autorów tożsamości produktowej marki AM.PM – przez GP designpartners, Austria, i został nagrodzony renomowaną nagrodą Good Design Award.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>196 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>45 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30833</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02100 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA02100 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02100-single-lever-chrome/</URL>
+<PRICE_VAT>220</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/ac1/qaapvmnov1vd6aqpv7zu4c7kiitjyzlf.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/15a/2t10k903re9qvhiknygqgpj49ta938dh.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA02100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa Hit w rozmiarze S od AM.PM (FTA02100) została zaprojektowana z myślą o codziennym użytkowaniu przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, ułatwiając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Chromowane wykończenie można łatwo dopasować do różnorodnych mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>160 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>101</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>141 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30834</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02122 jednouchwytowa, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA02122 jednouchwytowa, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02122-single-lever-black/</URL>
+<PRICE_VAT>196</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/000/89o10snbu1xopqhyk6r40p4cc2fku3d3.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/15a/2t10k903re9qvhiknygqgpj49ta938dh.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA02122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria umywalkowa Hit w rozmiarze S w kolorze czarnym od AM.PM (FTA02122) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, wspomagając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 30 mm zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Matowe, czarne wykończenie tworzy wyrazisty kontrast przy umywalce.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>160 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>101</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>141 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>30835</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -197,6 +784,244 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>30836</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02200 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA02200 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02200-single-lever-chrome/</URL>
+<PRICE_VAT>216</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/109/dwf0nvlwl7pn0ytm1oez2pmjrgmnep0b.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/fcf/n822v9t58xnghft1xt3ao1cjtzo5zy50.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA02200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa AM.PM Hit w rozmiarze M (FTA02200) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, ułatwiając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody i została przetestowana na 500 000 uruchomień. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Projekt łączy organiczne kształty z czystymi, dynamicznymi liniami. Lśniące chromowane wykończenie pasuje do różnorodnych stylów mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>173 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>100</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30838</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02233 jednouchwytowa, biała</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA02233 jednouchwytowa, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02233-single-lever-white/</URL>
+<PRICE_VAT>267</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/868/3g0ush7n8rul30oxcnsqilz645o87qkl.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/fcf/n822v9t58xnghft1xt3ao1cjtzo5zy50.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA02233</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria umywalkowa Hit w rozmiarze M w kolorze białym od AM.PM (FTA02233) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, ułatwiając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Matowe, białe wykończenie tworzy kojący efekt i szczególnie dobrze komponuje się z jasnymi meblami łazienkowymi.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>173 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>100</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30839</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02700 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA02700 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02700-single-lever-chrome/</URL>
+<PRICE_VAT>240</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/a7e/1azlqa5dips0e5hshgufq5nj963do147.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/008/rgq6rc3md3odyeh3wbeq4ww62kmusns7.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA02700</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa Hit z obrotową wylewką firmy AM.PM (FTA02700) została zaprojektowana z myślą o codziennym użytkowaniu przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, ułatwiając codzienne czynności.Obrotową wylewkę można elastycznie ustawić na umywalce. Bateria jest przeznaczona do montażu w jednym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Chromowane wykończenie można łatwo dopasować do różnorodnych mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>270 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>180</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>177 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30840</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>246</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/d42/haei65blhuaxqvwi7v38j5ee2p2xj5ia.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d66/n1z5zjtnjbue50h0akwojy5nkg55372r.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30841</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82122-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>198</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/993/kp7ayujrrqd0rfbknlrpztq5z9uauaet.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d66/n1z5zjtnjbue50h0akwojy5nkg55372r.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA82122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>30842</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -204,11 +1029,869 @@
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA82133 jednouchwytowa z zaworem spustowym , biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82133-single-lever-with-bottom-valve-white/</URL>
 <PRICE_VAT>207</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/d66/n1z5zjtnjbue50h0akwojy5nkg55372r.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5cf/p2m3bpozmbwyhvp2xkhro9dfndgb4xvp.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/5cf/p2m3bpozmbwyhvp2xkhro9dfndgb4xvp.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d66/n1z5zjtnjbue50h0akwojy5nkg55372r.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA82133</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30843</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82200 jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA82200 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82200-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>261</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/e04/ae26fcdji2vca5eiy4au5tuwr2hg93ln.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8bf/zmuegqjokvfu5qg7r8kknvzlgcwsbc1l.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA82200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30845</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82233 jednouchwytowa z zaworem spustowym , biała</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA82233 jednouchwytowa z zaworem spustowym , biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82233-single-lever-with-bottom-valve-white/</URL>
+<PRICE_VAT>308</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/49d/4fir8ukbycvi0x11jajwxs87l2weybr4.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8bf/zmuegqjokvfu5qg7r8kknvzlgcwsbc1l.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA82233</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30846</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA92000 wysoki, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA92000 wysoki, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92000-tall-chrome/</URL>
+<PRICE_VAT>402</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/4a0/oxhipuf6swxrox3vwrkap2c0hiepi7kz.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a05/gdr0t7ndc1o33ufff940e373ogjf9la3.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA92000</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa Hit High Profile firmy AM.PM (FTA92000) została zaprojektowana do rozwiązań umywalkowych z wyższą wylewką. Jej wysoka konstrukcja zapewnia dodatkową przestrzeń nad umywalką i idealnie nadaje się do szafek podumywalkowych.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 30 mm zapewnia płynną regulację przepływu i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Proporcje, zoptymalizowane zgodnie z zasadą Smart-Angle, łączą wysokość, zasięg i kąt wylewki w harmonijną formę. Lśniące chromowane wykończenie pasuje do szerokiej gamy stylów mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>260 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>193</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>200 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>45</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47050</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Wysoka bateria umywalkowa AM.PM Hit FTA92022, czarna</PRODUCTNAME>
+<PRODUCT>Wysoka bateria umywalkowa AM.PM Hit FTA92022, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92022-high-black/</URL>
+<PRICE_VAT>373</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/0a7/o919y8r87jajqpn5vf4k11178td50mr3.jpg</IMGURL>
+<PRODUCTNO>FTA92022</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Mosiężna bateria umywalkowa AM.PM Hit FTA92022 ma 245 mm wysokości całkowitej. Przed montażem sprawdź, czy wylot wylewki znajdzie się nad misą umywalki.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>245 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>192 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>40 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30847</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA92033 wysoki, biała</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA92033 wysoki, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92033-tall-white/</URL>
+<PRICE_VAT>382</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/399/2vac7og3r9agj3u9y1gshbavb8m8dbqn.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e9a/fa6g4cohgyn1ro4glo2kdiyp0pivfrf6.png</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA92033</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Wysoka bateria umywalkowa Hit w kolorze białym od AM.PM (FTA92033) została zaprojektowana do montażu z umywalką nablatową. Jej podwyższona konstrukcja zapewnia dodatkową przestrzeń między wylewką a krawędzią umywalki, zwiększając komfort korzystania z umywalki nablatowej.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 30 mm zapewnia płynną regulację przepływu i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Matowe, białe wykończenie tworzy kojący efekt i szczególnie dobrze komponuje się z jasnymi meblami łazienkowymi.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>260 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>193</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>200 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>45</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30848</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA92200 wysoki z zaworem spustowym, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA92200 wysoki z zaworem spustowym, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92200-tall-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>438</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/179/bpa7usnwibrqa7vod5ox59f90nxdsz33.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/388/b4l0u94l98ipmecu0gxppe70qu4g1nr9.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA92200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Modny styl Dynamic Organic inspirowany jest formami organicznymi i dopracowany dynamicznymi liniami przedmiotów stworzonych przez człowieka.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>260 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30849</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA92222 wysoki z zaworem spustowym, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA92222 wysoki z zaworem spustowym, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92222-tall-with-bottom-valve-black/</URL>
+<PRICE_VAT>343</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/09f/svl7bw3zrv7cutphaqvxdgudecv5crgf.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/388/b4l0u94l98ipmecu0gxppe70qu4g1nr9.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA92222</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30850</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA92233 wysoki z zaworem spustowym, biała</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA92233 wysoki z zaworem spustowym, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92233-tall-with-bottom-valve-white/</URL>
+<PRICE_VAT>505</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/998/uxutxfdq5ji1xvjj9xrlpojwieog7if1.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/388/b4l0u94l98ipmecu0gxppe70qu4g1nr9.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA92233</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30853</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Like FLA02100 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Like FLA02100 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-like-fla02100-single-lever-chrome/</URL>
+<PRICE_VAT>337</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/367/wx8eheac9w1qv11wvtdaklww10zaeopo.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/565/vj1rlsbp9xl0x90jtjntg3w0pfbkfy0q.png</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FLA02100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Pierwsza designerska bateria umywalkowa w przystępnej cenie: modny styl Dynamic Organic jest inspirowany organicznymi kształtami i udoskonalony dynamicznymi liniami przedmiotów wytworzonych przez człowieka. Piękny, unikalny kształt dźwigni zapobiega osadzaniu się kamienia z kropli wody. Precyzyjna technologia dla Twojej wygody: temperaturę wody można regulować bez wysiłku ruchem dźwigni. Ceramiczna kaseta SoftMotion o średnicy 35 mm, opracowana wyłącznie dla AM.PM. Woda przepływająca przez perlator mieszana jest z powietrzem, aby zapobiec rozpryskiwaniu. Funkcja Rub\u0026Clean jednocześnie utrzymuje perlator wolny od osadów. Siedmiokrotnie przewyższa normy EN: przetestowana na 500 000 cykli użytkowania.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>170 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>40 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30854</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Like FLA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Like FLA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-like-fla82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>418</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/6e3/620sc85zo9whzv0325e7nf4vad00j0j6.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/bae/p38xoitrix3iliuuivmiki5dzj8rpat5.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FLA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Pierwsza designerska bateria umywalkowa w przystępnej cenie: modny styl Dynamic Organic jest inspirowany organicznymi kształtami i udoskonalony dynamicznymi liniami przedmiotów wytworzonych przez człowieka. Piękny, unikalny kształt dźwigni zapobiega osadzaniu się kamienia z kropli wody. Precyzyjna technologia dla Twojej wygody: temperaturę wody można regulować bez wysiłku ruchem dźwigni. Ceramiczna kaseta SoftMotion o średnicy 35 mm, opracowana wyłącznie dla AM.PM. Woda przepływająca przez perlator mieszana jest z powietrzem, aby zapobiec rozpryskiwaniu. Funkcja Rub\u0026Clean jednocześnie utrzymuje perlator wolny od osadów. Siedmiokrotnie przewyższa normy EN: przetestowana na 500 000 cykli użytkowania.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>166 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>147 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>47 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30855</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Like FLA92000 wysoki, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Like FLA92000 wysoki, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-like-fla92000-tall-chrome/</URL>
+<PRICE_VAT>813</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/3e8/rdi0bjkvsi1k9l0ary30pth4x9bqzheq.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/2c3/lppoowk5ripd244w0nzq3p733a1mwfbx.png</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FLA92000</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Dynamiczny styl organiczny: pierwsza designerska bateria umywalkowa w przystępnej cenie. Ceramiczna kaseta SoftMotion o średnicy 35 mm, opracowana wyłącznie dla AM.PM – odporna na temperatury do 95 stopni i ciśnienie do 35 barów. Temperaturę wody można regulować dzięki szerokiemu zakresowi ruchu dźwigni. Piękny, unikalny kształt dźwigni zapobiega osadzaniu się kamienia wodnego spowodowanego kroplami wody. Zintegrowany perlator z funkcją Rub\u0026Clean łatwo się czyści i utrzymuje wodę wolną od osadów. Bezpieczna dla Ciebie i środowiska – wykonana z wysokogatunkowej mosiądzu o niskiej zawartości ołowiu. Rygorystycznie testowana – 500 000 cykli włączania przekracza siedmiokrotnie normy EN. Idealna do zastosowania z umywalką lub wanną stojącą wolno.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>291 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>214 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>40 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30856</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Like FLA92200 wysoki z zaworem spustowym, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Like FLA92200 wysoki z zaworem spustowym, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-like-fla92200-tall-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>374</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/9d4/9nnc2hckt91y2nlb7ddbr472lj3xboqy.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a80/xswche6343rpjgfj0a3nd9vukipidpg5.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FLA92200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Styl Dynamic Organic: pierwsza designerska bateria umywalkowa w przystępnej cenie.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>291 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>214 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>47 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30859</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Spike FPA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Spike FPA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-spike-fpa82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>323</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/b25/uatjk6h4riberfrsihcuzj11yka8q4h8.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/84f/7tyli3ltxa0tgnuwkvlpc3e94so1yuxm.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FPA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria umywalkowa AM.PM Spike w błyszczącym chromie łączy jakość i estetykę dla Twojej łazienki. Wykonana z wysokiej jakości mosiądzu, ta bateria łazienkowa oferuje nie tylko trwałość, ale także stylowy design. Jej błyszcząca chromowana powierzchnia nadaje baterii ponadczasowy połysk i doskonale wpasowuje się w Twoją łazienkę. Dzięki precyzyjnej baterii mieszaczowej do umywalki umożliwia przyjemne i komfortowe użytkowanie.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>175 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>153 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30860</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Spike FPA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Spike FPA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-spike-fpa82122-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>260</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/b6a/mdtz4ii8d4i3mp0cq6f0og9351dl3k9b.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d69/2u9ab72bddcja4s42xb49944oawvqmyd.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FPA82122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>175 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>153 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30861</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Spike FPA92000 wysoki, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Spike FPA92000 wysoki, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-spike-fpa92000-tall-chrome/</URL>
+<PRICE_VAT>435</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/9a5/pp5t5x1akd7hfmx12ns2bd58ydu7zrdq.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/50a/kvrx91923f5rab332yz0tvp8fok2o461.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FPA92000</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa Spike High Rissé od AM.PM (FPA92000) została zaprojektowana do rozwiązań umywalkowych z wyższą wylewką. Jej wysoka konstrukcja zapewnia dodatkową przestrzeń nad umywalką i idealnie nadaje się do szafek podumywalkowych.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 30 mm zapewnia płynną regulację przepływu i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Czyste linie i wyważone proporcje nadają baterii nowoczesny, stonowany wygląd. Lśniące chromowane wykończenie pasuje do różnorodnych stylów mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>290 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>200</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>54</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30862</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Spike FPA92200 wysoki jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Spike FPA92200 wysoki jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-spike-fpa92200-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>497</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/7dc/55eshtp28864z4zqtif2npkdiics8dok.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/04f/gc4wp848knis3bik0x1ko92wjiz70pfx.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FPA92200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria umywalkowa AM.PM Spike w błyszczącym chromie ucieleśnia jakość i elegancję dla Twojej łazienki. Wykonana z wysokiej jakości mosiądzu, ta jednouchwytowa bateria oferuje nie tylko trwałość, ale także stylowy design. Błyszcząca chromowana powierzchnia nadaje baterii ponadczasowy połysk i doskonale pasuje do wystroju Twojej łazienki. Dzięki precyzyjnej baterii mieszaczowej umożliwia komfortowe i przyjemne korzystanie z umywalki.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>290 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>208 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>5 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Wysoka do umywalki nablatowej</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30864</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA02100 jednouchwytowa, chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA02100 jednouchwytowa, chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa02100-single-lever-chrome/</URL>
+<PRICE_VAT>240</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/418/itt0mtsak7u2qa1qo7v81wbgtgmeg4jg.png</IMGURL>
+<PRODUCTNO>FXA02100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Chromowana bateria umywalkowa X-Joy marki AM.PM (FXA02100) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, wspomagając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Proporcje, zoptymalizowane zgodnie z zasadą Smart-Angle, łączą wysokość, zasięg i kąt wylewki w harmonijną formę. Lśniące chromowane wykończenie można łatwo dopasować do różnorodnych mebli łazienkowych.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>79</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>44</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30865</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA02122 jednouchwytowa, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA02122 jednouchwytowa, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa02122-single-lever-black/</URL>
+<PRICE_VAT>305</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/6dc/pp39zo90qp7gkhiwsghoxnefy3s1jna0.jpg</IMGURL>
+<PRODUCTNO>FXA02122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria umywalkowa X-Joy w kolorze czarnym od AM.PM (FXA02122) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, wspomagając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody przy umywalce.Proporcje, zoptymalizowane zgodnie z zasadą Smart-Angle, łączą wysokość, zasięg i kąt wylewki w harmonijną formę. Matowe, czarne wykończenie tworzy wyrazisty kontrast przy umywalce.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Wysokość wylotu wody (mm)</PARAM_NAME>
+<VAL>79</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Średnica podstawy (mm)</PARAM_NAME>
+<VAL>44</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30866</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA02133 jednouchwytowa, biała</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA02133 jednouchwytowa, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa02133-single-lever-white/</URL>
+<PRICE_VAT>305</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/020/vesho98jh0zqrwiwt9xluy4zb120zcbd.jpg</IMGURL>
+<PRODUCTNO>FXA02133</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Biała bateria umywalkowa X-Joy marki AM.PM (FXA02133) została zaprojektowana do codziennego użytku przy umywalce. Służy jako centralny punkt regulacji ilości i temperatury wody, wspomagając codzienne czynności przy umywalce.Bateria jest przeznaczona do montażu w pojedynczym otworze na baterię w umywalce. Ceramiczna głowica SoftMotion o średnicy 35 mm zapewnia płynną regulację ilości i temperatury wody. Perlator Neoperl miesza powietrze z wodą, pomagając ograniczyć rozpryskiwanie się wody w umywalce.Proporcje, zoptymalizowane zgodnie z zasadą Smart-Angle, łączą wysokość, zasięg i kąt wylewki w harmonijną formę. Matowe, białe wykończenie działa kojąco i szczególnie dobrze komponuje się z jasnymi meblami łazienkowymi.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>40 mm</VAL>
+</PARAM>
 <PARAM>
 <PARAM_NAME>Gwarancja</PARAM_NAME>
 <VAL>5 lat</VAL>
@@ -265,6 +1948,106 @@
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
 <VAL>Złoto</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30870</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>300</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/c2f/ugjoap7pt63a3ret5zreiqvk0wc5pv64.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9e6/a5f53l6lnr2eekemb768f5mxtu1fsmoe.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FXA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30871</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa82122-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>247</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/ae3/6fanvpkeci4w41611mcvnpdzzxmptgkm.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d05/p05vn0v3pd2zq7gupyalz2lhnlpo7cpx.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FXA82122</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
@@ -384,6 +2167,43 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>47053</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Wysoka bateria umywalkowa AM.PM X-Joy FXA92033, biała</PRODUCTNAME>
+<PRODUCT>Wysoka bateria umywalkowa AM.PM X-Joy FXA92033, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa92033-high-white/</URL>
+<PRICE_VAT>337</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/d95/y6rfowrwkl0n8k6bz1y6lyq85lfa1qen.jpg</IMGURL>
+<PRODUCTNO>FXA92033</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Biała bateria umywalkowa AM.PM X-Joy FXA92033 ma 301 mm wysokości całkowitej. Przy doborze do umywalki porównaj wysokość wylewki z wysokością krawędzi misy.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>301 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>192 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>40 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>30875</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -441,11 +2261,11 @@
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA92222 wysoki z zaworem spustowym, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa92222-tall-with-bottom-valve-black/</URL>
 <PRICE_VAT>379</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/3ec/6s8zjpywrehzab4kwn9wdu3o8qxxne6f.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9c4/14jefpwixfp00ybi6hzb4jfxmz2foq5j.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/9c4/14jefpwixfp00ybi6hzb4jfxmz2foq5j.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3ec/6s8zjpywrehzab4kwn9wdu3o8qxxne6f.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA92222</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Armatury X-Joy to prawdziwe produkty designerskie w przystępnym segmencie. Ta została zaprojektowana przez austriacką agencję projektową GP designpartners.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>301 mm</VAL>
@@ -595,7 +2415,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c23/ze0oozbdkbixmd8kbiv7cd7271y545b8.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB02100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Armatury X-Joy-S to prawdziwe produkty designerskie w przystępnym segmencie. Ta bateria została zaprojektowana przez austriacką agencję projektową GP designpartners.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>149 mm</VAL>
@@ -691,11 +2511,11 @@
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy S FXB82100 jednouchwytowa z zaworem spustowym , chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-s-fxb82100-single-lever-with-bottom-valve-chrome/</URL>
 <PRICE_VAT>300</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/db2/ntq1mtdkerpz7ik6xucdb0vhmks3jpht.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a86/zodvmsqg8jm1al0wwtbeyrnwikbpzrtc.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/a86/zodvmsqg8jm1al0wwtbeyrnwikbpzrtc.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/db2/ntq1mtdkerpz7ik6xucdb0vhmks3jpht.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB82100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Armatury X-Joy-S to prawdziwe produkty designerskie w przystępnym segmencie. Ta bateria została zaprojektowana przez austriacką agencję projektową GP designpartners.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>149 mm</VAL>
@@ -741,11 +2561,11 @@
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy S FXB82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-s-fxb82122-single-lever-with-bottom-valve-black/</URL>
 <PRICE_VAT>361</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/0ff/d30qvq4pg1uf3e5lg2jv8vwzkrutd0sy.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a97/3a5dujgn2yde2k0z6y2yzp22iuxun96w.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/a97/3a5dujgn2yde2k0z6y2yzp22iuxun96w.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0ff/d30qvq4pg1uf3e5lg2jv8vwzkrutd0sy.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB82122</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Armatury X-Joy-S to prawdziwe produkty designerskie w przystępnym segmencie. Ta bateria została zaprojektowana przez austriacką agencję projektową GP designpartners.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>149 mm</VAL>
@@ -811,6 +2631,39 @@
 <PARAM>
 <PARAM_NAME>Kolor</PARAM_NAME>
 <VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47051</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie wannowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria wannowo-prysznicowa AM.PM X-Joy FXA10033, biała</PRODUCTNAME>
+<PRODUCT>Bateria wannowo-prysznicowa AM.PM X-Joy FXA10033, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/bath-and-shower-mixer-am-pm-x-joy-fxa10033-single-lever-white/</URL>
+<PRICE_VAT>328</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/bfb/mw31d4hr55pdu92jh65ln6bnbn3ajwnh.jpg</IMGURL>
+<PRODUCTNO>FXA10033</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Biała bateria AM.PM X-Joy FXA10033 umożliwia przełączanie wody między wanną a prysznicem. Jeden uchwyt służy do regulacji temperatury i siły strumienia.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>112 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>178 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>215 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -1160,7 +3013,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0e1/op73zfig2sktx7rof4g33gjnkypoz3lv.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA10022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Bateria wannowa Hit marki AM.PM (FTA10022) została zaprojektowana z myślą o przejrzystej i komfortowej strefie kąpielowej. Służy jako centralny punkt sterowania napełnianiem wanny i regulacją przepływu wody.Regulacja termostatyczna kompensuje wahania temperatury i ciśnienia, zapewniając stałą temperaturę wody. Ceramiczna głowica SoftMotion (30 mm) zapewnia precyzyjną i płynną regulację. Funkcja Rub&Clean umożliwia łatwe usuwanie osadów kamienia z perlatora poprzez potarcie.Czarne wykończenie doskonale komponuje się z charakterystycznym wzornictwem kolekcji Hit i pozwala na harmonijną integrację z innymi elementami każdej łazienki.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Bateria wannowa Hit marki AM.PM (FTA10022) została zaprojektowana z myślą o przejrzystej i komfortowej strefie kąpielowej. Służy jako centralny punkt sterowania napełnianiem wanny i regulacją przepływu wody.Regulacja termostatyczna kompensuje wahania temperatury i ciśnienia, zapewniając stałą temperaturę wody. Ceramiczna głowica SoftMotion (30 mm) zapewnia precyzyjną i płynną regulację. Funkcja Rub\u0026Clean umożliwia łatwe usuwanie osadów kamienia z perlatora poprzez potarcie.Czarne wykończenie doskonale komponuje się z charakterystycznym wzornictwem kolekcji Hit i pozwala na harmonijną integrację z innymi elementami każdej łazienki.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>100 mm</VAL>
@@ -1207,7 +3060,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0e1/op73zfig2sktx7rof4g33gjnkypoz3lv.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA10033</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Bateria wannowa Hit marki AM.PM (FTA10033) została zaprojektowana z myślą o przejrzystej i komfortowej strefie kąpielowej. Służy jako centralny punkt sterowania napełnianiem wanny i regulacją przepływu wody.Regulacja termostatyczna kompensuje wahania temperatury i ciśnienia, zapewniając stałą temperaturę wody. Ceramiczna głowica SoftMotion (30 mm) zapewnia precyzyjną i płynną regulację. Funkcja Rub&Clean umożliwia łatwe usuwanie osadów kamienia z perlatora poprzez potarcie.Białe wykończenie doskonale komponuje się z charakterystycznym stylem kolekcji Hit i pozwala na płynną integrację z innymi elementami w każdej aranżacji łazienki.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Bateria wannowa Hit marki AM.PM (FTA10033) została zaprojektowana z myślą o przejrzystej i komfortowej strefie kąpielowej. Służy jako centralny punkt sterowania napełnianiem wanny i regulacją przepływu wody.Regulacja termostatyczna kompensuje wahania temperatury i ciśnienia, zapewniając stałą temperaturę wody. Ceramiczna głowica SoftMotion (30 mm) zapewnia precyzyjną i płynną regulację. Funkcja Rub\u0026Clean umożliwia łatwe usuwanie osadów kamienia z perlatora poprzez potarcie.Białe wykończenie doskonale komponuje się z charakterystycznym stylem kolekcji Hit i pozwala na płynną integrację z innymi elementami w każdej aranżacji łazienki.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>100 mm</VAL>
@@ -1394,7 +3247,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/a29/v8r4410o5oqtqvoiv9nqpeybu8dlsks8.jpg</IMGURL>
 <PRODUCTNO>FXA10000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Armatury X-Joy to prawdziwe produkty designerskie w przystępnym segmencie. Armatury zostały w 2019 roku nagrodzone prestiżową nagrodą Red Dot Design Award, światowym symbolem jakości.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>112 mm</VAL>
@@ -1609,6 +3462,132 @@
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
 <VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30653</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Akcesoria łazienkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Kúpeľňová polica AM.PM Func A8F37600 chrom</PRODUCTNAME>
+<PRODUCT>Kúpeľňová polica AM.PM Func A8F37600 chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/bathroom-shelf-am-pm-func-a8f37600-chrome/</URL>
+<PRICE_VAT>66</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/6b6/z3wazspck2lcahokvx9h0ybffj3cdplx.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f85/7rkq8cmz9epiyr6yl5rule7vy4g8sus0.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>A8F37600</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstała półka, której kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności. Półka prysznicowa Func to niezwykle stylowy sposób na przechowanie ulubionych akcesoriów pod prysznicem. Duża powierzchnia półki pozwoli umieścić wszystkie niezbędne rzeczy.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>15 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>123 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>300 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30654</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Akcesoria łazienkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Półka łazienkowa AM.PM Func A8F37622 czarna</PRODUCTNAME>
+<PRODUCT>Półka łazienkowa AM.PM Func A8F37622 czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/bathroom-shelf-am-pm-func-a8f37622-black/</URL>
+<PRICE_VAT>62</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/c57/n9doodp4fhvckdabumfyvuztmwba6tm3.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f85/7rkq8cmz9epiyr6yl5rule7vy4g8sus0.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>A8F37622</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstała półka, której kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności. Półka prysznicowa Func to niezwykle stylowy sposób na przechowanie ulubionych akcesoriów pod prysznicem. Duża powierzchnia półki pozwoli umieścić wszystkie niezbędne rzeczy.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>15 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>123 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>300 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30655</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Akcesoria łazienkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Kúpeľňová polica AM.PM Func A8F53100 chrom</PRODUCTNAME>
+<PRODUCT>Kúpeľňová polica AM.PM Func A8F53100 chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/bathroom-shelf-am-pm-func-a8f53100-chrome/</URL>
+<PRICE_VAT>88</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/987/3hapk2b12d7ett9ttl5kxriz4sqvw9x6.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/01b/kkdwntzo8b4fdrpxuotcrmi253zvbgdd.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>A8F53100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>70 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>123 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>300 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Stal nierdzewna, Tworzywo ABS</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -1893,11 +3872,11 @@
 <PRODUCT>Bateria podtynkowa AM.PM X-Joy S FXB65022 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb65022-single-lever-black/</URL>
 <PRICE_VAT>291</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/df6/k79y601fi0ezgmxz2qdx1k51f0q64rl9.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a12/d04bqo8szauzdi5oquo0uy9ylk35lvzm.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/a12/d04bqo8szauzdi5oquo0uy9ylk35lvzm.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/df6/k79y601fi0ezgmxz2qdx1k51f0q64rl9.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB65022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Armatury X-Joy-S to prawdziwe produkty designerskie w przystępnym segmencie. Bateria na ilustracji została zaprojektowana przez austriacką agencję projektową GP designpartners.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>120 mm</VAL>
@@ -1921,6 +3900,84 @@
 <PARAM>
 <PARAM_NAME>Z termostatem</PARAM_NAME>
 <VAL>Nie</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47055</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Meble łazienkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umywalka nablatowa AM.PM Func MFAWCC30430WG 43 cm, biały połysk</PRODUCTNAME>
+<PRODUCT>Umywalka nablatowa AM.PM Func MFAWCC30430WG 43 cm, biały połysk</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/countertop-washbasin-43-am-pm-func-mfawcc30430wg-white-glossy/</URL>
+<PRICE_VAT>382</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/372/h7ch1svrszcdtozewjpv2rh9q0mknd2c.jpg</IMGURL>
+<PRODUCTNO>MFAWCC30430WG</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Ceramiczna umywalka AM.PM Func MFAWCC30430WG ma 43 cm szerokości i 43 cm głębokości. Jest przeznaczona do montażu na blacie i ma białe wykończenie z połyskiem.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>135 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>430 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>430 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały połysk</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Rozmiar</PARAM_NAME>
+<VAL>43 cm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Ceramika</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47054</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Meble łazienkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umywalka nablatowa AM.PM Func MFAWCC10510WG 51 cm, biały połysk</PRODUCTNAME>
+<PRODUCT>Umywalka nablatowa AM.PM Func MFAWCC10510WG 51 cm, biały połysk</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/countertop-washbasin-51-am-pm-func-mfawcc10510wg-white-glossy/</URL>
+<PRICE_VAT>382</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/dc3/gs449e4y4kc3xhtubf0jrn020q2wsqy4.jpg</IMGURL>
+<PRODUCTNO>MFAWCC10510WG</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Umywalka nablatowa AM.PM Func MFAWCC10510WG z ceramiki sanitarnej ma 51 cm głębokości i 40 cm szerokości. Jej biała powierzchnia ma połysk.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>510 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>400 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały połysk</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Ceramika</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -2022,7 +4079,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/b99/25qchxcrm94w5dgi86q8bx8vs25mq8wf.jpg</IMGURL>
 <PRODUCTNO>II70151</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Przeznaczona do ukrytego spłuczki z elementem szkieletu przyściennego AM.PM II12707. ŁATWE CZYSZCZENIE: Produkt ma prostą budowę, jest łatwy do czyszczenia i charakteryzuje się długą żywotnością. Można czyścić go zwykłymi środkami czystości. OSZCZĘDNOŚĆ WODY: Płyta spłuczki wyposażona jest w dwa trymy spłukiwania: 3 l i 6 l. Płyta spłuczki wykonana jest z tworzywa sztucznego i objęta jest 2-letnią gwarancją. Wymiary: 220 x 150 mm.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>150 mm</VAL>
@@ -2060,11 +4117,11 @@
 <PRODUCT>Przycisk spłukujący AM.PM II70251 ProC S mechaniczny, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/flush-button-am-pm-ii70251-proc-s-mechanical-chrome/</URL>
 <PRICE_VAT>85</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/7dc/u0sxd10zrm6x7ekbj0yqyzdhxcku32qt.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7a5/pl385ihhxlapxludzgm1x1ja9qfuizoc.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/7a5/pl385ihhxlapxludzgm1x1ja9qfuizoc.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7dc/u0sxd10zrm6x7ekbj0yqyzdhxcku32qt.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>II70251</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Przeznaczona do ukrytego spłuczki z elementem szkieletu przyściennego AM.PM II12707. ŁATWE CZYSZCZENIE: Produkt ma prostą budowę, jest łatwy do czyszczenia i charakteryzuje się długą żywotnością. Można czyścić go zwykłymi środkami czystości. OSZCZĘDNOŚĆ WODY: Płyta spłuczki wyposażona jest w dwa trymy spłukiwania: 3 l i 6 l. MATERIAŁ \u0026 WYMIARY: Płyta spłuczki wykonana jest z tworzywa sztucznego i objęta jest 2-letnią gwarancją. Wymiary: 215 x 145 mm.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>150 mm</VAL>
@@ -2102,11 +4159,11 @@
 <PRODUCT>Przycisk spłukujący AM.PM II90138 Prime Fit S mechaniczny, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/flush-button-am-pm-ii90138-prime-fit-s-mechanical-black/</URL>
 <PRICE_VAT>136</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/b7c/5hd5mt7qb2hnni527mrjkx9qo07cndeq.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/861/ttmwb3j2ckzugwwzdkvt3r2j2p78q812.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/861/ttmwb3j2ckzugwwzdkvt3r2j2p78q812.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b7c/5hd5mt7qb2hnni527mrjkx9qo07cndeq.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>II90138</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Produkt ma prostą budowę, jest łatwy do czyszczenia i charakteryzuje się długą żywotnością. Płyta spłuczki wyposażona jest w dwa tryby spłukiwania: 3 l i 6 l. Płyta spłuczki wykonana jest z tworzywa sztucznego i objęta jest 2-letnią gwarancją. Wymiary: 240 x 160 mm. Dostępny w kolorze czarnym.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>162 mm</VAL>
@@ -2144,11 +4201,11 @@
 <PRODUCT>Przycisk spłukujący AM.PM II90151 Prime Fit S mechaniczny, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/flush-button-am-pm-ii90151-prime-fit-s-mechanical-chrome/</URL>
 <PRICE_VAT>132</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/b7c/5hd5mt7qb2hnni527mrjkx9qo07cndeq.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/22a/go15uvz5qdn5lroxtywn9opzuxiv7t6h.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/22a/go15uvz5qdn5lroxtywn9opzuxiv7t6h.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b7c/5hd5mt7qb2hnni527mrjkx9qo07cndeq.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>II90151</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Produkt ma prostą budowę, jest łatwy do czyszczenia i charakteryzuje się długą żywotnością. Płyta spłuczki wyposażona jest w dwa tryby spłukiwania: 3 l i 6 l. Płyta spłuczki wykonana jest z tworzywa sztucznego i objęta jest 2-letnią gwarancją. Wymiary: 240 x 160 mm. Dostępny w kolorze chrom.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>162 mm</VAL>
@@ -2186,11 +4243,11 @@
 <PRODUCT>Szklany kubek na szczoteczki AM.PM Func A8F34322 montowany na ścianie, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/glass-toothbrush-cup-am-pm-func-a8f34322-wall-mounted-black/</URL>
 <PRICE_VAT>66</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/4f2/wke0it3qhhs0jseeiv9alawp4le14tuz.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f9d/arlhw5w2k2z1rjww6ko1po1vgfk3izly.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/f9d/arlhw5w2k2z1rjww6ko1po1vgfk3izly.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4f2/wke0it3qhhs0jseeiv9alawp4le14tuz.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F34322</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstała ścienna szklana szklanka, której kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności. Szklanka Func wykonana jest ze stopu metali i matowego szkła.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>118 mm</VAL>
@@ -2425,7 +4482,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3e0/w8t2y7ukgqlwqoa2mos06mdrcqamrrxv.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01TA000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Zestaw natryskowy AM.PM F01TA000 w kolorze chromu łączy w sobie rączkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc spójną całość. Rączka prysznicowa oferuje jeden rodzaj strumienia.Drążek prysznicowy o wysokości 70 cm zapewnia ergonomiczne ustawienie. Uchwyt na rączkę prysznicową można regulować w trzech wysokościach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchów. Obrotowe złącze zapobiega skręcaniu się węża.Zestaw wykonany jest z nierdzewnej stali nierdzewnej i tworzywa ABS i przeznaczony jest do codziennego użytku. Czyszczenie dysz prysznicowych Rub&Clean jest łatwe. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw natryskowy AM.PM F01TA000 w kolorze chromu łączy w sobie rączkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc spójną całość. Rączka prysznicowa oferuje jeden rodzaj strumienia.Drążek prysznicowy o wysokości 70 cm zapewnia ergonomiczne ustawienie. Uchwyt na rączkę prysznicową można regulować w trzech wysokościach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchów. Obrotowe złącze zapobiega skręcaniu się węża.Zestaw wykonany jest z nierdzewnej stali nierdzewnej i tworzywa ABS i przeznaczony jest do codziennego użytku. Czyszczenie dysz prysznicowych Rub\u0026Clean jest łatwe. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>900 mm</VAL>
@@ -2476,7 +4533,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3e0/w8t2y7ukgqlwqoa2mos06mdrcqamrrxv.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01TA022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Zestaw prysznicowy AM.PM F01TA022 w kolorze czarnym łączy główkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc skoordynowane rozwiązanie dla prysznica. Główka prysznicowa oferuje jeden rodzaj strumienia: natryskowy.Drążek prysznicowy o wysokości 70 cm umożliwia ergonomiczne ustawienie. Uchwyt główki prysznicowej można regulować na trzech poziomach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchu. Łącznik zabezpiecza wąż przed skręceniem.Zestaw wykonany jest ze stali nierdzewnej oraz tworzywa ABS i przeznaczony jest do codziennego użytku. Rub&Clean ułatwia pielęgnację dysz prysznicowych. Powłoka Everlast zapewnia trwałą powierzchnię. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw prysznicowy AM.PM F01TA022 w kolorze czarnym łączy główkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc skoordynowane rozwiązanie dla prysznica. Główka prysznicowa oferuje jeden rodzaj strumienia: natryskowy.Drążek prysznicowy o wysokości 70 cm umożliwia ergonomiczne ustawienie. Uchwyt główki prysznicowej można regulować na trzech poziomach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchu. Łącznik zabezpiecza wąż przed skręceniem.Zestaw wykonany jest ze stali nierdzewnej oraz tworzywa ABS i przeznaczony jest do codziennego użytku. Rub\u0026Clean ułatwia pielęgnację dysz prysznicowych. Powłoka Everlast zapewnia trwałą powierzchnię. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2527,7 +4584,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/642/2ravbkzjthiliilvk2nz0ik1l98fxpuh.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F408TA46</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowany zestaw natryskowy AM.PM F408TA46 łączy w sobie termostatyczną baterię prysznicową z pasującą głowicą. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje stabilną temperaturę i ogranicza ją do 38°C za pomocą blokady bezpieczeństwa. Prysznic ręczny oferuje strumień wody. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. System Rub&Clean ułatwia czyszczenie dysz.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowany zestaw natryskowy AM.PM F408TA46 łączy w sobie termostatyczną baterię prysznicową z pasującą głowicą. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje stabilną temperaturę i ogranicza ją do 38°C za pomocą blokady bezpieczeństwa. Prysznic ręczny oferuje strumień wody. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. System Rub\u0026Clean ułatwia czyszczenie dysz.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>65 mm</VAL>
@@ -2574,7 +4631,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a3f/vp3tvazqp8hptgh7my6kk4gzosm2o6az.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F428TA46</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Zestaw natryskowy AM.PM F428TA46 w kolorze czarnym łączy termostatyczną baterię prysznicową z pasującą głowicą. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje stabilną temperaturę i ogranicza ją do 38°C za pomocą blokady bezpieczeństwa. Słuchawkę prysznicową można elastycznie ustawić, aby uzyskać precyzyjny strumień. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. Czyszczenie dysz Rub&Clean jest łatwe.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw natryskowy AM.PM F428TA46 w kolorze czarnym łączy termostatyczną baterię prysznicową z pasującą głowicą. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje stabilną temperaturę i ogranicza ją do 38°C za pomocą blokady bezpieczeństwa. Słuchawkę prysznicową można elastycznie ustawić, aby uzyskać precyzyjny strumień. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. Czyszczenie dysz Rub\u0026Clean jest łatwe.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2616,8 +4673,8 @@
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM Like F01LA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-like-f01la000-chrome/</URL>
 <PRICE_VAT>264</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/79a/t6z9k9cf3qw55yt9b70rjzbg034xo291.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a9e/3qp2ghtfyxxo65d20k8qpkxj9yp5c23n.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/a9e/3qp2ghtfyxxo65d20k8qpkxj9yp5c23n.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/79a/t6z9k9cf3qw55yt9b70rjzbg034xo291.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01LA000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
@@ -2662,7 +4719,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d1d/59qgf4ekxt8wwgejw35079mt29pwah5s.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01XA000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowany zestaw natryskowy AM.PM F01XA000 łączy w sobie rączkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc skoordynowane rozwiązanie. Rączka prysznicowa oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage.Drążek prysznicowy o wysokości 70 cm zapewnia ergonomiczne ustawienie. Uchwyt na rączkę prysznicową można regulować w trzech wysokościach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchów. Obrotowe złącze zapobiega skręcaniu się węża.Zestaw wykonany jest z nierdzewnej stali nierdzewnej i tworzywa ABS i jest przeznaczony do codziennego użytku. Czyszczenie dysz prysznicowych Rub&Clean jest łatwe. Powłoka Everlast zapewnia trwałą powierzchnię. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowany zestaw natryskowy AM.PM F01XA000 łączy w sobie rączkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc skoordynowane rozwiązanie. Rączka prysznicowa oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage.Drążek prysznicowy o wysokości 70 cm zapewnia ergonomiczne ustawienie. Uchwyt na rączkę prysznicową można regulować w trzech wysokościach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchów. Obrotowe złącze zapobiega skręcaniu się węża.Zestaw wykonany jest z nierdzewnej stali nierdzewnej i tworzywa ABS i jest przeznaczony do codziennego użytku. Czyszczenie dysz prysznicowych Rub\u0026Clean jest łatwe. Powłoka Everlast zapewnia trwałą powierzchnię. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2712,7 +4769,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d1d/59qgf4ekxt8wwgejw35079mt29pwah5s.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01XA022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Zestaw prysznicowy AM.PM F01XA022 w kolorze czarnym łączy w sobie rączkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc skoordynowane rozwiązanie. Rączka prysznicowa oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage.Drążek prysznicowy o wysokości 70 cm zapewnia ergonomiczne ustawienie. Uchwyt na rączkę prysznicową można regulować w trzech wysokościach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchów. Obrotowe złącze zapobiega skręcaniu się węża.Zestaw wykonany jest z nierdzewnej stali nierdzewnej i tworzywa ABS i przeznaczony jest do codziennego użytku. Czyszczenie dysz prysznicowych Rub&Clean jest łatwe. Powłoka Everlast zapewnia trwałą powierzchnię. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw prysznicowy AM.PM F01XA022 w kolorze czarnym łączy w sobie rączkę prysznicową, drążek prysznicowy i wąż prysznicowy, tworząc skoordynowane rozwiązanie. Rączka prysznicowa oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage.Drążek prysznicowy o wysokości 70 cm zapewnia ergonomiczne ustawienie. Uchwyt na rączkę prysznicową można regulować w trzech wysokościach. Wąż prysznicowy o długości 175 cm zapewnia swobodę ruchów. Obrotowe złącze zapobiega skręcaniu się węża.Zestaw wykonany jest z nierdzewnej stali nierdzewnej i tworzywa ABS i przeznaczony jest do codziennego użytku. Czyszczenie dysz prysznicowych Rub\u0026Clean jest łatwe. Powłoka Everlast zapewnia trwałą powierzchnię. Gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2763,7 +4820,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/915/mugy1li8ty54ge1f8ktb9t366tg878f9.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F408XA46</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowany zestaw natryskowy AM.PM F408XA46 łączy w sobie baterię termostatyczną z pasującą głowicą prysznicową. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje stabilną temperaturę i ogranicza ją do 38°C za pomocą blokady bezpieczeństwa. Prysznic ręczny oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. System Rub&Clean ułatwia czyszczenie dysz.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowany zestaw natryskowy AM.PM F408XA46 łączy w sobie baterię termostatyczną z pasującą głowicą prysznicową. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje stabilną temperaturę i ogranicza ją do 38°C za pomocą blokady bezpieczeństwa. Prysznic ręczny oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. System Rub\u0026Clean ułatwia czyszczenie dysz.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2810,7 +4867,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/915/mugy1li8ty54ge1f8ktb9t366tg878f9.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F428XA46</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Zestaw natryskowy AM.PM F428XA46 w kolorze czarnym łączy termostatyczną baterię prysznicową z pasującą głowicą. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje wybraną temperaturę i ogranicza ją do 38°C z blokadą bezpieczeństwa. Prosty w obsłudze przycisk prysznicowy ułatwia obsługę słuchawki prysznicowej. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. System Rub&Clean ułatwia czyszczenie dysz.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw natryskowy AM.PM F428XA46 w kolorze czarnym łączy termostatyczną baterię prysznicową z pasującą głowicą. Tworzy to funkcjonalne rozwiązanie, obejmujące regulację wody, słuchawkę prysznicową, drążek prysznicowy i wąż prysznicowy, idealne do codziennego użytku.Termostat utrzymuje wybraną temperaturę i ogranicza ją do 38°C z blokadą bezpieczeństwa. Prosty w obsłudze przycisk prysznicowy ułatwia obsługę słuchawki prysznicowej. Drążek prysznicowy o wysokości 70 cm i wąż o długości 175 cm zapewniają swobodę ruchów.Bateria wykonana jest z mosiądzu, a głowica prysznicowa łączy w sobie wytrzymałe materiały, odpowiednie do zastosowania w strefie prysznica. System Rub\u0026Clean ułatwia czyszczenie dysz.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>700 mm</VAL>
@@ -2838,6 +4895,73 @@
 <PARAM>
 <PARAM_NAME>Z baterią</PARAM_NAME>
 <VAL>Tak</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30721</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Stelaż podtynkowy do WC AM.PM ProC II12707</PRODUCTNAME>
+<PRODUCT>Stelaż podtynkowy do WC AM.PM ProC II12707</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/installation-am-pm-ii12707-proc-concealed-tank/</URL>
+<PRICE_VAT>700</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/d68/ezxl1cchqz6j9cuj8j6kidf63egtqgue.jpg</IMGURL>
+<PRODUCTNO>II12707</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Ukryta spłuczka, w pełni izolowana, uniwersalne przyłącze wody R 1/2, szybkie i łatwe podłączenie wody z tyłu, regulowana ilość spłukiwania 3/6 l, kompletnie wstępnie zmontowana samonośna rama stalowa z powłoką proszkową, regulowany podest nóżek (0-20 cm), kołki montażowe do WC: 180 lub 230 mm, rura odpływowa, rura dopływowa WC, izolacja akustyczna, złącze giętkie.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>1040 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>535 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30794</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Stelaż podtynkowy AM.PM II12709 Prime Fit</PRODUCTNAME>
+<PRODUCT>Stelaż podtynkowy AM.PM II12709 Prime Fit</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/installation-am-pm-ii12709-prime-fit-concealed-tank/</URL>
+<PRICE_VAT>612</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/a25/vm3zmip5nr2hn21pxbb64mc6vas9ezdm.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4f8/9wkxje3bjogv82uvaktvrtn0arthaqrv.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>II12709</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Maksymalnie kompletny zestaw dostawy, zawierający wszystkie potrzebne elementy mocujące, przyłącza, uszczelnienie dźwiękoizolacyjne.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>1130 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>150 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>500 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
 </PARAM>
 <DELIVERY>
 <DELIVERY_ID>Kurier</DELIVERY_ID>
@@ -2938,8 +5062,8 @@
 <PRODUCT>Bateria kuchenna AM.PM X-Joy FXB07000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/kitchen-mixer-am-pm-x-joy-fxb07000-chrome/</URL>
 <PRICE_VAT>264</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/9d0/tji5pspvvzhvhcgalrs8kt3v03p3wf0q.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5c3/8umpvtmxhddellcke292pjgt52eoxuoy.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/5c3/8umpvtmxhddellcke292pjgt52eoxuoy.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9d0/tji5pspvvzhvhcgalrs8kt3v03p3wf0q.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB07000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
@@ -3291,6 +5415,80 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>47048</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie prysznicowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria prysznicowa AM.PM Spike FPA20022, czarna</PRODUCTNAME>
+<PRODUCT>Bateria prysznicowa AM.PM Spike FPA20022, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/shower-faucet-am-pm-spike-fpa20022-single-lever-black/</URL>
+<PRICE_VAT>373</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/fba/5riv2e4gz4prngg9xq5od1fl6n2l0rnh.jpg</IMGURL>
+<PRODUCTNO>FPA20022</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Mosiężna bateria prysznicowa AM.PM Spike FPA20022 ma 210 mm szerokości. Jednym uchwytem ustawisz temperaturę i siłę strumienia wody.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>98 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>149 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>210 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47052</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie prysznicowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria prysznicowa AM.PM X-Joy FXA20099, złota</PRODUCTNAME>
+<PRODUCT>Bateria prysznicowa AM.PM X-Joy FXA20099, złota</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/shower-faucet-am-pm-x-joy-fxa20099-single-lever-gold/</URL>
+<PRICE_VAT>364</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/076/rvad5tb2vuy43fjx426exesdl3umtgik.jpg</IMGURL>
+<PRODUCTNO>FXA20099</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria prysznicowa AM.PM X-Joy FXA20099 jest wykonana z mosiądzu i ma złote wykończenie. Temperaturę i przepływ wody reguluje się jednym uchwytem.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>116 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>132 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>215 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Złoto</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>31101</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Prysznice | Deszczownice i słuchawki</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -3301,7 +5499,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/731/8tlkdnkue26fa3exhrdwcwuw3xnwxu2p.jpg</IMGURL>
 <PRODUCTNO>F059Y100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowana deszczownica AM.PM F059Y100 została zaprojektowana do stosowania jako deszczownica o dużej powierzchni. Średnica 200 mm zapewnia komfortowy strumień wody. Strumień wody równomiernie uderza w korpus prysznica od góry.Konstrukcja dyszy zapewnia równomierne rozprowadzanie wody podczas kąpieli. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy zmniejszonym zużyciu wody.Korpus deszczownicy wykonany jest z tworzywa ABS. Funkcja Rub&Clean ułatwia usuwanie osadów kamienia z dysz. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowana deszczownica AM.PM F059Y100 została zaprojektowana do stosowania jako deszczownica o dużej powierzchni. Średnica 200 mm zapewnia komfortowy strumień wody. Strumień wody równomiernie uderza w korpus prysznica od góry.Konstrukcja dyszy zapewnia równomierne rozprowadzanie wody podczas kąpieli. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy zmniejszonym zużyciu wody.Korpus deszczownicy wykonany jest z tworzywa ABS. Funkcja Rub\u0026Clean ułatwia usuwanie osadów kamienia z dysz. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>200 mm</VAL>
@@ -3338,7 +5536,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/4e1/53i8prfur25b0g486nb8wq1mtaazwzzh.webp</IMGURL>
 <PRODUCTNO>F028Y000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowana rączka prysznicowa AM.PM F028Y000 została zaprojektowana z myślą o wszechstronnym użytkowaniu. Średnica 105 mm zapewnia komfortowy strumień wody. Kompaktowy rozmiar pozwala na precyzyjne kierowanie strumienia wody.Pięć trybów natrysku – Natrysk, EnerJet, Natrysk + EnerJet, Masaż i Natrysk + Masaż – pozwala przełączać się między stałym strumieniem a bardziej ukierunkowanymi opcjami. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy mniejszym zużyciu wody.Głowica prysznica wykonana jest z tworzywa ABS. Funkcja Rub&Clean ułatwia usuwanie osadów kamienia z dysz. Powłoka Everlast chroni powierzchnię podczas codziennego użytkowania. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowana rączka prysznicowa AM.PM F028Y000 została zaprojektowana z myślą o wszechstronnym użytkowaniu. Średnica 105 mm zapewnia komfortowy strumień wody. Kompaktowy rozmiar pozwala na precyzyjne kierowanie strumienia wody.Pięć trybów natrysku – Natrysk, EnerJet, Natrysk + EnerJet, Masaż i Natrysk + Masaż – pozwala przełączać się między stałym strumieniem a bardziej ukierunkowanymi opcjami. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy mniejszym zużyciu wody.Głowica prysznica wykonana jest z tworzywa ABS. Funkcja Rub\u0026Clean ułatwia usuwanie osadów kamienia z dysz. Powłoka Everlast chroni powierzchnię podczas codziennego użytkowania. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>240 mm</VAL>
@@ -3376,7 +5574,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/da6/dbhjr4w73c74v05rif256atnbawados4.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F029Y100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Wygodny rozmiar – średnica 118 mm zapewnia przyjemny strumień.3 rodzaje strumienia – Spray, EnerJet i Spray + Massage; łatwe przełączanie między nimi za naciśnięciem przycisku.Zoptymalizowany kształt dyszy – zapewnia równomierne rozprowadzanie wody podczas prysznica.Łatwa konserwacja dyszy – Rub&Clean ułatwia usuwanie osadów kamienia.Lekka, solidna konstrukcja – korpus głowicy prysznicowej wykonany jest z tworzywa ABS.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Wygodny rozmiar – średnica 118 mm zapewnia przyjemny strumień.3 rodzaje strumienia – Spray, EnerJet i Spray + Massage; łatwe przełączanie między nimi za naciśnięciem przycisku.Zoptymalizowany kształt dyszy – zapewnia równomierne rozprowadzanie wody podczas prysznica.Łatwa konserwacja dyszy – Rub\u0026Clean ułatwia usuwanie osadów kamienia.Lekka, solidna konstrukcja – korpus głowicy prysznicowej wykonany jest z tworzywa ABS.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>265 mm</VAL>
@@ -3410,7 +5608,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/da6/dbhjr4w73c74v05rif256atnbawados4.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F029Y122</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Wygodny rozmiar – średnica 118 mm zapewnia przyjemny strumień.3 rodzaje strumienia – Spray, EnerJet i Spray + Massage; łatwe przełączanie między nimi za naciśnięciem przycisku.Zoptymalizowany kształt dyszy – zapewnia równomierne rozprowadzanie wody podczas prysznica.Łatwa konserwacja dyszy – Rub&Clean ułatwia usuwanie osadów kamienia.Lekka, solidna konstrukcja – korpus głowicy prysznicowej wykonany jest z tworzywa ABS.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Wygodny rozmiar – średnica 118 mm zapewnia przyjemny strumień.3 rodzaje strumienia – Spray, EnerJet i Spray + Massage; łatwe przełączanie między nimi za naciśnięciem przycisku.Zoptymalizowany kształt dyszy – zapewnia równomierne rozprowadzanie wody podczas prysznica.Łatwa konserwacja dyszy – Rub\u0026Clean ułatwia usuwanie osadów kamienia.Lekka, solidna konstrukcja – korpus głowicy prysznicowej wykonany jest z tworzywa ABS.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>265 mm</VAL>
@@ -3443,7 +5641,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/1a8/pgzgnspubztk5id21cd45pxlmatn0p6q.jpg</IMGURL>
 <PRODUCTNO>F058Y000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowana deszczownica AM.PM F058Y000 została zaprojektowana do stosowania jako deszczownica o dużej powierzchni. Średnica 250 mm zapewnia komfortowy strumień wody. Strumień wody równomiernie uderza w korpus prysznica od góry.Konstrukcja dyszy zapewnia równomierne rozprowadzanie wody podczas kąpieli. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy zmniejszonym zużyciu wody.Korpus deszczownicy wykonany jest z tworzywa ABS. Funkcja czyszczenia Rub&Clean ułatwia usuwanie kamienia z dysz. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowana deszczownica AM.PM F058Y000 została zaprojektowana do stosowania jako deszczownica o dużej powierzchni. Średnica 250 mm zapewnia komfortowy strumień wody. Strumień wody równomiernie uderza w korpus prysznica od góry.Konstrukcja dyszy zapewnia równomierne rozprowadzanie wody podczas kąpieli. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy zmniejszonym zużyciu wody.Korpus deszczownicy wykonany jest z tworzywa ABS. Funkcja czyszczenia Rub\u0026Clean ułatwia usuwanie kamienia z dysz. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>250 mm</VAL>
@@ -4089,8 +6287,8 @@
 <PRODUCT>Bateria prysznicowa AM.PM Hit FTA20033 jednouchwytowa, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-hit-fta20033-single-lever-white/</URL>
 <PRICE_VAT>321</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/3cb/0nqub3u5gto2tey6k2apctl4gst4t90q.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7af/ot32hsbg2fcarp3c1xffqnodkmrzv9uc.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/7af/ot32hsbg2fcarp3c1xffqnodkmrzv9uc.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3cb/0nqub3u5gto2tey6k2apctl4gst4t90q.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA20033</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
@@ -4691,7 +6889,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d2c/4wabtaowj3ush5xq2vfo5ecg0pghtnsc.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07TB022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Każdy szczegół systemu natryskowego, od proporcji rączki prysznicowej i deszczownicy, po kształt dysz, jest zgodny z jedną koncepcją w modnym stylu Dynamic Organic.Przemyślane detale ułatwiające użytkowanie: Statyczny drążek teleskopowy o długości 1020 mm zapewnia wygodę osobom o każdym wzroście, a przegub kulowy w uchwycie słuchawki prysznicowej umożliwia regulację kąta nachylenia.Rozmiary premium na rynku masowym: Większa średnica główki prysznica (220 mm głowica prysznicowa, 115 mm rączka prysznicowa) zapewnia korzyści płynące z deszczownicy nawet w standardowej łazience, a dłuższy wąż prysznicowy o długości 1750 mm zapewnia dużą swobodę ruchów podczas kąpieli.Funkcja Rub&Clean sprawia, że ​​dysze są bezproblemowo, jak nigdy dotąd, wolne od kamienia.Ręka prysznicowa z trzema trybami natrysku: Natrysk]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Każdy szczegół systemu natryskowego, od proporcji rączki prysznicowej i deszczownicy, po kształt dysz, jest zgodny z jedną koncepcją w modnym stylu Dynamic Organic.Przemyślane detale ułatwiające użytkowanie: Statyczny drążek teleskopowy o długości 1020 mm zapewnia wygodę osobom o każdym wzroście, a przegub kulowy w uchwycie słuchawki prysznicowej umożliwia regulację kąta nachylenia.Rozmiary premium na rynku masowym: Większa średnica główki prysznica (220 mm głowica prysznicowa, 115 mm rączka prysznicowa) zapewnia korzyści płynące z deszczownicy nawet w standardowej łazience, a dłuższy wąż prysznicowy o długości 1750 mm zapewnia dużą swobodę ruchów podczas kąpieli.Funkcja Rub\u0026Clean sprawia, że ​​dysze są bezproblemowo, jak nigdy dotąd, wolne od kamienia.Ręka prysznicowa z trzema trybami natrysku: Natrysk]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>1020 mm</VAL>
@@ -4729,7 +6927,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/180/lf6l5vm8wjzq9zg7u8g54umb7b3mr413.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078W022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Czarny system prysznicowy AM.PM F078W022 łączy w sobie deszczownicę i słuchawkę prysznicową (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumieniem wody.Słuchawka oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym mniejszym zużyciu wody. Rozwiązanie Rub&Clean ułatwia usuwanie osadu wapiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; producent udziela na niego 2-letniej gwarancji.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Czarny system prysznicowy AM.PM F078W022 łączy w sobie deszczownicę i słuchawkę prysznicową (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumieniem wody.Słuchawka oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym mniejszym zużyciu wody. Rozwiązanie Rub\u0026Clean ułatwia usuwanie osadu wapiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; producent udziela na niego 2-letniej gwarancji.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>543 mm</VAL>
@@ -4787,7 +6985,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/180/lf6l5vm8wjzq9zg7u8g54umb7b3mr413.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078W203</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[System prysznicowy AM.PM F078W203 w wykończeniu chromowanym łączy w sobie deszczownicę i słuchawkę prysznicową (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumienia wody. Zintegrowana półka umożliwia wygodne przechowywanie kosmetyków pod ręką.Słuchawka prysznicowa oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym zmniejszeniu jej zużycia. Rozwiązanie Rub&Clean ułatwia usuwanie osadu wapiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; producent udziela na niego 2-letniej gwarancji.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[System prysznicowy AM.PM F078W203 w wykończeniu chromowanym łączy w sobie deszczownicę i słuchawkę prysznicową (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumienia wody. Zintegrowana półka umożliwia wygodne przechowywanie kosmetyków pod ręką.Słuchawka prysznicowa oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym zmniejszeniu jej zużycia. Rozwiązanie Rub\u0026Clean ułatwia usuwanie osadu wapiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; producent udziela na niego 2-letniej gwarancji.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>543 mm</VAL>
@@ -4849,7 +7047,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/180/lf6l5vm8wjzq9zg7u8g54umb7b3mr413.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078W222</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Czarny system prysznicowy AM.PM F078W222 łączy w sobie funkcje deszczownicy i słuchawki prysznicowej (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumieniem wody. Zintegrowana półka umożliwia wygodne przechowywanie kosmetyków pod ręką.Słuchawka prysznicowa oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym zmniejszeniu jej zużycia. Rozwiązanie Rub&Clean ułatwia usuwanie osadu kamiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; objęty jest dwuletnią gwarancją producenta.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Czarny system prysznicowy AM.PM F078W222 łączy w sobie funkcje deszczownicy i słuchawki prysznicowej (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumieniem wody. Zintegrowana półka umożliwia wygodne przechowywanie kosmetyków pod ręką.Słuchawka prysznicowa oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym zmniejszeniu jej zużycia. Rozwiązanie Rub\u0026Clean ułatwia usuwanie osadu kamiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; objęty jest dwuletnią gwarancją producenta.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>543 mm</VAL>
@@ -4974,7 +7172,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/6c5/wkdrnd49lqgy3fw9h2kkpufd1ppgj8nl.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078X222</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Czarny system prysznicowy AM.PM F078X222 łączy w sobie deszczownicę i słuchawkę prysznicową (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumienia wody. Zintegrowana półka umożliwia wygodne przechowywanie kosmetyków pod ręką.Słuchawka prysznicowa oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym zmniejszeniu jej zużycia. System Rub&Clean ułatwia usuwanie osadu kamiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; producent udziela na niego 2-letniej gwarancji.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Czarny system prysznicowy AM.PM F078X222 łączy w sobie deszczownicę i słuchawkę prysznicową (bez baterii). Deszczownica zapewnia kąpiel obejmującą dużą powierzchnię ciała, natomiast słuchawka prysznicowa pozwala na elastyczne i precyzyjne kierowanie strumienia wody. Zintegrowana półka umożliwia wygodne przechowywanie kosmetyków pod ręką.Słuchawka prysznicowa oferuje 3 rodzaje strumienia: Spray, EnerJet oraz Spray + masaż.Technologia Air-in napowietrza wodę, zapewniając pełny strumień przy jednoczesnym zmniejszeniu jej zużycia. System Rub\u0026Clean ułatwia usuwanie osadu kamiennego z dysz. System wykonano z mosiądzu i tworzywa ABS; producent udziela na niego 2-letniej gwarancji.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>585 mm</VAL>
@@ -5074,7 +7272,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/500/2yal6alw5t8jzdf9h5sgujipjygm80d6.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078Y022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Play to kolekcja, która stawia na lekkość i swobodę projektowania.Modne kształty, innowacyjne materiały i przemyślane detale sprawiają, że jest to idealne rozwiązanie do każdej łazienki. Tutaj innowacja spotyka się z dostępnością, a styl z komfortem – wszystko, czego potrzebujesz, aby rozpocząć każdy dzień z uczuciem świeżości.Wysokie wymiary i inteligentne detale:Przesunięta głowica prysznicowa o średnicy 250 mm zapewnia autentyczne doznania tropikalnego deszczu. Wyjątkowo długi wąż prysznicowy o długości 1750 mm pozwala na swobodne poruszanie się pod prysznicem. Słuchawka prysznicowa ma średnicę 105 mm. Teleskopowy, obrotowy drążek prysznicowy można płynnie regulować w zakresie od 905 mm do 1200 mm – dla optymalnego komfortu dla każdego wzrostu. Łożyskowy uchwyt głowicy prysznicowej umożliwia precyzyjną regulację kąta nachylenia.Dzięki unikalnej konstrukcji dyszy i starannie dobranej średnicy, możesz cieszyć się stałym strumieniem wody i maksymalnym komfortem kąpieli – niezależnie od ciśnienia wody.Przemyślane detale dla większego komfortu:Funkcja Rub&Clean umożliwia łatwe czyszczenie nasadek dysz.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Play to kolekcja, która stawia na lekkość i swobodę projektowania.Modne kształty, innowacyjne materiały i przemyślane detale sprawiają, że jest to idealne rozwiązanie do każdej łazienki. Tutaj innowacja spotyka się z dostępnością, a styl z komfortem – wszystko, czego potrzebujesz, aby rozpocząć każdy dzień z uczuciem świeżości.Wysokie wymiary i inteligentne detale:Przesunięta głowica prysznicowa o średnicy 250 mm zapewnia autentyczne doznania tropikalnego deszczu. Wyjątkowo długi wąż prysznicowy o długości 1750 mm pozwala na swobodne poruszanie się pod prysznicem. Słuchawka prysznicowa ma średnicę 105 mm. Teleskopowy, obrotowy drążek prysznicowy można płynnie regulować w zakresie od 905 mm do 1200 mm – dla optymalnego komfortu dla każdego wzrostu. Łożyskowy uchwyt głowicy prysznicowej umożliwia precyzyjną regulację kąta nachylenia.Dzięki unikalnej konstrukcji dyszy i starannie dobranej średnicy, możesz cieszyć się stałym strumieniem wody i maksymalnym komfortem kąpieli – niezależnie od ciśnienia wody.Przemyślane detale dla większego komfortu:Funkcja Rub\u0026Clean umożliwia łatwe czyszczenie nasadek dysz.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>1200 mm</VAL>
@@ -5209,11 +7407,11 @@
 <PRODUCT>System prysznicowy AM.PM Func F07FA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-func-f07fa000-chrome/</URL>
 <PRICE_VAT>612</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/f42/x0a18xgp2kk87om222021r3pdcnfgsj3.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4a9/6fylfoszj76l3v5cmt0klmpdclpdzw70.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/4a9/6fylfoszj76l3v5cmt0klmpdclpdzw70.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f42/x0a18xgp2kk87om222021r3pdcnfgsj3.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07FA000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw prysznicowy w błyszczącym chromie prezentuje nowoczesny system prysznicowy bez baterii. Ten zestaw deszczownicy z kwadratową głowicą natryskową zapewnia orzeźwiające i luksusowe doświadczenie kąpieli. Głowica natryskowa oferuje duże pokrycie i tworzy przyjemny opad deszczu, podczas gdy kolumna prysznicowa stanowi idealne połączenie elegancji i funkcjonalności.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>głębokość</PARAM_NAME>
 <VAL>545 mm</VAL>
@@ -5263,8 +7461,8 @@
 <PRODUCT>System prysznicowy AM.PM Gem F05GA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-gem-f05ga000-chrome/</URL>
 <PRICE_VAT>164</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/696/3gdnil7211uax0uvgwp9b031pru232lq.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/525/jjas9b20m1lybid7r51gagqvroldjapp.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/525/jjas9b20m1lybid7r51gagqvroldjapp.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/696/3gdnil7211uax0uvgwp9b031pru232lq.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F05GA000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
@@ -5310,7 +7508,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b37/pb7wj3kdvt4r7ovhwhfm5tsg8gh6arkz.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F05TA100</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Chromowana deszczownica AM.PM F05TA100 przeznaczona jest do stosowania jako deszczownica o dużej powierzchni. Średnica 200 mm zapewnia komfortowy strumień wody. Strumień wody równomiernie rozprowadza się po całym korpusie prysznica.Konstrukcja dyszy zapewnia równomierne rozprowadzanie wody podczas kąpieli. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy zmniejszonym zużyciu wody.Korpus deszczownicy wykonany jest z tworzywa ABS. Funkcja Rub&Clean ułatwia usuwanie kamienia z dysz. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Chromowana deszczownica AM.PM F05TA100 przeznaczona jest do stosowania jako deszczownica o dużej powierzchni. Średnica 200 mm zapewnia komfortowy strumień wody. Strumień wody równomiernie rozprowadza się po całym korpusie prysznica.Konstrukcja dyszy zapewnia równomierne rozprowadzanie wody podczas kąpieli. System Air-In miesza powietrze z wodą, zapewniając pełny strumień przy zmniejszonym zużyciu wody.Korpus deszczownicy wykonany jest z tworzywa ABS. Funkcja Rub\u0026Clean ułatwia usuwanie kamienia z dysz. Model ten objęty jest 2-letnią gwarancją producenta.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>57 mm</VAL>
@@ -5526,7 +7724,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/64c/trvpj2r46xrf3ffc0bhpx5mds8ihxy95.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07TB000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Każdy szczegół systemu natryskowego, od proporcji rączki prysznicowej i deszczownicy, po kształt dysz, jest zgodny z jedną koncepcją w modnym stylu Dynamic Organic;Przemyślane detale ułatwiające użytkowanie: Statyczny drążek teleskopowy o długości 1020 mm zapewnia komfort osobom o każdym wzroście, a przegub kulowy w uchwycie słuchawki prysznicowej umożliwia regulację kąta nachylenia;Rozmiary premium na rynku masowym: Większa średnica główki prysznica (220 mm głowica prysznicowa, 115 mm rączka prysznicowa) pozwala cieszyć się zaletami deszczownicy nawet w standardowej łazience, a dłuższy wąż prysznicowy o długości 1750 mm zapewnia dużą swobodę ruchów podczas kąpieli;Funkcja Rub&Clean sprawia, że ​​dysze są bezproblemowo, jak nigdy dotąd, wolne od kamienia.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Każdy szczegół systemu natryskowego, od proporcji rączki prysznicowej i deszczownicy, po kształt dysz, jest zgodny z jedną koncepcją w modnym stylu Dynamic Organic;Przemyślane detale ułatwiające użytkowanie: Statyczny drążek teleskopowy o długości 1020 mm zapewnia komfort osobom o każdym wzroście, a przegub kulowy w uchwycie słuchawki prysznicowej umożliwia regulację kąta nachylenia;Rozmiary premium na rynku masowym: Większa średnica główki prysznica (220 mm głowica prysznicowa, 115 mm rączka prysznicowa) pozwala cieszyć się zaletami deszczownicy nawet w standardowej łazience, a dłuższy wąż prysznicowy o długości 1750 mm zapewnia dużą swobodę ruchów podczas kąpieli;Funkcja Rub\u0026Clean sprawia, że ​​dysze są bezproblemowo, jak nigdy dotąd, wolne od kamienia.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>1020 mm</VAL>
@@ -5759,7 +7957,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/6d6/zyyjthe3iuha2nrwhji5w4hhwmxwa8rr.jpg</IMGURL>
 <PRODUCTNO>F0785A600</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[System natryskowy AM.PM F0785A600 w chromie łączy deszczownicę i prysznic ręczny z baterią półkową. Górna głowica prysznicowa zapewnia szeroki, szeroki prysznic, a rączka prysznicowa oferuje elastyczne i precyzyjne użytkowanie. Zintegrowana półka baterii półkowej zapewnia łatwy dostęp do kosmetyków.Wymiary górnej głowicy prysznicowej (220 mm) i rączki prysznicowej (120 mm) tworzą komfortową strefę natrysku. Prysznic ręczny oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage. Drążek prysznicowy ma regulowaną wysokość od 1030 do 1460 mm.System Air-in wzbogaca wodę powietrzem, zapewniając pełny strumień przy zmniejszonym zużyciu wody. Rub&Clean ułatwia usuwanie osadów kamienia z dysz. System wykonany jest z mosiądzu i tworzywa ABS; gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[System natryskowy AM.PM F0785A600 w chromie łączy deszczownicę i prysznic ręczny z baterią półkową. Górna głowica prysznicowa zapewnia szeroki, szeroki prysznic, a rączka prysznicowa oferuje elastyczne i precyzyjne użytkowanie. Zintegrowana półka baterii półkowej zapewnia łatwy dostęp do kosmetyków.Wymiary górnej głowicy prysznicowej (220 mm) i rączki prysznicowej (120 mm) tworzą komfortową strefę natrysku. Prysznic ręczny oferuje trzy rodzaje strumienia: Spray, EnerJet i Spray + Massage. Drążek prysznicowy ma regulowaną wysokość od 1030 do 1460 mm.System Air-in wzbogaca wodę powietrzem, zapewniając pełny strumień przy zmniejszonym zużyciu wody. Rub\u0026Clean ułatwia usuwanie osadów kamienia z dysz. System wykonany jest z mosiądzu i tworzywa ABS; gwarancja producenta wynosi 2 lata.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>głębokość</PARAM_NAME>
 <VAL>530 mm</VAL>
@@ -5809,11 +8007,11 @@
 <PRODUCT>System prysznicowy AM.PM X-Joy F07XA400 z termostatyczną baterią prysznicową, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-x-joy-f07xa400-with-thermostatic-shower-mixer-chrome/</URL>
 <PRICE_VAT>1206</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/76f/cjk7rxlryr7sjz0m08z7elsp2uct8492.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/175/b3jgt0ce23tkl0jpjtzgpopqktozm4kd.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/175/b3jgt0ce23tkl0jpjtzgpopqktozm4kd.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/76f/cjk7rxlryr7sjz0m08z7elsp2uct8492.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07XA400</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[System prysznicowy AM.PM X-Joy w błyszczącym chromie jest esencją elegancji i funkcjonalności do Twojej łazienki. Z innowacyjnym termostatem prysznicowym ta termostatyczna bateria prysznicowa oferuje nie tylko estetyczny akcent, ale także precyzyjną regulację temperatury dla komfortowego doświadczenia kąpieli.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>szerokość</PARAM_NAME>
 <VAL>287 mm</VAL>
@@ -5859,11 +8057,11 @@
 <PRODUCT>System prysznicowy AM.PM X-Joy F07XA422 z termostatyczną baterią prysznicową, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-x-joy-f07xa422-with-thermostatic-shower-mixer-black/</URL>
 <PRICE_VAT>1330</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/79d/wabct4t45nqt3z88rty36qkibnbpbd3c.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1ee/hrfrl3uo9t043dfqepplq0gk8bh0cob1.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/1ee/hrfrl3uo9t043dfqepplq0gk8bh0cob1.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/79d/wabct4t45nqt3z88rty36qkibnbpbd3c.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07XA422</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[System prysznicowy AM.PM X-Joy w matowej czerni na nowo definiuje elegancję i funkcjonalność w łazience. Ten system prysznicowy z innowacyjnym termostatem prysznicowym oferuje nie tylko estetyczny akcent w matowej czerni, ale także precyzyjną regulację temperatury dla komfortowego doświadczenia kąpieli.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>szerokość</PARAM_NAME>
 <VAL>287 mm</VAL>
@@ -6108,11 +8306,11 @@
 <PRODUCT>Dozownik na mydło AM.PM Func A8F36900 montowany na ścianie, szkło, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dispencer-am-pm-func-a8f36900-wall-mounted-glass-chrome/</URL>
 <PRICE_VAT>92</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/a32/u7amu30wqsswskeccfk8utiweug1abfk.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/66d/uq174xkyot1rx36cx0wxwo7lg2gila9z.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/66d/uq174xkyot1rx36cx0wxwo7lg2gila9z.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a32/u7amu30wqsswskeccfk8utiweug1abfk.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F36900</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Niezwykle nowoczesny dynamiczny styl organiczny – naturalne kształty w połączeniu z czystymi liniami. Przy projektowaniu wzięto pod uwagę każdy detal. Matowe szkło zapobiega zasychaniu kropli wody i utrzymuje powierzchnię czystą. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Solidny, błyszczący uchwyt w kwadratowym kształcie wpasuje się w każde wnętrze. Niezawodny i praktyczny dozownik mydła z uchwytem spełni wszystkie Twoje oczekiwania.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>170 mm</VAL>
@@ -6124,6 +8322,51 @@
 <PARAM>
 <PARAM_NAME>szerokość</PARAM_NAME>
 <VAL>75 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Na ścianie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Stop metali, Szkło</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47044</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Akcesoria łazienkowe | Dozowniki mydła</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Ścienny dozownik do mydła AM.PM Gem AGA36900, szkło i chrom</PRODUCTNAME>
+<PRODUCT>Ścienny dozownik do mydła AM.PM Gem AGA36900, szkło i chrom</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/soap-dispencer-am-pm-gem-aga36900-wall-mounted-glass-chrome/</URL>
+<PRICE_VAT>98</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/2f3/kso17uy079qtjh5gh9k91ag5ij9mx0ht.jpg</IMGURL>
+<PRODUCTNO>AGA36900</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Szklany dozownik AM.PM Gem AGA36900 z chromowanym wykończeniem mocuje się do ściany. Dzięki temu mydło w płynie jest pod ręką, a miejsce na umywalce pozostaje wolne.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>153 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>111 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>70 mm</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Gwarancja</PARAM_NAME>
@@ -6353,11 +8596,11 @@
 <PRODUCT>Uchwyt na papier toaletowy AM.PM Func A8F34122 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-paper-holder-am-pm-func-a8f34122-black/</URL>
 <PRICE_VAT>66</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/55b/fmb74o6xkf8n0onuu6i0eqdhr4bo3rzn.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/135/4nv2ns0pkd5ekosr9hgjv96oyrjnxs4i.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/135/4nv2ns0pkd5ekosr9hgjv96oyrjnxs4i.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/55b/fmb74o6xkf8n0onuu6i0eqdhr4bo3rzn.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F34122</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstał uchwyt na papier toaletowy, którego kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności. Uchwyt na rolkę Func wykonany jest ze stopu metali z chromowaną powłoką odporną na uszkodzenia.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>15 mm</VAL>
@@ -6481,11 +8724,11 @@
 <PRODUCT>Uchwyt na papier toaletowy AM.PM Inspire 2.0 AIB34122 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-paper-holder-am-pm-inspire-2-0-aib34122-black/</URL>
 <PRICE_VAT>110</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/a75/8sfebow2v6gd9ao5qo0l80qula6svjon.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/387/4ug0liavar7dpjfgnyzz97z7anipsg0f.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/387/4ug0liavar7dpjfgnyzz97z7anipsg0f.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a75/8sfebow2v6gd9ao5qo0l80qula6svjon.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>AIB34122</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Akcesoria Inspire 2.0 wyglądają i działają jak hi-tech gadżety; wyraziste, szklane elementy, które są ultracienkie i niezwykle wytrzymałe; przemyślany, elegancki design pełen jest zaskakujących detali – na przykład schowek w uchwycie na papier toaletowy; akcesoria Inspire 2.0 doskonale komponują się z pełną gamą naszych kategorii produktowych.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>30 mm</VAL>
@@ -6516,11 +8759,94 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>30792</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Deska sedesowa (siedzisko) AM.PM Hit CTA7851WH z mikroliftem, biała</PRODUCTNAME>
+<PRODUCT>Deska sedesowa (siedzisko) AM.PM Hit CTA7851WH z mikroliftem, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/toilet-seat-am-pm-hit-cta7851wh-with-microlift-white/</URL>
+<PRICE_VAT>88</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/31c/8762ly8lo08th4kvojep8aab4tg44yke.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/426/t0cgd2rz3gvc0lzflfkce6v4pp7l5g2u.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>CTA7851WH</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Materiał nakładki – odporny na zarysowania duroplast w połączeniu z elementami łączącymi ze stali nierdzewnej gwarantują trwałość siedziska. Płynnie działający mechanizm opuszczania, przystosowany do 100 000 cykli – wygodna obsługa, system szybkiego montażu – łatwa w utrzymaniu czystość nakładki i ceramiki. Kompatybilny z podwieszaną muszlą WC AM.PM CTA1700WH. Wymiary (długość/szerokość/wysokość): 43,5 x 36,2 x 3,2 cm. Pasuje do wszystkich standardowych muszli WC.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>32 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>435 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>362 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>2 lata</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Duroplast</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>47045</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Deska WC wolnoopadająca AM.PM Spirit 2.0 CSB7857WH, biała</PRODUCTNAME>
+<PRODUCT>Deska WC wolnoopadająca AM.PM Spirit 2.0 CSB7857WH, biała</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/toilet-seat-am-pm-spirit-2-0-csb7857wh-with-microlift-white/</URL>
+<PRICE_VAT>151</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/e68/jw97abme04my7x3himloc76fe8sqyune.jpg</IMGURL>
+<PRODUCTNO>CSB7857WH</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Biała deska WC AM.PM Spirit 2.0 CSB7857WH z duroplastu zamyka się powoli. Mechanizm szybkiego wypinania ułatwia czyszczenie deski i miski WC.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>38 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>421 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>363 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>2 lata</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Biały</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Duroplast</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>31610</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw toaletowy z montażem bezkołnierzowym AM.PM Flash Tornado, z deską Microlift, czarny Mechaniczny przycisk spłuczki</PRODUCTNAME>
-<PRODUCT>Zestaw toaletowy z montażem bezkołnierzowym AM.PM Flash Tornado, z deską Microlift, czarny Mechaniczny przycisk spłuczki</PRODUCT>
+<PRODUCTNAME>AM.PM Flash zestaw WC nr 5 z czarnym przyciskiem</PRODUCTNAME>
+<PRODUCT>AM.PM Flash zestaw WC nr 5 z czarnym przyciskiem</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-flash-tornado-rimless-with-microlift-seat-black-mechanical-flush-button/</URL>
 <PRICE_VAT>1532</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/442/4f7jr6ud8wig2b7ohctko6z4j89wc0xq.jpg</IMGURL>
@@ -6528,7 +8854,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/ffd/ktu7um4fq87gl86onxar604y81a2uzeo.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>5</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Nowoczesna toaleta wisząca bez kołnierza – kompatybilna ze wszystkimi popularnymi systemami montażu.Ta wysokiej jakości toaleta bezkołnierzowa zapewnia maksymalną higienę, wydajne spłukiwanie i wyjątkowo łatwe czyszczenie. Elegancki design sprawia, że ​​ta toaleta wisząca idealnie nadaje się do nowoczesnych łazienek i toalet gościnnych.Toaleta jest w pełni kompatybilna z większością popularnych wieszaków toaletowych, a także ze wszystkimi standardowymi systemami spłuczek podtynkowych i podwieszanych wiodących marek.Unikalna technologia spłukiwania – technologia spłukiwania AquaSpin – innowacyjny system wykorzystujący wirujący strumień wody do najskuteczniejszego czyszczenia muszli klozetowej. Oszczędność wody do 50%.Toaleta bezkołnierzowa – maksymalna higiena. Technologia bezkołnierzowa zapobiega gromadzeniu się brudu i rozwojowi bakterii. Otwarty kołnierz spłuczki zapewnia dokładne czyszczenie bez rozpryskiwania.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw obejmuje bezkołnierzową miskę wiszącą CNA1901PSC z deską wolnoopadającą, stelaż Prime Fit II12709 ze spłuczką podtynkową i mechaniczny przycisk spłukujący Prime Fit S II90138.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Miska WC wisząca z deską wolnoopadającą</PARAM_NAME>
 <VAL>1 × Flash CNA1901PSC</VAL>
@@ -6610,8 +8936,8 @@
 <ITEM_ID>31611</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw toaletowy z montażem AM.PM Flash Tornado, bezkołnierzowy, z deską Microlift, chromowany Mechaniczny przycisk spłuczki</PRODUCTNAME>
-<PRODUCT>Zestaw toaletowy z montażem AM.PM Flash Tornado, bezkołnierzowy, z deską Microlift, chromowany Mechaniczny przycisk spłuczki</PRODUCT>
+<PRODUCTNAME>AM.PM Flash zestaw WC nr 6 z chromowanym przyciskiem</PRODUCTNAME>
+<PRODUCT>AM.PM Flash zestaw WC nr 6 z chromowanym przyciskiem</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-flash-tornado-rimless-with-microlift-seat-chrom-mechanical-flush-button/</URL>
 <PRICE_VAT>1510</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/442/4f7jr6ud8wig2b7ohctko6z4j89wc0xq.jpg</IMGURL>
@@ -6620,7 +8946,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7ed/t2ozg5q6rqxlok4vgqbvye8b9soy1dbq.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>6</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Nowoczesna toaleta wisząca bez kołnierza – kompatybilna ze wszystkimi popularnymi systemami montażu.Ta wysokiej jakości toaleta bezkołnierzowa zapewnia maksymalną higienę, wydajne spłukiwanie i wyjątkowo łatwe czyszczenie. Elegancki design sprawia, że ​​ta toaleta wisząca idealnie nadaje się do nowoczesnych łazienek i toalet gościnnych.Toaleta jest w pełni kompatybilna z większością popularnych wieszaków toaletowych, a także ze wszystkimi standardowymi systemami spłuczek podtynkowych i podwieszanych wiodących marek.Unikalna technologia spłukiwania – technologia spłukiwania AquaSpin – innowacyjny system wykorzystujący wirujący strumień wody do najskuteczniejszego czyszczenia muszli klozetowej. Oszczędność wody do 50%.Toaleta bezkołnierzowa – maksymalna higiena. Technologia bezkołnierzowa zapobiega gromadzeniu się brudu i rozwojowi bakterii. Otwarty kołnierz spłuczki zapewnia dokładne czyszczenie bez rozpryskiwania.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw obejmuje bezkołnierzową miskę wiszącą CNA1901PSC z deską wolnoopadającą, stelaż Prime Fit II12709 ze spłuczką podtynkową i mechaniczny przycisk spłukujący Prime Fit S II90151.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Miska WC wisząca z deską wolnoopadającą</PARAM_NAME>
 <VAL>1 × Flash CNA1901PSC</VAL>
@@ -6757,8 +9083,8 @@
 <ITEM_ID>31613</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw toaletowy z montażem AM.PM Gem Tornado, bezkołnierzowy, z deską Microlift, czarny Mechaniczny przycisk spłuczki</PRODUCTNAME>
-<PRODUCT>Zestaw toaletowy z montażem AM.PM Gem Tornado, bezkołnierzowy, z deską Microlift, czarny Mechaniczny przycisk spłuczki</PRODUCT>
+<PRODUCTNAME>AM.PM Gem zestaw WC nr 8 z czarnym przyciskiem</PRODUCTNAME>
+<PRODUCT>AM.PM Gem zestaw WC nr 8 z czarnym przyciskiem</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-gem-tornado-rimless-with-microlift-seat-black-mechanical-flush-button/</URL>
 <PRICE_VAT>1576</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b0f/51wkxc1go5hrrxy0wkqx0dnunofeqhra.jpg</IMGURL>
@@ -6766,7 +9092,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/37d/qjbreonxjdj2yn6xv3qgrir4o55tsiep.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>8</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Nowoczesny design i modna, kwadratowa miska wykonana z wysokiej jakości ceramiki AM.PM – zaprojektowana przez wewnętrzne studio projektowe AM.PM Design.Nowy, innowacyjny system spłukiwania wykorzystuje wirujący strumień wody, aby zapewnić najskuteczniejsze czyszczenie muszli klozetowej. Technologia AquaSpin zapewnia dokładniejsze zwilżenie powierzchni muszli niż konwencjonalne spłukiwanie, jednocześnie zmniejszając zużycie wody nawet o 50%. Minimalizuje również hałas spłukiwania i zapobiega rozpryskiwaniu – dla większego komfortu i higieny.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw obejmuje bezkołnierzową miskę wiszącą CGA1901PSC z deską wolnoopadającą, stelaż Prime Fit II12709 ze spłuczką podtynkową i mechaniczny przycisk spłukujący Prime Fit S II90138.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Miska WC wisząca z deską wolnoopadającą</PARAM_NAME>
 <VAL>1 × Gem CGA1901PSC</VAL>
@@ -6848,8 +9174,8 @@
 <ITEM_ID>31614</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw toaletowy z montażem AM.PM Gem Tornado, bezkołnierzowy, z deską Microlift, chromowany Mechaniczny przycisk spłuczki</PRODUCTNAME>
-<PRODUCT>Zestaw toaletowy z montażem AM.PM Gem Tornado, bezkołnierzowy, z deską Microlift, chromowany Mechaniczny przycisk spłuczki</PRODUCT>
+<PRODUCTNAME>AM.PM Gem zestaw WC nr 9 z chromowanym przyciskiem</PRODUCTNAME>
+<PRODUCT>AM.PM Gem zestaw WC nr 9 z chromowanym przyciskiem</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-gem-tornado-rimless-with-microlift-seat-chrom-mechanical-flush-button/</URL>
 <PRICE_VAT>1554</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b0f/51wkxc1go5hrrxy0wkqx0dnunofeqhra.jpg</IMGURL>
@@ -6858,7 +9184,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/76e/5gzwcdpsgmd8elcc94nyrllu38ul0i6u.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>9</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Nowoczesny design i modna, kwadratowa miska wykonana z wysokiej jakości ceramiki AM.PM – zaprojektowana przez wewnętrzne studio projektowe AM.PM Design.Nowy, innowacyjny system spłukiwania wykorzystuje wirujący strumień wody, aby zapewnić najskuteczniejsze czyszczenie muszli klozetowej. Technologia AquaSpin zapewnia dokładniejsze zwilżenie powierzchni muszli niż konwencjonalne spłukiwanie, jednocześnie zmniejszając zużycie wody nawet o 50%. Minimalizuje również hałas spłukiwania i zapobiega rozpryskiwaniu – dla większego komfortu i higieny.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw obejmuje bezkołnierzową miskę wiszącą CGA1901PSC z deską wolnoopadającą, stelaż Prime Fit II12709 ze spłuczką podtynkową i mechaniczny przycisk spłukujący Prime Fit S II90151.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Miska WC wisząca z deską wolnoopadającą</PARAM_NAME>
 <VAL>1 × Gem CGA1901PSC</VAL>
@@ -6937,194 +9263,6 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>30776</ITEM_ID>
-<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw toalety podwieszanej AM.PM Hit IIS70251.TA1700: miska bezobrzeżowa z siedziskiem Microlift, chrom, mechaniczny przycisk spłukujący</PRODUCTNAME>
-<PRODUCT>Zestaw toalety podwieszanej AM.PM Hit IIS70251.TA1700: miska bezobrzeżowa z siedziskiem Microlift, chrom, mechaniczny przycisk spłukujący</PRODUCT>
-<URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-hit-iis70251-ta1700-rimless-with-microlift-seat-chrome-mechanical-flush-button/</URL>
-<PRICE_VAT>1172</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/543/7zna1x49q2b4x3ouetdfgfhe19tuupfn.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7dc/u0sxd10zrm6x7ekbj0yqyzdhxcku32qt.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/64d/mzov0j3qy70bn4ehz2tu32zk6q7j1i0e.png</IMGURL_ALTERNATIVE>
-<PRODUCTNO>IIS70251.TA1700</PRODUCTNO>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>wysokość</PARAM_NAME>
-<VAL>360 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>głębokość</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Gwarancja</PARAM_NAME>
-<VAL>5 lat</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Kolor</PARAM_NAME>
-<VAL>Chrom</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bez obrzeża</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana szkliwiona</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>System antyrozpryskowy</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>Kurier</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>31117</ITEM_ID>
-<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Komplet toaletowy z instalacją AM.PM Hit IIS90138.TA1700 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Czarnym</PRODUCTNAME>
-<PRODUCT>Komplet toaletowy z instalacją AM.PM Hit IIS90138.TA1700 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Czarnym</PRODUCT>
-<URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-hit-iis90138-ta1700-rimless-with-soft-close-seat-mechanical-flush/</URL>
-<PRICE_VAT>1273</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/77b/iof60tqr08qzxiw22hbdd1f4pyeqxkwj.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b92/g1ydp0pe3nurcdv1qh9w7eunifhykuiq.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7b0/nhm9x62t4wdwooos5ch9fxtf1yzubu5y.webp</IMGURL_ALTERNATIVE>
-<PRODUCTNO>IIS90138.TA1700</PRODUCTNO>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>wysokość</PARAM_NAME>
-<VAL>400 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>głębokość</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Kolor</PARAM_NAME>
-<VAL>Biały</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>Kurier</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>30793</ITEM_ID>
-<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw toalety podwieszanej AM.PM Hit IIS90151.TA1700: miska bezobrzeżowa z siedziskiem Microlift, chrom, pneumatyczny przycisk spłukujący</PRODUCTNAME>
-<PRODUCT>Zestaw toalety podwieszanej AM.PM Hit IIS90151.TA1700: miska bezobrzeżowa z siedziskiem Microlift, chrom, pneumatyczny przycisk spłukujący</PRODUCT>
-<URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-hit-iis90151-ta1700-rimless-with-microlift-seat-chrome-pneumatic-flush-button/</URL>
-<PRICE_VAT>1842</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/d85/2y66pkzm1pm3ytsa2yfv9fi8zu5s6lst.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d9a/6hwkok8ichr59gwxlhah6jhr3ewf5w3j.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/163/wpe2cfksji56h0rin2sl18x1057qi5qz.png</IMGURL_ALTERNATIVE>
-<PRODUCTNO>IIS90151.TA1700</PRODUCTNO>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>wysokość</PARAM_NAME>
-<VAL>360 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>głębokość</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Gwarancja</PARAM_NAME>
-<VAL>5 lat</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Kolor</PARAM_NAME>
-<VAL>Chrom</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Bez obrzeża</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Deska wolnoopadająca</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>System antyrozpryskowy</PARAM_NAME>
-<VAL>Tak</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>Kurier</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>31122</ITEM_ID>
-<CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Komplet toaletowy z instalacją AM.PM Hit IIS90238.TA1700 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Czarnym</PRODUCTNAME>
-<PRODUCT>Komplet toaletowy z instalacją AM.PM Hit IIS90238.TA1700 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Czarnym</PRODUCT>
-<URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-hit-iis90238-ta1700-rimless-with-soft-close-seat-mechanical-flush/</URL>
-<PRICE_VAT>1842</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/77b/iof60tqr08qzxiw22hbdd1f4pyeqxkwj.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/345/6fam50bfsea5kergpjy30g91j8ollrr4.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/116/fnrc3se7hb7uk2vk50lg6cvoultd02uu.webp</IMGURL_ALTERNATIVE>
-<PRODUCTNO>IIS90238.TA1700</PRODUCTNO>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>wysokość</PARAM_NAME>
-<VAL>400 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>głębokość</PARAM_NAME>
-<VAL>500 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>szerokość</PARAM_NAME>
-<VAL>365 mm</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Kolor</PARAM_NAME>
-<VAL>Biały</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Materiał</PARAM_NAME>
-<VAL>Porcelana, Ceramika, Stal nierdzewna, Tworzywo sztuczne</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>Kurier</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>32151</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -7196,15 +9334,15 @@
 <ITEM_ID>31607</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw WC z montażem AM.PM Spirit V2.0 tornado bezrantowy, z deską Microlift, czarny Przycisk mechaniczny spłuczki</PRODUCTNAME>
-<PRODUCT>Zestaw WC z montażem AM.PM Spirit V2.0 tornado bezrantowy, z deską Microlift, czarny Przycisk mechaniczny spłuczki</PRODUCT>
+<PRODUCTNAME>AM.PM Spirit V2.0 zestaw WC nr 2 z czarnym przyciskiem</PRODUCTNAME>
+<PRODUCT>AM.PM Spirit V2.0 zestaw WC nr 2 z czarnym przyciskiem</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-spirit-v2-0-tornado-rimless-with-microlift-seat-black-mechanical-flush-button/</URL>
 <PRICE_VAT>1660</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e23/qmulhomh3ssozht0a89uv3g6ofxapdt8.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/941/wnokbh7st9sxhg0hots4sc295ua1hudq.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>2</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Precyzyjny geometryczny design – z idealnie płaskimi powierzchniami i ostrymi krawędziami – został doceniony prestiżowymi nagrodami iF Design Award i Good Design Award.Nowy, innowacyjny system spłukiwania wykorzystuje wirujący strumień wody, zapewniając najskuteczniejsze czyszczenie muszli klozetowej. Technologia AquaSpin zapewnia dokładniejsze zwilżenie powierzchni muszli niż konwencjonalne spłukiwanie, jednocześnie zmniejszając zużycie wody nawet o 50%. Minimalizuje również hałas spłukiwania i zapobiega rozpryskiwaniu się wody – dla większego komfortu i higieny.Dzięki kompaktowej konstrukcji i głębokości zaledwie 49 cm, ta toaleta idealnie pasuje do łazienek każdej wielkości. Całkowicie ukryte mocowania i niewidoczny odpływ zapewniają czysty, minimalistyczny wygląd i znacznie ułatwiają czyszczenie.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw obejmuje bezkołnierzową miskę wiszącą CSB190P0SC z deską wolnoopadającą, stelaż Prime Fit II12709 ze spłuczką podtynkową i mechaniczny przycisk spłukujący Prime Fit S II90138.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Miska WC wisząca z deską wolnoopadającą</PARAM_NAME>
 <VAL>1 × Spirit V2.0 CSB190P0SC</VAL>
@@ -7286,8 +9424,8 @@
 <ITEM_ID>31608</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | WC | Zestawy WC ze stelażem</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Zestaw WC z montażem AM.PM Spirit V2.0 tornado bezrantowy, z deską Microlift, chrom Przycisk mechaniczny spłuczki</PRODUCTNAME>
-<PRODUCT>Zestaw WC z montażem AM.PM Spirit V2.0 tornado bezrantowy, z deską Microlift, chrom Przycisk mechaniczny spłuczki</PRODUCT>
+<PRODUCTNAME>AM.PM Spirit V2.0 zestaw WC nr 3 z chromowanym przyciskiem</PRODUCTNAME>
+<PRODUCT>AM.PM Spirit V2.0 zestaw WC nr 3 z chromowanym przyciskiem</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-spirit-v2-0-tornado-rimless-with-microlift-seat-chrom-mechanical-flush-button/</URL>
 <PRICE_VAT>1638</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e23/qmulhomh3ssozht0a89uv3g6ofxapdt8.jpg</IMGURL>
@@ -7295,7 +9433,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f99/u20608ay1w3sqe6yiib8hgfa3i30tuiy.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>3</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Precyzyjny geometryczny design – z idealnie płaskimi powierzchniami i ostrymi krawędziami – został doceniony prestiżowymi nagrodami iF Design Award i Good Design Award.Nowy, innowacyjny system spłukiwania wykorzystuje wirujący strumień wody, zapewniając najskuteczniejsze czyszczenie muszli klozetowej. Technologia AquaSpin zapewnia dokładniejsze zwilżenie powierzchni muszli niż konwencjonalne spłukiwanie, jednocześnie zmniejszając zużycie wody nawet o 50%. Minimalizuje również hałas spłukiwania i zapobiega rozpryskiwaniu się wody – dla większego komfortu i higieny.Dzięki kompaktowej konstrukcji i głębokości zaledwie 49 cm, ta toaleta idealnie pasuje do łazienek każdej wielkości. Całkowicie ukryte mocowania i niewidoczny odpływ zapewniają czysty, minimalistyczny wygląd i znacznie ułatwiają czyszczenie.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw obejmuje bezkołnierzową miskę wiszącą CSB190P0SC z deską wolnoopadającą, stelaż Prime Fit II12709 ze spłuczką podtynkową i mechaniczny przycisk spłukujący Prime Fit S II90151.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>Miska WC wisząca z deską wolnoopadającą</PARAM_NAME>
 <VAL>1 × Spirit V2.0 CSB190P0SC</VAL>
@@ -7568,11 +9706,11 @@
 <PRODUCT>Haczyk na ręczniki AM.PM Func A8F35522 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-func-a8f35522-black/</URL>
 <PRICE_VAT>40</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/8e1/mt71oorsog5wn6iqpdqpyqc4v5a4te4t.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/426/shqelkaeekmwj2ngrz5f1z12vxdcn2v0.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/426/shqelkaeekmwj2ngrz5f1z12vxdcn2v0.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8e1/mt71oorsog5wn6iqpdqpyqc4v5a4te4t.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F35522</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstał pojedynczy wieszak na ręczniki, którego kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>55 mm</VAL>
@@ -7614,11 +9752,11 @@
 <PRODUCT>Haczyk na ręczniki AM.PM Func A8F35900 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-func-a8f35900-chrome/</URL>
 <PRICE_VAT>206</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/96a/bgpfytgn5shy1qit9zd6lvy62km2oesm.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3c7/89jhuge9ca45o7aawm331bpcecyax2x7.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/3c7/89jhuge9ca45o7aawm331bpcecyax2x7.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/96a/bgpfytgn5shy1qit9zd6lvy62km2oesm.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F35900</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstał podwójny wieszak na ręczniki, którego kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>55 mm</VAL>
@@ -7753,8 +9891,8 @@
 <PRODUCT>Haczyk na ręczniki AM.PM Gem AGA35922 czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-gem-aga35922-black/</URL>
 <PRICE_VAT>98</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/570/zh2279q1d7b18r4e5zxhmsk0so228drz.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/02e/5hkei27d1y58jx3t4mbt0jg6f73m365u.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/02e/5hkei27d1y58jx3t4mbt0jg6f73m365u.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/570/zh2279q1d7b18r4e5zxhmsk0so228drz.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>AGA35922</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
 <DESCRIPTION><![CDATA[]]></DESCRIPTION>
@@ -7987,11 +10125,11 @@
 <PRODUCT>Wieszak na ręczniki AM.PM Func A8F346400 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-rail-am-pm-func-a8f346400-chrome/</URL>
 <PRICE_VAT>132</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/80e/ov5nqf3zxmmzz9kfaupn6s2rw0m1ceq1.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9d8/06qwzyjwjmr3ibk7566fqxug6s457xtx.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/9d8/06qwzyjwjmr3ibk7566fqxug6s457xtx.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/80e/ov5nqf3zxmmzz9kfaupn6s2rw0m1ceq1.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F346400</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstała szczotka toaletowa, której kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności. Uchwyt na papier toaletowy Func wyposażony jest w praktyczną półkę, którą można wykorzystać do odkładania potrzebnych drobiazgów.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>15 mm</VAL>
@@ -8033,11 +10171,11 @@
 <PRODUCT>Wieszak na ręczniki AM.PM Func A8F346422 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-rail-am-pm-func-a8f346422-black/</URL>
 <PRICE_VAT>132</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/b18/o28v0bnpc5fygbrx1y0mfeaha5gogf4a.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/577/934tv6ywn7wzsmq2ecwsnlpaye7g5w9t.jpg</IMGURL_ALTERNATIVE>
+<IMGURL>https://ampm-store.com/upload/iblock/577/934tv6ywn7wzsmq2ecwsnlpaye7g5w9t.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b18/o28v0bnpc5fygbrx1y0mfeaha5gogf4a.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F346422</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja akcesoriów Func łączy wyrazisty design z doskonałą estetyką. Funkcjonalność każdego produktu zostaje wyniesiona na zupełnie nowy poziom. Design tej wyjątkowej kolekcji należy do słynnego niemieckiego studia Design3. Dla miłośników funkcjonalnego wykorzystania przestrzeni łazienkowej powstał wieszak na ręczniki, którego kształt przypomina nowoczesny smartfon. Taki dodatek będzie absolutnym akcentem w każdym wnętrzu łazienkowym. Wszystkie produkty z kolekcji Func cechują się trwałą konstrukcją i bezkompromisową jakością. Zestaw zawiera ukryte elementy mocujące. Montaż produktu nie wymaga fachowych umiejętności.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>15 mm</VAL>
@@ -8260,6 +10398,43 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>47049</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Wysoka bateria umywalkowa AM.PM Spike FPA92022, czarna</PRODUCTNAME>
+<PRODUCT>Wysoka bateria umywalkowa AM.PM Spike FPA92022, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/um-vadlov-bat-ria-am-pm-spike-fpa92022-vysok-ierna/</URL>
+<PRICE_VAT>302</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/23c/ccxibjwyocj1absx99kry7yscwku4fhw.jpg</IMGURL>
+<PRODUCTNO>FPA92022</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Bateria AM.PM Spike FPA92022 o wysokości 287 mm jest przeznaczona do umywalek nablatowych. Jednym uchwytem ustawisz temperaturę i strumień wody.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>287 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>207 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>53 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>30801</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie podtynkowe</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -8342,7 +10517,7 @@
 <IMGURL>https://ampm-store.com/upload/iblock/04c/4a3iabyfts4sr4151pzrw496jgqbzetw.jpg</IMGURL>
 <PRODUCTNO>MTAFHX1002WG</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Kolekcja Hit to jasne linie i funkcjonalny design. Gładkie powierzchnie i geometryczne kształty podkreślają jej prostotę i wizualną czystość. Premiumowy design w przystępnym segmencie cenowym. Autorem wiszącej szafki łazienkowej jest znane nowoczesne studio projektowe DanelonMeroni (Wielka Brytania). Szafka z umywalką skonstruowana jest z 2 przestronnych, unikalnych szuflad. Stylowe, metalowe uchwyty są wygodne na co dzień. Wewnętrzna powierzchnia szuflad wyposażona jest w materiał antypoślizgowy, a górna szuflada zawiera funkcjonalny organizer. Ceramiczna umywalka ze specjalnym brzegiem chroni przed rozpryskami wody. Meble w kolorze biały połysk. Wymiary: [odpowiednio 100 cm / 55 cm / 65 cm / 80 cm]. Szeroka oferta wymiarów kompaktowych i standardowych: 45, 55, 65, 80, 100 cm.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>580 mm</VAL>
@@ -8384,14 +10559,14 @@
 <ITEM_ID>30766</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Meble łazienkowe | Szafki pod umywalkę</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Szafka łazienkowa z umywalką 60 AM.PM Flash MNAFHX0601WG podwieszana, 1 szuflada biały połysk</PRODUCTNAME>
-<PRODUCT>Szafka łazienkowa z umywalką 60 AM.PM Flash MNAFHX0601WG podwieszana, 1 szuflada biały połysk</PRODUCT>
+<PRODUCTNAME>AM.PM Flash MNAFHX0601WG szafka wisząca z umywalką, 60 cm, 1 szuflada i otwarta półka</PRODUCTNAME>
+<PRODUCT>AM.PM Flash MNAFHX0601WG szafka wisząca z umywalką, 60 cm, 1 szuflada i otwarta półka</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/vanity-unit-60-am-pm-flash-mnafhx0601wg-hanging-1-drawer-open-niche-white-glossy/</URL>
 <PRICE_VAT>937</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ea3/2fxej4the03jd238o4tozjwrtpjjyjax.jpg</IMGURL>
 <PRODUCTNO>MNAFHX0601WG</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Kolekcja Flash pozostawia trwałe wrażenie od pierwszej chwili. Czyste, minimalistyczne linie w połączeniu z niesamowitą funkcjonalnością i elastycznością są stworzone do codziennego użytku. Rezultat? Jasny błysk kolekcji, który przyćmi wszystko inne na tym rynku. Design: Brandis, Niemcy i DanelonMeroni, Wielka Brytania. Szafka z umywalką z kolekcji Flash. Bezkonkurencyjny design: czyste linie, wyraziste kształty w połączeniu z użytecznością. Jedna wyjątkowo duża szuflada z praktycznym wewnętrznym systemem przechowywania.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw MNAFHX0601WG obejmuje szafkę w białym połysku oraz umywalkę MNAWCC0602WG. Umywalkę należy osadzić po zamocowaniu szafki do ściany.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>400 mm</VAL>
@@ -8433,14 +10608,14 @@
 <ITEM_ID>30768</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Meble łazienkowe | Szafki pod umywalkę</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Szafka łazienkowa z umywalką 60 AM.PM Flash MNAFHX0602WG podwieszana, 2 szuflady, biały połysk</PRODUCTNAME>
-<PRODUCT>Szafka łazienkowa z umywalką 60 AM.PM Flash MNAFHX0602WG podwieszana, 2 szuflady, biały połysk</PRODUCT>
+<PRODUCTNAME>AM.PM Flash MNAFHX0602WG szafka wisząca z umywalką, 60 cm, 2 szuflady</PRODUCTNAME>
+<PRODUCT>AM.PM Flash MNAFHX0602WG szafka wisząca z umywalką, 60 cm, 2 szuflady</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/vanity-unit-60-am-pm-flash-mnafhx0602wg-hanging-2-drawers-white-glossy/</URL>
 <PRICE_VAT>1150</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/433/t12fb2ohrk5kb9olu8uofroxn205d5fp.jpg</IMGURL>
 <PRODUCTNO>MNAFHX0602WG</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Kolekcja Flash pozostawia trwałe wrażenie od pierwszej chwili. Czyste, minimalistyczne linie w połączeniu z niesamowitą funkcjonalnością i elastycznością są stworzone do codziennego użytku. Rezultat? Jasny błysk kolekcji, który przyćmi wszystko inne na tym rynku. Design: Brandis, Niemcy i DanelonMeroni, Wielka Brytania. Szafka z umywalką z kolekcji Flash. Bezkonkurencyjny design: czyste linie, wyraziste kształty w połączeniu z użytecznością. Jedna wyjątkowo duża szuflada z praktycznym wewnętrznym systemem przechowywania.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw MNAFHX0602WG obejmuje szafkę w białym połysku oraz umywalkę MNAWCC0602WG. Umywalkę należy osadzić po zamocowaniu szafki do ściany.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>540 mm</VAL>
@@ -8482,14 +10657,14 @@
 <ITEM_ID>30771</ITEM_ID>
 <CATEGORYTEXT>Dom i wnętrza | Meble łazienkowe | Szafki pod umywalkę</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Szafka łazienkowa z umywalką 80 AM.PM Flash MNAFHX0801WG podwieszana, 2 szuflady, biały połysk</PRODUCTNAME>
-<PRODUCT>Szafka łazienkowa z umywalką 80 AM.PM Flash MNAFHX0801WG podwieszana, 2 szuflady, biały połysk</PRODUCT>
+<PRODUCTNAME>AM.PM Flash MNAFHX0801WG szafka wisząca z umywalką, 80 cm, 1 szuflada i otwarta półka</PRODUCTNAME>
+<PRODUCT>AM.PM Flash MNAFHX0801WG szafka wisząca z umywalką, 80 cm, 1 szuflada i otwarta półka</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/vanity-unit-80-am-pm-flash-mnafhx0801wg-hanging-2-drawers-white-glossy/</URL>
 <PRICE_VAT>980</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/221/pxe2ble094xxyxc3phulpdbdeyrtnmtp.jpg</IMGURL>
 <PRODUCTNO>MNAFHX0801WG</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Kolekcja Flash pozostawia trwałe wrażenie od pierwszej chwili. Czyste, minimalistyczne linie w połączeniu z niesamowitą funkcjonalnością i elastycznością stworzoną do codziennego użytku. Rezultat? Jasny błysk kolekcji, który przyćmi wszystko inne na tej pozycji rynkowej. Design: Brandis, Niemcy i DanelonMeroni, Wielka Brytania. Szafka z umywalką z kolekcji Flash. Bezkonkurencyjny design: czyste linie, wyraziste kształty w połączeniu z użytecznością. Jedna wyjątkowo duża szuflada z praktycznym wewnętrznym systemem przechowywania.]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Zestaw MNAFHX0801WG obejmuje szafkę w białym połysku oraz umywalkę MNAWCC0802WG. Umywalkę należy osadzić po zamocowaniu szafki do ściany.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>400 mm</VAL>
@@ -9607,7 +11782,7 @@
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4bd/n0db5sjcvo9355elja1fzfxr4dkic3r2.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXT82500</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[]]></DESCRIPTION>
+<DESCRIPTION><![CDATA[Bateria umywalkowa AM.PM X-Joy w błyszczącym chromie łączy jakość i styl dla Twojej łazienki. Wykonana z wysokiej jakości mosiądzu, ta bateria łazienkowa oferuje nie tylko trwałość, ale także elegancki design. Błyszcząca chromowana powierzchnia nadaje baterii ponadczasowy połysk i płynnie wpasowuje się w Twoją łazienkę. Dzięki precyzyjnej baterii mieszaczowej do umywalki umożliwia przyjemne i komfortowe użytkowanie.]]></DESCRIPTION>
 <PARAM>
 <PARAM_NAME>wysokość</PARAM_NAME>
 <VAL>141 mm</VAL>

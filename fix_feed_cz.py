@@ -18,7 +18,7 @@ def page(u):
         or re.findall(r'product-props__item-title">(.*?)</div>\s*<div class="product-props__item-value">(.*?)</div>', h, re.S)
     imgs = list(dict.fromkeys(re.findall(r'/upload/iblock/[^"\' )]+\.(?:jpg|jpeg|png)', h)))
     if not imgs: imgs = list(dict.fromkeys(re.findall(r'/upload/resize_cache/iblock/[^"\' )]+/570_570_0/[^"\' )]+\.jpg', h)))
-    iid = re.search(r'"item_id":"(\d+)"', h)
+    iid = re.search(r'"item_id":"(\d+)"', h) or re.search(r"'EL':\{'ID':'(\d+)'", h) or re.search(r'(?:Kód|Kod|Code): (\d+)</span>', h)
     return dict(price=g('price'), cur=g('priceCurrency'), avail=g('availability').split('/')[-1], name=html.unescape(g('name')),
                 desc=html.unescape(g('description')), sku=g('sku'), item_id=iid.group(1) if iid else '',
                 imgs=[C['site'] + i for i in imgs[:10]], props=[(clean(a), clean(b)) for a, b in props])
@@ -52,10 +52,15 @@ def main(out):
     log, L, site = [], C['locale'], C['site']
     seccat = {}  # product url -> category, first (most specific) section wins
     for slug, cat in C['sections']:
-        try: h = get(f'{site}{L}{slug}/')
-        except Exception as e: log.append(f'section {slug} failed: {e}'); continue
-        for x in re.findall(r'href="(' + L + r'catalog/[^"#?]+/)"', h):
-            seccat.setdefault(site + x, cat)
+        n = 1
+        while n <= 30:  # all pages of the section (?PAGEN_1=2, 3, ...)
+            try: h = get(f'{site}{L}{slug}/' + (f'?PAGEN_1={n}' if n > 1 else ''))
+            except Exception as e: log.append(f'section {slug} page {n} failed: {e}'); break
+            xs = re.findall(r'href="(' + L + r'catalog/[^"#?]+/)"', h)
+            if n > 1 and all(site + x in seccat for x in xs): break
+            for x in xs: seccat.setdefault(site + x, cat)
+            if f'PAGEN_1={n + 1}' not in h: break
+            n += 1
     urls = sorted(seccat)
     with cf.ThreadPoolExecutor(6) as ex: pages = list(ex.map(page, urls))
     res, seen = [], set()

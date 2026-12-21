@@ -18,7 +18,7 @@ def page(u):
         or re.findall(r'product-props__item-title">(.*?)</div>\s*<div class="product-props__item-value">(.*?)</div>', h, re.S)
     imgs = list(dict.fromkeys(re.findall(r'/upload/iblock/[^"\' )]+\.(?:jpg|jpeg|png)', h)))
     if not imgs: imgs = list(dict.fromkeys(re.findall(r'/upload/resize_cache/iblock/[^"\' )]+/570_570_0/[^"\' )]+\.jpg', h)))
-    iid = re.search(r'"item_id":"(\d+)"', h)
+    iid = re.search(r'"item_id":"(\d+)"', h) or re.search(r"'EL':\{'ID':'(\d+)'", h) or re.search(r'(?:Kód|Kod|Code): (\d+)</span>', h)
     return dict(price=g('price'), avail=g('availability').split('/')[-1], name=html.unescape(g('name')), desc=html.unescape(g('description')),
                 sku=g('sku'), item_id=iid.group(1) if iid else '', imgs=[C['site'] + i for i in imgs[:10]],
                 props=[(clean(a), clean(b)) for a, b in props])
