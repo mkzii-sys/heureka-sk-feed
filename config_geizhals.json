@@ -1,0 +1,10 @@
+{
+ "source": "docs/base_at.xml",
+ "out": "docs/geizhals_at.csv",
+ "log": "log_geizhals_at.txt",
+ "min_items": 100,
+ "shipping_at": "0.00",
+ "availability": "1-3 Werktage",
+ "untranslated": "[ýľčšžťňďôěřĺŕÝĽČŠŽŤŇĎ]",
+ "skip_item_ids": []
+}

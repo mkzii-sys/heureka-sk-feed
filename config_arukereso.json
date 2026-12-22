@@ -1,0 +1,11 @@
+{
+ "source": "docs/biano_hu.xml",
+ "out": "docs/arukereso_hu.xml",
+ "log": "log_arukereso_hu.txt",
+ "min_items": 100,
+ "vat": 27,
+ "delivery_cost": "ingyenes",
+ "skip_item_ids": [],
+ "untranslated": "[ýľčšžťňďôěřĺŕäÝĽČŠŽŤŇĎ]",
+ "ean_extra": {}
+}

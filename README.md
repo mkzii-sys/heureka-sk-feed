@@ -50,3 +50,15 @@ https://mkzii-sys.github.io/heureka-sk-feed/favi_cz.xml
 
 Note (21 Dec 2026): CZ and PL product pages no longer carry `"item_id"` in the HTML, so the crawlers also read the
 item id from `'EL':{'ID':'…'}` / "Kód: …". The CZ and PL crawlers now also follow section pages (`?PAGEN_1=2…`).
+
+## Árukereső HU feed
+`fix_feed_arukereso.py` + `config_arukereso.json` build `docs/arukereso_hu.xml` from `docs/biano_hu.xml`: gross and net
+price (VAT 27%), free delivery, EAN by product code. Left out: products whose name on /hu_hu/ is still in Slovak and sets
+without a manufacturer code. They are listed in `docs/log_arukereso_hu.txt`; translated products come back by themselves.
+Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/arukereso_hu.xml
+
+## Geizhals AT price list
+`fix_feed_site.py at` + `config_at.json` crawl the /at_de/ catalog (prices in EUR) into `docs/base_at.xml`;
+`fix_feed_geizhals.py` + `config_geizhals.json` turn it into `docs/geizhals_at.csv` (UTF-8, `;`, free shipping to Austria,
+Slovak tails cut from descriptions). Log: `docs/log_geizhals_at.txt`.
+Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/geizhals_at.csv
