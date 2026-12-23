@@ -62,3 +62,6 @@ Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/arukereso_hu.xml
 `fix_feed_geizhals.py` + `config_geizhals.json` turn it into `docs/geizhals_at.csv` (UTF-8, `;`, free shipping to Austria,
 Slovak tails cut from descriptions). Log: `docs/log_geizhals_at.txt`.
 Feed URL: https://mkzii-sys.github.io/heureka-sk-feed/geizhals_at.csv
+
+### HU: правки по таблице Favi (23.12.2026)
+config_hu.json: `name_override` (25 товаров со словацкими названиями на сайте, по item_id), `desc_hu` + `desc_min_len`/`desc_force` (венгерские описания из ai-visibility/hu-opisaniya.xlsx по артикулу, если на сайте описание короче 80 знаков или не переведено), `value_fix` (Anyag/Garancia на венгерском), `skip_params_re` (убирает параметр со ссылкой на Alza). Действует на biano_hu, favi_hu и arukereso_hu.

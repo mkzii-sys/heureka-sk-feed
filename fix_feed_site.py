@@ -36,6 +36,8 @@ def params(props):
     out = []
     for a, b in props:
         if not b or a in C['skip_params']: continue
+        if C.get('skip_params_re') and re.search(C['skip_params_re'], a): continue
+        b = C.get('value_fix', {}).get(a, {}).get(b, b)  # wrong-language values flagged by the aggregator
         if a in C['dims']:
             if not re.fullmatch(r'\d+(?:[.,]\d+)?', b): continue
             a, b = C['dims'][a], b.replace(',', '.') + ' mm'
@@ -80,8 +82,11 @@ def main():
         if p['cur'] and p['cur'] != C['currency']: log.append(f'drop {p["item_id"]}: currency {p["cur"]}'); continue
         if not p['imgs']: log.append(f'drop {p["item_id"]}: no image'); continue
         if ' ' in u or len(u) > 300: log.append(f'drop {p["item_id"]}: bad url'); continue
-        seen.add(p['item_id']); name = fixname(p['name'])
+        seen.add(p['item_id']); name = C.get('name_override', {}).get(p['item_id']) or fixname(p['name'])
         desc = PROMO.sub('', p['desc']).replace(']]>', '').strip()
+        # site text missing, only a collection name, or not translated yet -> prepared translation (by product code)
+        if (len(desc) < C.get('desc_min_len', 0) or p['sku'] in C.get('desc_force', [])) and C.get('desc_hu', {}).get(p['sku']):
+            desc = C['desc_hu'][p['sku']].replace(']]>', '')
         x = ['<SHOPITEM>', f'<ITEM_ID>{p["item_id"]}</ITEM_ID>', f'<CATEGORYTEXT>{esc(seccat[u])}</CATEGORYTEXT>',
              f'<DELIVERY_DATE>{C["delivery_date"]}</DELIVERY_DATE>', f'<PRODUCTNAME>{esc(name)}</PRODUCTNAME>',
              f'<PRODUCT>{esc(name)}</PRODUCT>', f'<URL>{esc(u)}</URL>', f'<PRICE_VAT>{p["price"]}</PRICE_VAT>',
