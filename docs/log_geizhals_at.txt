@@ -1,4 +1,4 @@
-2026-12-22T23:04:00.804441+00:00 items=262
+2026-12-23T06:11:57.721139+00:00 items=262
 description cut 31011 FNA40000: Slovak text on the site
 no manufacturer code 47058 (AM.PM Flash Wand-WC-Set Nr. 5 mit schwarzer Betätigungsplatte)
 no manufacturer code 47059 (AM.PM Flash Wand-WC-Set Nr. 6 mit verchromter Betätigungsplatte)
