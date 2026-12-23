@@ -1,16 +1,7 @@
-2026-12-23T06:11:57.721139+00:00 items=262
-description cut 31011 FNA40000: Slovak text on the site
+2026-12-23T13:57:50.678343+00:00 items=262
 no manufacturer code 47058 (AM.PM Flash Wand-WC-Set Nr. 5 mit schwarzer Betätigungsplatte)
 no manufacturer code 47059 (AM.PM Flash Wand-WC-Set Nr. 6 mit verchromter Betätigungsplatte)
 no manufacturer code 47060 (AM.PM Gem Wand-WC-Set Nr. 8 mit schwarzer Betätigungsplatte)
 no manufacturer code 47061 (AM.PM Gem Wand-WC-Set Nr. 9 mit verchromter Betätigungsplatte)
-description cut 32150 IIS90251.LA1900: Slovak text on the site
 no manufacturer code 47056 (AM.PM Spirit V2.0 Wand-WC-Set Nr. 2 mit schwarzer Betätigungsplatte)
 no manufacturer code 47057 (AM.PM Spirit V2.0 Wand-WC-Set Nr. 3 mit verchromter Betätigungsplatte)
-description cut 30997 IIS90138.XB1700MB: Slovak text on the site
-description cut 31019 IIS90138.XB1701: Slovak text on the site
-description cut 31022 IIS90151.LA1900: Slovak text on the site
-description cut 31018 IIS90151.XB1701: Slovak text on the site
-description cut 31020 IIS90238.XB1701: Slovak text on the site
-description cut 29825 FPA92022: Slovak text on the site
-description cut 30991 FXT82500: Slovak text on the site
