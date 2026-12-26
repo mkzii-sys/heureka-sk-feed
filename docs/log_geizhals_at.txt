@@ -1,4 +1,4 @@
-2026-12-26T06:03:38.269552+00:00 items=261
+2026-12-26T13:13:53.883087+00:00 items=261
 no manufacturer code 47058 (AM.PM Flash Wand-WC-Set Nr. 5 mit schwarzer Betätigungsplatte)
 no manufacturer code 47059 (AM.PM Flash Wand-WC-Set Nr. 6 mit verchromter Betätigungsplatte)
 no manufacturer code 47060 (AM.PM Gem Wand-WC-Set Nr. 8 mit schwarzer Betätigungsplatte)
