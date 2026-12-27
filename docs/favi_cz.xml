@@ -410,6 +410,59 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>43206</ITEM_ID>
+<CATEGORYTEXT>Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umyvadlová baterie AM.PM Gem FGA82100 jednopáková s odtokovým ventilem, chrom</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM Gem FGA82100 jednopáková s odtokovým ventilem, chrom</PRODUCT>
+<URL>https://ampm-store.com/cz_cz/catalog/basin-mixer-am-pm-gem-fga82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>1952</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/794/fbzgm7fh3maz22yl05o3ssck5om4nw8q.jpg</IMGURL>
+<PRODUCTNO>FGA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Design směšovací baterie byl vyvinutý autory produktové identity značky AM.PM – společností GP designpartners, Rakousko, a byl oceněný renomovanou cenou Good Design Award. Jedinečný šestihranný tvar rukojeti odlišuje směšovací baterii od monotónních standardních modelů v dostupném cenovém segmentu. Exkluzivní vývoj: speciálně pro AM vyvinutá keramická kartuše SoftMotion (průměr 35 mm) zajišťuje optimální regulaci teploty a odolává všem tlakovým výkyvům. Díky širokému rozsahu pohybu rukojeti je ovládání teploty vody ještě jednodušší. Barva: lesklý chrom Výška výtoku: 99 mm 1-otvorová montáž Keramická kartuše AM.PM SoftMotion, průměr 35 mm Perlátor Flexibilní připojovací hadice G ⅜ • Umyvadlová baterie s 10,6 cm výtokem, pro teplou a studenou vodu, dodávaná kompletně s hadicí G3/8 a montážním materiálem. Montáž pro 1-otvorovou instalaci. • Koupelnová baterie je vyrobená z vysoce kvalitní mosazi s trvalým, poškrábání a korozi odolným chromovým povrchem a snadno se čistí. • Keramická kartuše SoftClean s průměrem 35 mm zaručuje plynulou a tichou provoz směšovače. • Jednoduchá instalace. Několika jednoduchými úkony můžete baterii nainstalovat s podrobným návodem bez potřeby volání profesionálního technika. • Perlátor s funkcí Rub \u0026 Clean se snadno čistí a zabraňuje usazování vodního kamene, co pomáhá šetřit vodu. Baterie zajišťuje rovnoměrný průtok vody i při výkyvech tlaku.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>výška</PARAM_NAME>
+<VAL>163 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>hloubka</PARAM_NAME>
+<VAL>138 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>šířka</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 let</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Barva</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ instalace</PARAM_NAME>
+<VAL>Na umyvadlo nebo desku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosaz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Standardní</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>43207</ITEM_ID>
 <CATEGORYTEXT>Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343075251</EAN>
@@ -1177,6 +1230,59 @@
 <PARAM>
 <PARAM_NAME>Barva</PARAM_NAME>
 <VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ instalace</PARAM_NAME>
+<VAL>Na umyvadlo nebo desku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosaz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Standardní</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>43230</ITEM_ID>
+<CATEGORYTEXT>Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umyvadlová baterie AM.PM Hit FTA82222 jednopáková s odtokovým ventilem, černá</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM Hit FTA82222 jednopáková s odtokovým ventilem, černá</PRODUCT>
+<URL>https://ampm-store.com/cz_cz/catalog/basin-mixer-am-pm-hit-fta82222-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>1225</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/3c5/l4xj3ppolhxc4cqskynwkpf3kql81y9t.jpg</IMGURL>
+<PRODUCTNO>FTA82222</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Trendový styl Dynamic Organic je inspirovaný organickými tvary a zdokonalený dynamickými liniemi předmětů vytvořených lidskou rukou. Přesná technika pro váš komfort: Teplota vody může být snadno regulovaná pohybem páky. Keramická kartuše SoftMotion s průměrem 35 mm, vyvinutá výlučně pro AM.PM. Voda přetékající perlátorem je míchaná se vzduchem, aby se předešlo rozstřikování. Kromě toho Rub\u0026Clean udržuje perlátor bez vodního kamene. Sedmkrát převyšuje normy EN: testovaná na 500 000 cyklů. • ARMATURA: Směšovací baterie má jednopákový směšovač pro teplou a studenou vodu. Baterie je namontovaná v okamžiku na umyvadlo pomocí 1-otvorové montáže. Koupelnová baterie s výtokem výšky 101 mm, průměr baterie ø50 mm. • DESIGN: Moderní tvary umožňují jednoduchou obsluhu a elegantní baterie pro umyvadlo je skutečným skvostem v každé koupelně! • KARTUŠE A AERÁTOR: Keramická kartuše SoftMotion 35 mm umožňuje optimální kontrolu teploty a odolává poklesem tlaku. Díky perlátoru Neoperl je proud vody obohacovaný vzduchem, čím rozstřikování vody patří minulosti. • TRVANLIVOST: Umyvadlová baterie je vyrobená z mosazi, která se vyznačuje jednoduchým čištěním, robustností a dlouhou životností. Má záruční dobu 5 let. • ROZSAH DODÁVKY: 1x AM.PM FTA82222 umyvadlová baterie s jednopákovým směšovačem, 1x odtoková souprava click-clack, 1x návod (němčina, angličtina), koupelnová baterie v matné černé barvě. Odtoková souprava click-clack je vyrobená z ekologického a velmi trvanlivého plastu ABS a bude sloužit mnoho let.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>výška</PARAM_NAME>
+<VAL>165 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>hloubka</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>šířka</PARAM_NAME>
+<VAL>50 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 let</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Barva</PARAM_NAME>
+<VAL>Černá</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Typ instalace</PARAM_NAME>
@@ -2311,6 +2417,59 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>43275</ITEM_ID>
+<CATEGORYTEXT>Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umyvadlová baterie AM.PM X-Joy FXA82800 jednopáková s odtokovým ventilem, chrom</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM X-Joy FXA82800 jednopáková s odtokovým ventilem, chrom</PRODUCT>
+<URL>https://ampm-store.com/cz_cz/catalog/basin-mixer-am-pm-x-joy-fxa82800-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>1403</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/2f4/3liu698yuaqn1q9eq2ogbrtwbyj9lg8j.jpg</IMGURL>
+<PRODUCTNO>FXA82800</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Umyvadlová baterie AM.PM X-Joy v lesklém chromu ztělesňuje eleganci a funkcionalitu pro vaši koupelnu. Vyrobená z vysoce kvalitní mosazi, tato jednopáková baterie nabízí nejen trvanlivost, ale i stylový design. Lesklý chromový povrch dodáva baterii nadčasový lesk a dokonale se hodí k výzdobě vaší koupelny. Díky přesné směšovací baterii umožňuje pohodlné a příjemné používání umyvadla. Umyvadlová baterie AM.PM X-Joy spojuje vizuální estetiku s funkcionalitou a spolehlivostí. Ideální pro těch, kteří si cení vysoce kvalitní materiály a moderní design. Dodejte své umyvadlové zóně elegantní akcent s touto baterií a užijte se zdařilou kombinaci stylu a jednoduchosti používání při každodenním používání. • Funkce EcoStart je založená na unikátní technologii, která umožňuje nasměrovat průtok vody výlučně na teplou vodu. Rukojeť neaktivuje studenou vodu. Když zapnete směšovač s rukojetí v střední poloze, automaticky teče studená voda. • KARTUŠE: Keramická kartuše SoftMotion 35 mm umožňuje optimální kontrolu teploty a odolává poklesem tlaku. • DESIGN: Moderní tvary umožňují jednoduchou obsluhu a elegantní baterie pro umyvadlo je skutečným skvostem v každé koupelně! • ARMATURA: Směšovací baterie má jednopákový směšovač pro teplou a studenou vodu. Baterie je namontovaná v okamžiku na umyvadlo pomocí 1-otvorové montáže. • ROZSAH DODÁVKY: 1x AM.PM FXA82800 X-Joy umyvadlová baterie s jednopákovým směšovačem, 1x odtoková souprava click-clack, 1x návod (němčina, angličtina), koupelnová baterie v chromové barvě. Odtoková souprava click-clack je vyrobená z ekologického a velmi trvanlivého plastu ABS a bude sloužit mnoho let.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>výška</PARAM_NAME>
+<VAL>154 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>hloubka</PARAM_NAME>
+<VAL>133 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>šířka</PARAM_NAME>
+<VAL>44 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 let</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Barva</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ instalace</PARAM_NAME>
+<VAL>Na umyvadlo nebo desku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosaz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Standardní</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>43282</ITEM_ID>
 <CATEGORYTEXT>Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
 <EAN>4051343066372</EAN>
@@ -2440,6 +2599,59 @@
 <PARAM>
 <PARAM_NAME>Barva</PARAM_NAME>
 <VAL>Zlato</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Typ instalace</PARAM_NAME>
+<VAL>Na umyvadlo nebo desku</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiál výrobku</PARAM_NAME>
+<VAL>Mosaz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tvar</PARAM_NAME>
+<VAL>Vysoké pro umyvadla na desku</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>DPD</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+<DELIVERY>
+<DELIVERY_ID>DHL</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>43284</ITEM_ID>
+<CATEGORYTEXT>Bydlení a doplňky | Sanita a vybavení koupelen | Vodovodní baterie</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Umyvadlová baterie AM.PM X-Joy FXA92200 vysoká s odtokovým ventilem, chrom</PRODUCTNAME>
+<PRODUCT>Umyvadlová baterie AM.PM X-Joy FXA92200 vysoká s odtokovým ventilem, chrom</PRODUCT>
+<URL>https://ampm-store.com/cz_cz/catalog/basin-mixer-am-pm-x-joy-fxa92200-tall-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>1865</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/6b4/wh29n6hvvw4kb6qoujhry05p5vtlipit.jpg</IMGURL>
+<PRODUCTNO>FXA92200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Armatury X-Joy jsou skutečné designové produkty v dostupném segmentu. Tato baterie byla navržená rakouskou designovou agenturou GP designpartners. Geometrie pro lepší život. Podle standardu SA (SA = Smart Angle) jsme vyvinuli ideální geometrii – matematicky přizpůsobený poměr výšky baterie, délky výtoku a sklonu těla baterie pro pohodlné používání na umyvadlech se šířkou od 50 do 120 cm. Baterie X-Joy je vybavená keramickou kartuší SoftMotion 35 mm, vyvinutou speciálně pro AM.PM. Tato kartuše pomáhá při regulaci teploty a odolává tlakovým výkyvům. Baterie X-Joy je vyrobená z masivní mosazi. Kromě toho je povrch pokrytý trvanlivé povlakem Everlast. Je to průmyslový standard v oblasti pevnosti a trvanlivosti. • Vysoký jednopákový směšovač je určený pro teplou a studenou vodu. Směšovací baterii možno použít pro umyvadla na desku. 1-otvorová montáž bez instalatéra. Odtoková souprava s tyčkou, flexibilní připojení G 3/8 a návod na instalaci v angličtině a němčině v balení. • Značková keramická kartuše SoftMotion vyvinutá společností AM.PM, průměr 35 mm. Keramická kartuše je mimořádně lehká na ovládání a zajišťuje přesnou kontrolu teploty a tlaku vody. • Perlátor Neoperl využívá technologii šetření vody bez rozstřikování, mícháním proudu vody se vzduchem. • Umyvadlová baterie z vysoce kvalitní chromované mosazi chrání před nečistotami a poškrábáním. • 5 let záruky na tělo směšovače, 5 let záruky na keramickou kartuši.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>výška</PARAM_NAME>
+<VAL>301 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>hloubka</PARAM_NAME>
+<VAL>192 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>šířka</PARAM_NAME>
+<VAL>52 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Záruka</PARAM_NAME>
+<VAL>5 let</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Barva</PARAM_NAME>
+<VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Typ instalace</PARAM_NAME>
