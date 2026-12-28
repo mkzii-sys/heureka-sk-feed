@@ -419,6 +419,60 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>27552</ITEM_ID>
+<CATEGORYTEXT>Bad | Armaturen | Waschtischarmaturen</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>AM.PM Gem FGA82100 Einhebel-Waschtischarmatur mit Ablaufgarnitur, Chrom</PRODUCTNAME>
+<PRODUCT>AM.PM Gem FGA82100 Einhebel-Waschtischarmatur mit Ablaufgarnitur, Chrom</PRODUCT>
+<URL>https://ampm-store.com/at_de/catalog/basin-mixer-am-pm-gem-fga82100-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>79</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/794/fbzgm7fh3maz22yl05o3ssck5om4nw8q.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FGA82100</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Die Waschtischarmatur der Serie Gem wird mit Ablaufgarnitur geliefert. Prüfen Sie vor dem Einbau den Platz über dem Waschbecken.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Höhe des Produkts (mm)</PARAM_NAME>
+<VAL>163</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tiefe des Produkts (mm)</PARAM_NAME>
+<VAL>138</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktbreite (mm)</PARAM_NAME>
+<VAL>44</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Garantie</PARAM_NAME>
+<VAL>5 Jahre</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Installationstyp</PARAM_NAME>
+<VAL>Auf das Waschbecken oder die Arbeitsplatte</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktmaterial</PARAM_NAME>
+<VAL>Messing</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Form</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>27553</ITEM_ID>
 <CATEGORYTEXT>Bad | Armaturen | Waschtischarmaturen</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -1205,6 +1259,60 @@
 <PARAM>
 <PARAM_NAME>Farbe</PARAM_NAME>
 <VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Installationstyp</PARAM_NAME>
+<VAL>Auf das Waschbecken oder die Arbeitsplatte</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktmaterial</PARAM_NAME>
+<VAL>Messing</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Form</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27576</ITEM_ID>
+<CATEGORYTEXT>Bad | Armaturen | Waschtischarmaturen</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>AM.PM Hit FTA82222 Einhebel-Waschtischarmatur mit Ablaufgarnitur, Schwarz</PRODUCTNAME>
+<PRODUCT>AM.PM Hit FTA82222 Einhebel-Waschtischarmatur mit Ablaufgarnitur, Schwarz</PRODUCT>
+<URL>https://ampm-store.com/at_de/catalog/basin-mixer-am-pm-hit-fta82222-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>48</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/3c5/l4xj3ppolhxc4cqskynwkpf3kql81y9t.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA82222</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Die Waschtischarmatur der Serie Hit wird mit Ablaufgarnitur geliefert. Prüfen Sie vor dem Einbau den Platz über dem Waschbecken.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Höhe des Produkts (mm)</PARAM_NAME>
+<VAL>179</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tiefe des Produkts (mm)</PARAM_NAME>
+<VAL>137</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktbreite (mm)</PARAM_NAME>
+<VAL>45</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Schwarz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Garantie</PARAM_NAME>
+<VAL>5 Jahre</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Schwarz</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Installationstyp</PARAM_NAME>
@@ -2154,7 +2262,6 @@
 <URL>https://ampm-store.com/at_de/catalog/basin-mixer-am-pm-x-joy-fxa02199-single-lever-gold/</URL>
 <PRICE_VAT>67</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/eeb/y15kc5pietvd3jhc6fpir2zll2nko0jn.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/af3/bniiasbqdtgafmfaeh10ex5tpesd9zph.png</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA02199</PRODUCTNO>
 <EAN>4051343102858</EAN>
@@ -2183,6 +2290,60 @@
 <PARAM>
 <PARAM_NAME>Farbe</PARAM_NAME>
 <VAL>Gold</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Installationstyp</PARAM_NAME>
+<VAL>Auf das Waschbecken oder die Arbeitsplatte</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktmaterial</PARAM_NAME>
+<VAL>Messing</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Form</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27621</ITEM_ID>
+<CATEGORYTEXT>Bad | Armaturen | Waschtischarmaturen</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Waschbeckenarmatur AM.PM X-Joy FXA82800 Einhebel mit Ablaufgarnitur, Chrom</PRODUCTNAME>
+<PRODUCT>Waschbeckenarmatur AM.PM X-Joy FXA82800 Einhebel mit Ablaufgarnitur, Chrom</PRODUCT>
+<URL>https://ampm-store.com/at_de/catalog/basin-mixer-am-pm-x-joy-fxa02800-single-lever-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>82</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/2f4/3liu698yuaqn1q9eq2ogbrtwbyj9lg8j.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FXA82800</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Wir stellen Ihnen eine außergewöhnliche Lösung für den Alltag vor - einen Mixer mit der innovativen EcoStart-Funktion! Dieser stilvolle und funktionelle Mischer wird für alle, denen Energie- und Wassersparen sowie Umweltschutz am Herzen liegen, unverzichtbar sein. Das Geheimnis der EcoStart-Funktion liegt in der einzigartigen Technologie, die es ermöglicht, den Wasserfluss ausschließlich auf heißes Wasser zu richten. Der Griff schaltet das kalte Wasser nicht ein. Wenn Sie den Mischer einschalten, während sich der Griff in der mittleren Position befindet, fließt automatisch kaltes Wasser. Dank der Armatur mit EcoStart-Funktion sparen Sie nicht nur Warmwasser, sondern schonen auch Ihr Budget. Denn durch die Verwendung von kaltem Wasser anstelle von heißem Wasser lassen sich die Betriebskosten erheblich senken. Lassen Sie sich die Gelegenheit nicht entgehen, mit EcoStart von AM.PM die gewohnte Funktionalität mit zusätzlichen Vorteilen für Ihr Budget und die Umwelt zu genießen.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Höhe des Produkts (mm)</PARAM_NAME>
+<VAL>149</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tiefe des Produkts (mm)</PARAM_NAME>
+<VAL>133</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktbreite (mm)</PARAM_NAME>
+<VAL>44</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Garantie</PARAM_NAME>
+<VAL>5 Jahre</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Installationstyp</PARAM_NAME>
@@ -2461,6 +2622,60 @@
 <PARAM>
 <PARAM_NAME>Farbe</PARAM_NAME>
 <VAL>Gold</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Installationstyp</PARAM_NAME>
+<VAL>Auf das Waschbecken oder die Arbeitsplatte</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktmaterial</PARAM_NAME>
+<VAL>Messing</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Form</PARAM_NAME>
+<VAL>Hoch</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>27630</ITEM_ID>
+<CATEGORYTEXT>Bad | Armaturen | Waschtischarmaturen</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>AM.PM X-Joy FXA92200 hohe Waschtischarmatur mit Ablaufgarnitur, Chrom</PRODUCTNAME>
+<PRODUCT>AM.PM X-Joy FXA92200 hohe Waschtischarmatur mit Ablaufgarnitur, Chrom</PRODUCT>
+<URL>https://ampm-store.com/at_de/catalog/basin-mixer-am-pm-x-joy-fxa92200-tall-with-bottom-valve-chrome/</URL>
+<PRICE_VAT>109</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/b95/sh1z0zeue04pne0u1so9tdzn0k9nc7l3.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FXA92200</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Die Waschtischarmatur der Serie X-Joy wird mit Ablaufgarnitur geliefert. Prüfen Sie vor dem Einbau den Platz über dem Waschbecken.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Höhe des Produkts (mm)</PARAM_NAME>
+<VAL>301</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tiefe des Produkts (mm)</PARAM_NAME>
+<VAL>192</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktbreite (mm)</PARAM_NAME>
+<VAL>44</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Garantie</PARAM_NAME>
+<VAL>5 Jahre</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Installationstyp</PARAM_NAME>
@@ -5391,58 +5606,6 @@
 </DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>26815</ITEM_ID>
-<CATEGORYTEXT>Bad | Duschen | Handbrausesets</CATEGORYTEXT>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<PRODUCTNAME>Handduschset AM.PM X-Joy F408XA46 mit Tthermostatischer Duscharmatur, Chrom</PRODUCTNAME>
-<PRODUCT>Handduschset AM.PM X-Joy F408XA46 mit Tthermostatischer Duscharmatur, Chrom</PRODUCT>
-<URL>https://ampm-store.com/at_de/catalog/handheld-shower-set-am-pm-x-joy-f408xa46-with-thermostatic-shower-mixer-chrome/</URL>
-<PRICE_VAT>147</PRICE_VAT>
-<IMGURL>https://ampm-store.com/upload/iblock/d93/f9kxdl3wtrrmdolmox5amn0n2bso9ldx.jpg</IMGURL>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/915/mugy1li8ty54ge1f8ktb9t366tg878f9.jpg</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
-<PRODUCTNO>F408XA46</PRODUCTNO>
-<EAN>4051343085496</EAN>
-<MANUFACTURER>AM.PM</MANUFACTURER>
-<DESCRIPTION><![CDATA[Das Set kombiniert eine Handbrause mit einer Thermostat-Brausearmatur. Prüfen Sie die Position des Schlauchanschlusses und die freie Wandfläche.]]></DESCRIPTION>
-<PARAM>
-<PARAM_NAME>Höhe des Produkts (mm)</PARAM_NAME>
-<VAL>700</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Tiefe des Produkts (mm)</PARAM_NAME>
-<VAL>102</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Produktbreite (mm)</PARAM_NAME>
-<VAL>287</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farbe</PARAM_NAME>
-<VAL>Chrom</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Farbe</PARAM_NAME>
-<VAL>Chrom</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Produktmaterial</PARAM_NAME>
-<VAL>Messing, ABS-Kunststoff</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Mit Thermostat</PARAM_NAME>
-<VAL>Ja</VAL>
-</PARAM>
-<PARAM>
-<PARAM_NAME>Mit Mischer</PARAM_NAME>
-<VAL>Ja</VAL>
-</PARAM>
-<DELIVERY>
-<DELIVERY_ID>Kurier</DELIVERY_ID>
-<DELIVERY_PRICE>0</DELIVERY_PRICE>
-</DELIVERY>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>26816</ITEM_ID>
 <CATEGORYTEXT>Bad | Duschen | Handbrausesets</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
@@ -5729,6 +5892,53 @@
 <PARAM>
 <PARAM_NAME>Farbe</PARAM_NAME>
 <VAL>Satin</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktmaterial</PARAM_NAME>
+<VAL>Messing</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30984</ITEM_ID>
+<CATEGORYTEXT>Küche | Küchenarmaturen</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Küchenarmatur AM.PM X-Joy S F85B07100 Chrom</PRODUCTNAME>
+<PRODUCT>Küchenarmatur AM.PM X-Joy S F85B07100 Chrom</PRODUCT>
+<URL>https://ampm-store.com/at_de/catalog/kitchen-tap-am-pm-x-joy-s-f85b07100-chrome/</URL>
+<PRICE_VAT>44</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/db1/7ryyy9sf5d1y350mdylgbhd8xk8w009a.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c51/n11j7y5wqurbgnei0gwar8ptrqj0301q.webp</IMGURL_ALTERNATIVE>
+<PRODUCTNO>F85B07100</PRODUCTNO>
+<EAN>4051343107778</EAN>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Die Küchenarmatur X-Joy S von AM.PM (F85B07100) ist für eine funktionale und klar strukturierte Gestaltung des Arbeitsbereichs an der Küchenspüle konzipiert. Sie bündelt die Wasserausgabe an einem zentralen Punkt des Spülplatzes und unterstützt wiederkehrende Aufgaben beim Spülen, Reinigen und Befüllen. Mit EcoStart fließt in der mittleren Hebelstellung zunächst kaltes Wasser; Warmwasser wird erst durch eine bewusste Hebelbewegung aktiviert. Der schwenkbare Auslauf erweitert den Arbeitsbereich an der Küchenspüle und erleichtert den Wechsel zwischen verschiedenen Beckenbereichen. Die SoftMotion-Keramikkartusche (35 mm) unterstützt eine präzise und gleichmäßige Steuerung. Die verchromte Ausführung unterstützt die eigenständige Formensprache der X-Joy S Kollektion und ermöglicht eine gezielte Abstimmung mit weiteren Elementen im jeweiligen Raumkonzept. EcoStart – in der mittleren Hebelstellung fließt zunächst kaltes Wasser; Warmwasser wird erst durch eine bewusste Hebelbewegung aktiviert. Schwenkbarer Auslauf – erweitert den Arbeitsbereich an der Küchenspüle und erleichtert den Wechsel zwischen verschiedenen Beckenbereichen. SoftMotion-Keramikkartusche (35 mm) – unterstützt eine präzise und gleichmäßige Steuerung. Einfache Entkalkung – mit Rub\u0026Clean lassen sich Kalkablagerungen am Strahlregler leichter durch Abreiben entfernen. Air-in-Technologie – reichert das Wasser mit Luft an und unterstützt einen vollen Strahl bei geringerem Verbrauch. Wie funktioniert EcoStart? In der mittleren Hebelstellung fließt zunächst kaltes Wasser; Warmwasser wird durch eine bewusste Hebelbewegung aktiviert. Welche Kartusche ist verbaut? Verbaut ist eine 35-mm-SoftMotion-Keramikkartusche. Wie lässt sich der Strahlregler entkalken? Mit Rub\u0026Clean können Kalkablagerungen am Strahlregler leichter durch Abreiben entfernt werden. Material: Edelstahl Farbe: Chrom Garantie: 5 Jahre Höhe: 332 mm Breite: 50 mm Tiefe: 200 mm Gewicht, brutto: 1.3 kg]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>Höhe des Produkts (mm)</PARAM_NAME>
+<VAL>353</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Tiefe des Produkts (mm)</PARAM_NAME>
+<VAL>212</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Produktbreite (mm)</PARAM_NAME>
+<VAL>50</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Garantie</PARAM_NAME>
+<VAL>5</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Farbe</PARAM_NAME>
+<VAL>Chrom</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Produktmaterial</PARAM_NAME>
@@ -9621,7 +9831,7 @@
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>26936</ITEM_ID>
-<CATEGORYTEXT>Bad | Toiletten</CATEGORYTEXT>
+<CATEGORYTEXT>Bad | Toiletten | WC-Sitze</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
 <PRODUCTNAME>AM.PM Hit CTA7851WH WC-Sitz mit Absenkautomatik, Weiß</PRODUCTNAME>
 <PRODUCT>AM.PM Hit CTA7851WH WC-Sitz mit Absenkautomatik, Weiß</PRODUCT>
@@ -9664,7 +9874,7 @@
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>26945</ITEM_ID>
-<CATEGORYTEXT>Bad | Toiletten</CATEGORYTEXT>
+<CATEGORYTEXT>Bad | Toiletten | WC-Sitze</CATEGORYTEXT>
 <DELIVERY_DATE>3</DELIVERY_DATE>
 <PRODUCTNAME>AM.PM Spirit 2.0 CSB7857WH WC-Sitz mit Absenkautomatik, Weiß</PRODUCTNAME>
 <PRODUCT>AM.PM Spirit 2.0 CSB7857WH WC-Sitz mit Absenkautomatik, Weiß</PRODUCT>
