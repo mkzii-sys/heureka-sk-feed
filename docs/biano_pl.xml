@@ -191,7 +191,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Flash FNA92000 wysoki, chrom</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Flash FNA92000 wysoki, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-flash-fna92000-tall-chrome/</URL>
-<PRICE_VAT>335</PRICE_VAT>
+<PRICE_VAT>522</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/83b/6k21ikp6j5zhkm2839ehuw0oihy3r8h1.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/da3/cc749hz7q59wcyj3rm4bdgpszex01fte.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FNA92000</PRODUCTNO>
@@ -432,7 +432,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Gem FGA92000 wysoki, chrom</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Gem FGA92000 wysoki, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-gem-fga92000-tall-chrome/</URL>
-<PRICE_VAT>520</PRICE_VAT>
+<PRICE_VAT>643</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e86/2h3bn52mwnvl7f3f36b0b3s43oubtaci.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/bf3/cu31nl01onr8h9t4wr90jnzdbjkmbivo.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FGA92000</PRODUCTNO>
@@ -682,7 +682,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02122 jednouchwytowa, czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA02122 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02122-single-lever-black/</URL>
-<PRICE_VAT>196</PRICE_VAT>
+<PRICE_VAT>240</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/000/89o10snbu1xopqhyk6r40p4cc2fku3d3.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/15a/2t10k903re9qvhiknygqgpj49ta938dh.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA02122</PRODUCTNO>
@@ -736,7 +736,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02133 jednouchwytowa, biała</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA02133 jednouchwytowa, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta02133-single-lever-white/</URL>
-<PRICE_VAT>196</PRICE_VAT>
+<PRICE_VAT>240</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/67c/ch6xxus29o2rdq0vroiwktyoustbasbi.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/15a/2t10k903re9qvhiknygqgpj49ta938dh.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA02133</PRODUCTNO>
@@ -990,7 +990,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82122-single-lever-with-bottom-valve-black/</URL>
-<PRICE_VAT>198</PRICE_VAT>
+<PRICE_VAT>291</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/993/kp7ayujrrqd0rfbknlrpztq5z9uauaet.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d66/n1z5zjtnjbue50h0akwojy5nkg55372r.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA82122</PRODUCTNO>
@@ -1028,7 +1028,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82133 jednouchwytowa z zaworem spustowym , biała</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA82133 jednouchwytowa z zaworem spustowym , biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82133-single-lever-with-bottom-valve-white/</URL>
-<PRICE_VAT>207</PRICE_VAT>
+<PRICE_VAT>291</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/5cf/p2m3bpozmbwyhvp2xkhro9dfndgb4xvp.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d66/n1z5zjtnjbue50h0akwojy5nkg55372r.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA82133</PRODUCTNO>
@@ -1083,6 +1083,56 @@
 <PARAM>
 <PARAM_NAME>Sposób montażu</PARAM_NAME>
 <VAL>Na umywalce lub blacie</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Materiał</PARAM_NAME>
+<VAL>Mosiądz</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kształt</PARAM_NAME>
+<VAL>Standard</VAL>
+</PARAM>
+<DELIVERY>
+<DELIVERY_ID>Kurier</DELIVERY_ID>
+<DELIVERY_PRICE>0</DELIVERY_PRICE>
+</DELIVERY>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>30844</ITEM_ID>
+<CATEGORYTEXT>Dom i wnętrza | Łazienka | Baterie | Baterie umywalkowe</CATEGORYTEXT>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA82222 jednouchwytowa z zaworem spustowym, czarna</PRODUCTNAME>
+<PRODUCT>Bateria umywalkowa AM.PM Hit FTA82222 jednouchwytowa z zaworem spustowym, czarna</PRODUCT>
+<URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta82222-single-lever-with-bottom-valve-black/</URL>
+<PRICE_VAT>311</PRICE_VAT>
+<IMGURL>https://ampm-store.com/upload/iblock/3c5/l4xj3ppolhxc4cqskynwkpf3kql81y9t.jpg</IMGURL>
+<IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8bf/zmuegqjokvfu5qg7r8kknvzlgcwsbc1l.jpg</IMGURL_ALTERNATIVE>
+<PRODUCTNO>FTA82222</PRODUCTNO>
+<MANUFACTURER>AM.PM</MANUFACTURER>
+<DESCRIPTION><![CDATA[Trendujący styl Dynamic Organic jest inspirowany organicznymi formami i udoskonalony przez dynamiczne linie przedmiotów stworzonych ludzką ręką. Precyzyjna technika dla Twojego komfortu: Temperatura wody może być łatwo regulowana poprzez ruch dźwigni. Głowica ceramiczna SoftMotion o średnicy 35 mm, opracowana wyłącznie dla AM.PM. Woda przepływająca przez perlator jest mieszana z powietrzem, aby uniknąć rozpryskiwania. Ponadto Rub\u0026Clean utrzymuje perlator wolny od kamienia. Siedmiokrotnie przewyższa normy EN: testowana na 500 000 cykli. • ARMATURA: Bateria mieszaczowa posiada jednouchwytowy mieszacz do ciepłej i zimnej wody. Bateria jest montowana w mgnieniu oka na umywalce za pomocą montażu 1-otworowego. Bateria łazienkowa z wylewką o wysokości 101 mm, średnica baterii ø50 mm. • DESIGN: Nowoczesne kształty umożliwiają łatwą obsługę, a elegancka bateria do umywalki stanowi prawdziwą ozdobę każdej łazienki! • GŁOWICA I AERATOR: Głowica ceramiczna SoftMotion 35 mm umożliwia optymalną kontrolę temperatury i wytrzymuje spadki ciśnienia. Dzięki perlatorowi Neoperl strumień wody jest wzbogacany powietrzem, przez co rozpryskiwanie wody należy do przeszłości. • TRWAŁOŚĆ: Bateria umywalkowa wykonana jest z mosiądzu, który charakteryzuje się łatwością czyszczenia, solidnością oraz długowiecznością. Ma okres gwarancji 5 lat. • ZAKRES DOSTAWY: 1x AM.PM FTA82222 bateria umywalkowa z jednouchwytowym mieszaczem, 1x zestaw odpływowy klik-klak, 1x instrukcja (niemiecki, angielski), bateria łazienkowa w kolorze matowej czerni. Zestaw odpływowy klik-klak wykonany jest z przyjaznego dla środowiska i bardzo trwałego tworzywa ABS i będzie służył przez wiele lat.]]></DESCRIPTION>
+<PARAM>
+<PARAM_NAME>wysokość</PARAM_NAME>
+<VAL>165 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>głębokość</PARAM_NAME>
+<VAL>139 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>szerokość</PARAM_NAME>
+<VAL>50 mm</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Gwarancja</PARAM_NAME>
+<VAL>5 lat</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Kolor</PARAM_NAME>
+<VAL>Czarny</VAL>
+</PARAM>
+<PARAM>
+<PARAM_NAME>Sposób montażu</PARAM_NAME>
+<VAL>Do zlewu lub blatu</VAL>
 </PARAM>
 <PARAM>
 <PARAM_NAME>Materiał</PARAM_NAME>
@@ -1196,7 +1246,7 @@
 <PRODUCTNAME>Wysoka bateria umywalkowa AM.PM Hit FTA92022, czarna</PRODUCTNAME>
 <PRODUCT>Wysoka bateria umywalkowa AM.PM Hit FTA92022, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92022-high-black/</URL>
-<PRICE_VAT>373</PRICE_VAT>
+<PRICE_VAT>448</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/0a7/o919y8r87jajqpn5vf4k11178td50mr3.jpg</IMGURL>
 <PRODUCTNO>FTA92022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -1321,7 +1371,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA92222 wysoki z zaworem spustowym, czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA92222 wysoki z zaworem spustowym, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-hit-fta92222-tall-with-bottom-valve-black/</URL>
-<PRICE_VAT>343</PRICE_VAT>
+<PRICE_VAT>510</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/09f/svl7bw3zrv7cutphaqvxdgudecv5crgf.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/388/b4l0u94l98ipmecu0gxppe70qu4g1nr9.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA92222</PRODUCTNO>
@@ -1535,7 +1585,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Like FLA92200 wysoki z zaworem spustowym, chrom</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Like FLA92200 wysoki z zaworem spustowym, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-like-fla92200-tall-with-bottom-valve-chrome/</URL>
-<PRICE_VAT>374</PRICE_VAT>
+<PRICE_VAT>450</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/9d4/9nnc2hckt91y2nlb7ddbr472lj3xboqy.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a80/xswche6343rpjgfj0a3nd9vukipidpg5.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FLA92200</PRODUCTNO>
@@ -1631,7 +1681,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Spike FPA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Spike FPA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-spike-fpa82122-single-lever-with-bottom-valve-black/</URL>
-<PRICE_VAT>260</PRICE_VAT>
+<PRICE_VAT>305</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b6a/mdtz4ii8d4i3mp0cq6f0og9351dl3k9b.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d69/2u9ab72bddcja4s42xb49944oawvqmyd.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FPA82122</PRODUCTNO>
@@ -1924,7 +1974,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA02199 jednouchwytowa, złota</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA02199 jednouchwytowa, złota</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa02199-single-lever-gold/</URL>
-<PRICE_VAT>298</PRICE_VAT>
+<PRICE_VAT>370</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/af3/bniiasbqdtgafmfaeh10ex5tpesd9zph.png</IMGURL>
 <PRODUCTNO>FXA02199</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -2023,7 +2073,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA82122 jednouchwytowa z zaworem spustowym , czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa82122-single-lever-with-bottom-valve-black/</URL>
-<PRICE_VAT>247</PRICE_VAT>
+<PRICE_VAT>361</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ae3/6fanvpkeci4w41611mcvnpdzzxmptgkm.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d05/p05vn0v3pd2zq7gupyalz2lhnlpo7cpx.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA82122</PRODUCTNO>
@@ -2073,7 +2123,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA82133 jednouchwytowa z zaworem spustowym , biała</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA82133 jednouchwytowa z zaworem spustowym , biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa82133-single-lever-with-bottom-valve-white/</URL>
-<PRICE_VAT>289</PRICE_VAT>
+<PRICE_VAT>361</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/bc4/3yji01k0wcl6loi4dsph0320svqlwhaw.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/910/14r5d2nsqcur7krl7jr63yt5kndts1tx.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA82133</PRODUCTNO>
@@ -2123,7 +2173,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA92022 wysoki, czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA92022 wysoki, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa92022-tall-black/</URL>
-<PRICE_VAT>400</PRICE_VAT>
+<PRICE_VAT>497</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/edc/uvt9mnukesa12ptlhq371noegjk4ptua.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7ae/xw0spsak6p4qgue9vsjeq14uoggjbfcd.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA92022</PRODUCTNO>
@@ -2173,7 +2223,7 @@
 <PRODUCTNAME>Wysoka bateria umywalkowa AM.PM X-Joy FXA92033, biała</PRODUCTNAME>
 <PRODUCT>Wysoka bateria umywalkowa AM.PM X-Joy FXA92033, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa92033-high-white/</URL>
-<PRICE_VAT>337</PRICE_VAT>
+<PRICE_VAT>497</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/d95/y6rfowrwkl0n8k6bz1y6lyq85lfa1qen.jpg</IMGURL>
 <PRODUCTNO>FXA92033</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -2260,7 +2310,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy FXA92222 wysoki z zaworem spustowym, czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy FXA92222 wysoki z zaworem spustowym, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-fxa92222-tall-with-bottom-valve-black/</URL>
-<PRICE_VAT>379</PRICE_VAT>
+<PRICE_VAT>559</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/9c4/14jefpwixfp00ybi6hzb4jfxmz2foq5j.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3ec/6s8zjpywrehzab4kwn9wdu3o8qxxne6f.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA92222</PRODUCTNO>
@@ -2410,7 +2460,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy S FXB02100 jednouchwytowa, chrom</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy S FXB02100 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-s-fxb02100-single-lever-chrome/</URL>
-<PRICE_VAT>238</PRICE_VAT>
+<PRICE_VAT>286</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/38a/0s4f2qi9k3hfeg5r9r9cg2ye842htcz8.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c23/ze0oozbdkbixmd8kbiv7cd7271y545b8.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB02100</PRODUCTNO>
@@ -2460,7 +2510,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM X-Joy S FXB02122 jednouchwytowa, czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM X-Joy S FXB02122 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/basin-mixer-am-pm-x-joy-s-fxb02122-single-lever-black/</URL>
-<PRICE_VAT>253</PRICE_VAT>
+<PRICE_VAT>311</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/fbf/3ebxh2nu8ox2v3psri4rymv8u71dffei.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/fda/uvslwdf0uvkugw3eufy1evylqhi04jpc.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB02122</PRODUCTNO>
@@ -2648,7 +2698,7 @@
 <PRODUCTNAME>Bateria wannowo-prysznicowa AM.PM X-Joy FXA10033, biała</PRODUCTNAME>
 <PRODUCT>Bateria wannowo-prysznicowa AM.PM X-Joy FXA10033, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-and-shower-mixer-am-pm-x-joy-fxa10033-single-lever-white/</URL>
-<PRICE_VAT>328</PRICE_VAT>
+<PRICE_VAT>395</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/bfb/mw31d4hr55pdu92jh65ln6bnbn3ajwnh.jpg</IMGURL>
 <PRODUCTNO>FXA10033</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -2773,7 +2823,7 @@
 <PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM Flash FNA50000 termostat, chrom</PRODUCTNAME>
 <PRODUCT>Bateria wannowa i prysznicowa AM.PM Flash FNA50000 termostat, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-flash-fna50000-thermostat-chrome/</URL>
-<PRICE_VAT>896</PRICE_VAT>
+<PRICE_VAT>1119</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/d2a/ll30bqxa6rc9u713aspgf1j25ubfn0zi.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/fb0/a4bg8ievtcorr9xwpvbgddh261m6laxr.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/539/qgdhk7kyqr60n6cuh0m6uzdev9bgxvv0.jpg</IMGURL_ALTERNATIVE>
@@ -2820,7 +2870,7 @@
 <PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM Gem FGA10000 jednouchwytowa, chrom</PRODUCTNAME>
 <PRODUCT>Bateria wannowa i prysznicowa AM.PM Gem FGA10000 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-gem-fga10000-single-lever-chrome/</URL>
-<PRICE_VAT>324</PRICE_VAT>
+<PRICE_VAT>404</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/94f/g2yneiee16eoo8z9mi3ev7u1wlbfvg71.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4f7/qw50suthipdc97dwlc4oj7dwkvsub8kd.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/39c/qgzwd0091jsr96nljmkyndk4jeps0526.jpg</IMGURL_ALTERNATIVE>
@@ -2867,7 +2917,7 @@
 <PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM Gem FGA10022 jednouchwytowa, czarna</PRODUCTNAME>
 <PRODUCT>Bateria wannowa i prysznicowa AM.PM Gem FGA10022 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-gem-fga10022-single-lever-black/</URL>
-<PRICE_VAT>307</PRICE_VAT>
+<PRICE_VAT>614</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/837/hicsu3li5y08paovcnegweqiaib8vze7.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b44/7897iw8suygp360a5npse3lkjv88krt7.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/39c/qgzwd0091jsr96nljmkyndk4jeps0526.jpg</IMGURL_ALTERNATIVE>
@@ -3054,7 +3104,7 @@
 <PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM Hit FTA10033 jednouchwytowa, biała</PRODUCTNAME>
 <PRODUCT>Bateria wannowa i prysznicowa AM.PM Hit FTA10033 jednouchwytowa, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-hit-fta10033-single-lever-white/</URL>
-<PRICE_VAT>298</PRICE_VAT>
+<PRICE_VAT>373</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ab8/5b8fv31sj2tcupes71px1uhq37lmjg68.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/933/12njk1cukwbl8whfeoy0ov6v7n3677zs.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0e1/op73zfig2sktx7rof4g33gjnkypoz3lv.jpg</IMGURL_ALTERNATIVE>
@@ -3148,7 +3198,7 @@
 <PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM Hit FTA50000 termostat, chrom</PRODUCTNAME>
 <PRODUCT>Bateria wannowa i prysznicowa AM.PM Hit FTA50000 termostat, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-hit-fta50000-thermostat-chrome/</URL>
-<PRICE_VAT>587</PRICE_VAT>
+<PRICE_VAT>727</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/0d0/j4yevrzwsf9v1gt7mx5e03xyd05d9010.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/767/szdylkfdz1bp7fc4q32x0z6qtmz14fur.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f48/fvpgrso77bg0wbqz0ef8fia0hey17buq.png</IMGURL_ALTERNATIVE>
@@ -3288,7 +3338,7 @@
 <PRODUCTNAME>Bateria wannowa i prysznicowa AM.PM X-Joy FXA10099 jednouchwytowa, złota</PRODUCTNAME>
 <PRODUCT>Bateria wannowa i prysznicowa AM.PM X-Joy FXA10099 jednouchwytowa, złota</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/bath-shower-mixer-am-pm-x-joy-fxa10099-single-lever-white/</URL>
-<PRICE_VAT>387</PRICE_VAT>
+<PRICE_VAT>483</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1f9/r0ffhofjd72xx5rqaqxkztcw4x3a01df.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/842/yibs1n7c5w66q39ld8mqbqqjev9ygq8n.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA10099</PRODUCTNO>
@@ -3644,7 +3694,7 @@
 <PRODUCTNAME>Bateria umywalkowa podtynkowa AM.PM X-Joy FXA72600 chrom</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa podtynkowa AM.PM X-Joy FXA72600 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-basin-mixer-am-pm-x-joy-fxa72600-chrome/</URL>
-<PRICE_VAT>427</PRICE_VAT>
+<PRICE_VAT>528</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/ada/ec237vyh6wmngkd82ue82phx9w316gti.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/78d/20eq4z11uvaaoug5x38mvwa8ftu85kp1.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/14f/d5c72unt6z59j1hnavz5coqy13xrxaja.jpg</IMGURL_ALTERNATIVE>
@@ -3687,7 +3737,7 @@
 <PRODUCTNAME>Bateria podtynkowa AM.PM X-Joy FXA45000 jednouchwytowa, chrom</PRODUCTNAME>
 <PRODUCT>Bateria podtynkowa AM.PM X-Joy FXA45000 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-mixer-am-pm-x-joy-fxa45000-single-lever-chrome/</URL>
-<PRICE_VAT>198</PRICE_VAT>
+<PRICE_VAT>402</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b17/xlh1qlxj9ioxl8r2p9nlfak64ox3l77m.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a1b/obrkppqwz4j0ba8o0vuz0li617a017pd.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXA45000</PRODUCTNO>
@@ -3825,7 +3875,7 @@
 <PRODUCTNAME>Bateria podtynkowa AM.PM X-Joy S FXB45022 jednouchwytowa, czarna</PRODUCTNAME>
 <PRODUCT>Bateria podtynkowa AM.PM X-Joy S FXB45022 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/concealed-installation-mixer-am-pm-x-joy-s-fxb45022-single-lever-black/</URL>
-<PRICE_VAT>311</PRICE_VAT>
+<PRICE_VAT>383</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/659/zdhurpo1b1zti452kcyb95na23ihclv8.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/524/n9kzkzxxouk6rl6ok5v0v0htjggcqfut.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB45022</PRODUCTNO>
@@ -4033,7 +4083,7 @@
 <PRODUCTNAME>Toaleta stojąca AM.PM Gem CGA8601PSC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCTNAME>
 <PRODUCT>Toaleta stojąca AM.PM Gem CGA8601PSC Bezobręczowa, z siedziskiem z soft-close, Biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/floor-standing-toilet-am-pm-gem-cga8601psc-rimless-with-microlift-seat-white/</URL>
-<PRICE_VAT>1079</PRICE_VAT>
+<PRICE_VAT>1666</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/3ca/q2gcw654uuc4q5is5zcmsukgbkcfqfb4.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/424/n6cdem20e40xaytg67w5svjuts6jclr3.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>CGA8601PSC</PRODUCTNO>
@@ -4288,7 +4338,7 @@
 <PRODUCTNAME>Szklany kubek na szczoteczki AM.PM Gem AGA34322, ścienny, czarny</PRODUCTNAME>
 <PRODUCT>Szklany kubek na szczoteczki AM.PM Gem AGA34322, ścienny, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/glass-toothbrush-cup-am-pm-gem-aga34322-wall-mounted-black/</URL>
-<PRICE_VAT>67</PRICE_VAT>
+<PRICE_VAT>79</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1b7/7utwc3b38xtyymvr5cpjn2r0k0pjw3sf.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d37/vocw9myyknc8j47scgb9zs0urpxdtq8e.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/fc6/ba6u2jvrdu7p1r3ttfxc3e4i2f442hlo.jpg</IMGURL_ALTERNATIVE>
@@ -4335,7 +4385,7 @@
 <PRODUCTNAME>Szklany kubek na szczoteczki AM.PM Inspire 2.0 AIB34300 montowany na ścianie, chrom</PRODUCTNAME>
 <PRODUCT>Szklany kubek na szczoteczki AM.PM Inspire 2.0 AIB34300 montowany na ścianie, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/glass-toothbrush-cup-am-pm-inspire-2-0-aib34300-wall-mounted-chrome/</URL>
-<PRICE_VAT>129</PRICE_VAT>
+<PRICE_VAT>174</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e38/ckr90lpc0zddxdjry3duuhvmdz6w2bup.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/284/vpw6tnalz17an3eaz9tcpd02ud4w1dh5.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e97/7jdu3ymyadhqj5yzv413gqa5l609u4ye.jpg</IMGURL_ALTERNATIVE>
@@ -4382,7 +4432,7 @@
 <PRODUCTNAME>Szklany kubek na szczoteczki AM.PM Inspire 2.0 AIB34322 montowany na ścianie, czarny</PRODUCTNAME>
 <PRODUCT>Szklany kubek na szczoteczki AM.PM Inspire 2.0 AIB34322 montowany na ścianie, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/glass-toothbrush-cup-am-pm-inspire-2-0-aib34322-wall-mounted-black/</URL>
-<PRICE_VAT>111</PRICE_VAT>
+<PRICE_VAT>202</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/8b4/mkegsx3wow52qz6tzj30w12c19bvpn0h.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/284/vpw6tnalz17an3eaz9tcpd02ud4w1dh5.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e97/7jdu3ymyadhqj5yzv413gqa5l609u4ye.jpg</IMGURL_ALTERNATIVE>
@@ -4429,7 +4479,7 @@
 <PRODUCTNAME>Szklany kubek na szczoteczki AM.PM Inspire 2.0 AIB343422 montowany na ścianie, podwójnie, czarny</PRODUCTNAME>
 <PRODUCT>Szklany kubek na szczoteczki AM.PM Inspire 2.0 AIB343422 montowany na ścianie, podwójnie, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/glass-toothbrush-cup-am-pm-inspire-2-0-aib343422-wall-mounted-double-black/</URL>
-<PRICE_VAT>173</PRICE_VAT>
+<PRICE_VAT>323</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/40e/xtyb61d1mucovydhhmdwlbtofarmxs0h.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e80/holvjfimisonu9fmcb83khwy0p1pfqat.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/54a/bdckia62mqoohmlqroek9tea7vr989ex.jpg</IMGURL_ALTERNATIVE>
@@ -4476,7 +4526,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM Hit F01TA000 chrom</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM Hit F01TA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-hit-f01ta000-chrome/</URL>
-<PRICE_VAT>178</PRICE_VAT>
+<PRICE_VAT>219</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/d71/ct76z1zv621ppkktno17bvi97i35dpjn.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b32/jzofxs40e182w08db2tndsd37dcgcwes.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3e0/w8t2y7ukgqlwqoa2mos06mdrcqamrrxv.jpg</IMGURL_ALTERNATIVE>
@@ -4527,7 +4577,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM Hit F01TA022 czarny</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM Hit F01TA022 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-hit-f01ta022-black/</URL>
-<PRICE_VAT>167</PRICE_VAT>
+<PRICE_VAT>242</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/4b4/zcfbkwhc0z8p0s5cxxoomhfp0rc6gqq9.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/21c/g959oxq8waivt2p9leatm0wjz8nuop0n.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3e0/w8t2y7ukgqlwqoa2mos06mdrcqamrrxv.jpg</IMGURL_ALTERNATIVE>
@@ -4625,7 +4675,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM Hit F428TA46 z termostatyczną baterią prysznicową, czarny</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM Hit F428TA46 z termostatyczną baterią prysznicową, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-hit-f428ta46-with-thermostatic-shower-mixer-black/</URL>
-<PRICE_VAT>642</PRICE_VAT>
+<PRICE_VAT>802</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/496/pzjl54qjtjj068xt6ovonaelxf262qgj.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/16d/u4xwktba1fd12cjomww2oo9kbcdzsqvy.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a3f/vp3tvazqp8hptgh7my6kk4gzosm2o6az.jpg</IMGURL_ALTERNATIVE>
@@ -4714,7 +4764,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM X-Joy F01XA000 chrom</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM X-Joy F01XA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-x-joy-f01xa000-chrome/</URL>
-<PRICE_VAT>222</PRICE_VAT>
+<PRICE_VAT>274</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/752/3pesxxfvjektf5yfk0dlgdzitpi7rdqx.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d1d/59qgf4ekxt8wwgejw35079mt29pwah5s.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01XA000</PRODUCTNO>
@@ -4764,7 +4814,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM X-Joy F01XA022 czarny</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM X-Joy F01XA022 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-x-joy-f01xa022-black/</URL>
-<PRICE_VAT>231</PRICE_VAT>
+<PRICE_VAT>286</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/fb2/byv5da2egg9harnf5d1a2bgqu3fgusro.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d1d/59qgf4ekxt8wwgejw35079mt29pwah5s.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F01XA022</PRODUCTNO>
@@ -4814,7 +4864,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM X-Joy F408XA46 z termostatyczną baterią prysznicową, chrom</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM X-Joy F408XA46 z termostatyczną baterią prysznicową, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-x-joy-f408xa46-with-thermostatic-shower-mixer-chrome/</URL>
-<PRICE_VAT>649</PRICE_VAT>
+<PRICE_VAT>802</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/d93/f9kxdl3wtrrmdolmox5amn0n2bso9ldx.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/3ca/3jzgvvjrmo7wleadz7u5djhvi29lj07g.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/915/mugy1li8ty54ge1f8ktb9t366tg878f9.jpg</IMGURL_ALTERNATIVE>
@@ -4861,7 +4911,7 @@
 <PRODUCTNAME>Zestaw prysznicowy ręczny AM.PM X-Joy F428XA46 z termostatyczną baterią prysznicową, czarny</PRODUCTNAME>
 <PRODUCT>Zestaw prysznicowy ręczny AM.PM X-Joy F428XA46 z termostatyczną baterią prysznicową, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/handheld-shower-set-am-pm-x-joy-f428xa46-with-thermostatic-shower-mixer-black/</URL>
-<PRICE_VAT>692</PRICE_VAT>
+<PRICE_VAT>864</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/943/w0kwjriindqpabg3anyeohbol8u0tn5a.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f38/jbxayy6nzmyhcr07ropbfz6fgb6pw2xt.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/915/mugy1li8ty54ge1f8ktb9t366tg878f9.jpg</IMGURL_ALTERNATIVE>
@@ -5061,7 +5111,7 @@
 <PRODUCTNAME>Bateria kuchenna AM.PM X-Joy FXB07000 chrom</PRODUCTNAME>
 <PRODUCT>Bateria kuchenna AM.PM X-Joy FXB07000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/kitchen-mixer-am-pm-x-joy-fxb07000-chrome/</URL>
-<PRICE_VAT>264</PRICE_VAT>
+<PRICE_VAT>317</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/5c3/8umpvtmxhddellcke292pjgt52eoxuoy.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9d0/tji5pspvvzhvhcgalrs8kt3v03p3wf0q.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB07000</PRODUCTNO>
@@ -5495,7 +5545,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM X-Joy FXA20099, złota</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM X-Joy FXA20099, złota</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-faucet-am-pm-x-joy-fxa20099-single-lever-gold/</URL>
-<PRICE_VAT>364</PRICE_VAT>
+<PRICE_VAT>439</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/076/rvad5tb2vuy43fjx426exesdl3umtgik.jpg</IMGURL>
 <PRODUCTNO>FXA20099</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -5569,7 +5619,7 @@
 <PRODUCTNAME>Głowica prysznicowa AM.PM Play F028Y000 Chrom</PRODUCTNAME>
 <PRODUCT>Głowica prysznicowa AM.PM Play F028Y000 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-head-am-pm-play-f028y000-chrome/</URL>
-<PRICE_VAT>36</PRICE_VAT>
+<PRICE_VAT>42</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/4e1/53i8prfur25b0g486nb8wq1mtaazwzzh.webp</IMGURL>
 <PRODUCTNO>F028Y000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -5606,7 +5656,7 @@
 <PRODUCTNAME>Głowica prysznicowa AM.PM Play F029Y100 Chrom</PRODUCTNAME>
 <PRODUCT>Głowica prysznicowa AM.PM Play F029Y100 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-head-am-pm-play-f029y100-chrome/</URL>
-<PRICE_VAT>67</PRICE_VAT>
+<PRICE_VAT>84</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/7e4/iaziz1gjc9fs0qecvzr2cj1gky9pyvzi.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/da6/dbhjr4w73c74v05rif256atnbawados4.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F029Y100</PRODUCTNO>
@@ -5640,7 +5690,7 @@
 <PRODUCTNAME>Głowica prysznicowa AM.PM Play F029Y122 Czarna</PRODUCTNAME>
 <PRODUCT>Głowica prysznicowa AM.PM Play F029Y122 Czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-head-am-pm-play-f029y122-black/</URL>
-<PRICE_VAT>76</PRICE_VAT>
+<PRICE_VAT>93</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/fe1/1ccua5d9fhmtndabhtbdil9ekd347ld7.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/da6/dbhjr4w73c74v05rif256atnbawados4.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F029Y122</PRODUCTNO>
@@ -5711,7 +5761,7 @@
 <PRODUCTNAME>Wąż prysznicowy AM.PM F0412B00 Chrom</PRODUCTNAME>
 <PRODUCT>Wąż prysznicowy AM.PM F0412B00 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-hose-am-pm-f0412b00-chrome/</URL>
-<PRICE_VAT>49</PRICE_VAT>
+<PRICE_VAT>62</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/335/qdmq2bvhpfm2ck52j5o3qup70o24er0d.webp</IMGURL>
 <PRODUCTNO>F0412B00</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -5740,7 +5790,7 @@
 <PRODUCTNAME>Wąż prysznicowy AM.PM F0415B00 Chrom</PRODUCTNAME>
 <PRODUCT>Wąż prysznicowy AM.PM F0415B00 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-hose-am-pm-f0415b00-chrome/</URL>
-<PRICE_VAT>53</PRICE_VAT>
+<PRICE_VAT>65</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/04e/8pjbnwtajr0ptzz8c2etrq0rfm985fse.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/335/qdmq2bvhpfm2ck52j5o3qup70o24er0d.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F0415B00</PRODUCTNO>
@@ -5770,7 +5820,7 @@
 <PRODUCTNAME>Wąż prysznicowy AM.PM F0415B22 Czarny</PRODUCTNAME>
 <PRODUCT>Wąż prysznicowy AM.PM F0415B22 Czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-hose-am-pm-f0415b22-black/</URL>
-<PRICE_VAT>58</PRICE_VAT>
+<PRICE_VAT>74</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/04e/8pjbnwtajr0ptzz8c2etrq0rfm985fse.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/6ff/7w5d8uw9ncn0xvdy1hpmp34m335vx9rx.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F0415B22</PRODUCTNO>
@@ -5800,7 +5850,7 @@
 <PRODUCTNAME>Wąż prysznicowy AM.PM F0415C00 Chrom</PRODUCTNAME>
 <PRODUCT>Wąż prysznicowy AM.PM F0415C00 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-hose-am-pm-f0415c00-chrome/</URL>
-<PRICE_VAT>40</PRICE_VAT>
+<PRICE_VAT>49</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/025/v2m3qj7izy6f8nhd2th3divpcfcnixat.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a2c/ask4uwt852k9i1xbu7ej1png7dihuo2k.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F0415C00</PRODUCTNO>
@@ -5859,7 +5909,7 @@
 <PRODUCTNAME>Wąż prysznicowy AM.PM F0417C00 Chrom</PRODUCTNAME>
 <PRODUCT>Wąż prysznicowy AM.PM F0417C00 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-hose-am-pm-f0417c00-chrome/</URL>
-<PRICE_VAT>44</PRICE_VAT>
+<PRICE_VAT>55</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/c8c/fw3apri2dw8yet9bb0ygggk9xh419lk6.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a2c/ask4uwt852k9i1xbu7ej1png7dihuo2k.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F0417C00</PRODUCTNO>
@@ -5889,7 +5939,7 @@
 <PRODUCTNAME>Wąż prysznicowy AM.PM F0420C00 Chrom</PRODUCTNAME>
 <PRODUCT>Wąż prysznicowy AM.PM F0420C00 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-hose-am-pm-f0420c00-chrome/</URL>
-<PRICE_VAT>49</PRICE_VAT>
+<PRICE_VAT>62</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/a2c/ask4uwt852k9i1xbu7ej1png7dihuo2k.webp</IMGURL>
 <PRODUCTNO>F0420C00</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -5918,7 +5968,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM Flash FNA20000 jednouchwytowa, chrom</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM Flash FNA20000 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-flash-fna20000-single-lever-chrome/</URL>
-<PRICE_VAT>293</PRICE_VAT>
+<PRICE_VAT>361</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/c90/mmckpt3mjhyugwpla445a821iik58m2r.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5e5/9pohips9pl046b034i44sxnv33dac06u.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/8b2/rc5s2cjeh1fhrhio3q53s4l13u933bf7.jpg</IMGURL_ALTERNATIVE>
@@ -5965,7 +6015,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM Flash FNA20022 jednouchwytowa, czarna</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM Flash FNA20022 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-flash-fna20022-single-lever-black/</URL>
-<PRICE_VAT>307</PRICE_VAT>
+<PRICE_VAT>379</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/405/ib3ize9v5dyqm91qgo6aoth5bg2dwe09.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/afe/azw71nay6xkqse9ca0045w1s4efuiryv.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b4a/957sf7mp6fi7hh9dvfcc1apqaunw5a7b.jpg</IMGURL_ALTERNATIVE>
@@ -6012,7 +6062,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM Flash FNA40000 Termostatyczna, Chrom</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM Flash FNA40000 Termostatyczna, Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-flash-fna40000-thermostatic-chrome/</URL>
-<PRICE_VAT>471</PRICE_VAT>
+<PRICE_VAT>1005</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/6dc/vfsu4unqjps3gtgda83cetawgdtrv1hb.jpg</IMGURL>
 <PRODUCTNO>FNA40000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -6049,7 +6099,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM Func FNA40022 termostat, czarna</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM Func FNA40022 termostat, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-func-fna40022-thermostat-black/</URL>
-<PRICE_VAT>821</PRICE_VAT>
+<PRICE_VAT>1026</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/264/095qaam4bjcw84zvptrnv7gsnf4ksq5k.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/38b/domybvbio35trxj5j7a6c0wjgg182x2a.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a68/0gmymwxog65b6ec2eqlzpzvojd8oy22q.jpg</IMGURL_ALTERNATIVE>
@@ -6143,7 +6193,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM Gem FGA20022 jednouchwytowa, czarna</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM Gem FGA20022 jednouchwytowa, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-gem-fga20022-single-lever-black/</URL>
-<PRICE_VAT>431</PRICE_VAT>
+<PRICE_VAT>531</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1e9/ho6mdwdbyg87qaaqi810mo2d0px3q67x.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4a6/x36j2d910lj0sxdigws9w8l1d2buqgz3.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/97e/ylatyr22en001uhzzgbvht9aj0ph5ukf.jpg</IMGURL_ALTERNATIVE>
@@ -6781,7 +6831,7 @@
 <PRODUCTNAME>Bateria prysznicowa AM.PM X-Joy S FXB20000 jednouchwytowa, chrom</PRODUCTNAME>
 <PRODUCT>Bateria prysznicowa AM.PM X-Joy S FXB20000 jednouchwytowa, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-mixer-am-pm-x-joy-s-fxb20000-single-lever-chrome/</URL>
-<PRICE_VAT>280</PRICE_VAT>
+<PRICE_VAT>244</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/110/rtm6tpkejuob6udygfjg3eyu1bz0onp4.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/86e/r0yfq90j94wvqs42myuspdhk4jzca817.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FXB20000</PRODUCTNO>
@@ -7266,7 +7316,7 @@
 <PRODUCTNAME>System prysznicowy AM.PM Play F078Y000 Chrom</PRODUCTNAME>
 <PRODUCT>System prysznicowy AM.PM Play F078Y000 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-system-am-pm-play-f078y000-chrome/</URL>
-<PRICE_VAT>374</PRICE_VAT>
+<PRICE_VAT>505</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b75/wfemv3gtm5orq8m87hf3ann72qvh95sh.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c76/1myh1w17rdrypclytq0hsg4n79qhp5tl.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078Y000</PRODUCTNO>
@@ -7304,7 +7354,7 @@
 <PRODUCTNAME>System prysznicowy AM.PM Play F078Y022 Czarny</PRODUCTNAME>
 <PRODUCT>System prysznicowy AM.PM Play F078Y022 Czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/shower-system-am-pm-play-f078y022-black/</URL>
-<PRICE_VAT>409</PRICE_VAT>
+<PRICE_VAT>573</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/b75/wfemv3gtm5orq8m87hf3ann72qvh95sh.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/500/2yal6alw5t8jzdf9h5sgujipjygm80d6.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F078Y022</PRODUCTNO>
@@ -7443,7 +7493,7 @@
 <PRODUCTNAME>System prysznicowy AM.PM Func F07FA000 chrom</PRODUCTNAME>
 <PRODUCT>System prysznicowy AM.PM Func F07FA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-func-f07fa000-chrome/</URL>
-<PRICE_VAT>612</PRICE_VAT>
+<PRICE_VAT>1253</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/4a9/6fylfoszj76l3v5cmt0klmpdclpdzw70.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f42/x0a18xgp2kk87om222021r3pdcnfgsj3.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07FA000</PRODUCTNO>
@@ -7539,7 +7589,7 @@
 <PRODUCTNAME>Głowica prysznicowa AM.PM Hit F05TA100 chrom</PRODUCTNAME>
 <PRODUCT>Głowica prysznicowa AM.PM Hit F05TA100 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-hit-f05ta100-chrome/</URL>
-<PRICE_VAT>76</PRICE_VAT>
+<PRICE_VAT>94</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/6c0/6pzzmg11mwgowszmpnz0g1ado88odwoo.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/258/5k9jzmc0732wr0pabw86m5glk68nou33.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b37/pb7wj3kdvt4r7ovhwhfm5tsg8gh6arkz.jpg</IMGURL_ALTERNATIVE>
@@ -7640,7 +7690,7 @@
 <PRODUCTNAME>System prysznicowy AM.PM Hit F07TA422 czarny</PRODUCTNAME>
 <PRODUCT>System prysznicowy AM.PM Hit F07TA422 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-hit-f07ta422-with-thermostatic-shower-mixer-black/</URL>
-<PRICE_VAT>898</PRICE_VAT>
+<PRICE_VAT>1122</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/623/i4xrg4zo3ad6n0omss99sf151xesezv9.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/867/aczr1413flw5eizvoq10qw9w5chhr32a.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>F07TA422</PRODUCTNO>
@@ -7814,7 +7864,7 @@
 <PRODUCTNAME>System prysznicowy AM.PM Spike F07PA000 chrom</PRODUCTNAME>
 <PRODUCT>System prysznicowy AM.PM Spike F07PA000 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/showerspot-am-pm-spike-f07pa000-chrome/</URL>
-<PRICE_VAT>471</PRICE_VAT>
+<PRICE_VAT>732</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/5b5/g8pioy93ws5l1laf93h5nrfq4bnkui9c.jpg</IMGURL>
 <PRODUCTNO>F07PA000</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -8201,7 +8251,7 @@
 <PRODUCTNAME>Mydelniczka AM.PM Gem AGA34222 montowana na ścianie, szkło, czarna</PRODUCTNAME>
 <PRODUCT>Mydelniczka AM.PM Gem AGA34222 montowana na ścianie, szkło, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dish-am-pm-gem-aga34222-wall-mounted-glass-black/</URL>
-<PRICE_VAT>71</PRICE_VAT>
+<PRICE_VAT>85</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/240/t30403t2x72ne2ao0msjb7xi5q3cw1sa.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/6b0/k5j71xbtm4n7t1bq7o07zo5tqzu9qx28.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e13/wlnwthzm1wx7dkg57am69g0c994p75ow.jpg</IMGURL_ALTERNATIVE>
@@ -8248,7 +8298,7 @@
 <PRODUCTNAME>Mydelniczka AM.PM Inspire 2.0 AIB34200 montowany na ścianie, szkło, chrom</PRODUCTNAME>
 <PRODUCT>Mydelniczka AM.PM Inspire 2.0 AIB34200 montowany na ścianie, szkło, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dish-am-pm-inspire-2-0-aib34200-wall-mounted-glass-chrome/</URL>
-<PRICE_VAT>129</PRICE_VAT>
+<PRICE_VAT>179</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/8ed/nq2icl9mq92d2bekrvfppwkefrr7ty80.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7f6/ck8x6h1wfp20c1v21wlquj7450t7f2k9.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/145/xhv13c2fb4qmd6z71x2onti89us7ix87.jpg</IMGURL_ALTERNATIVE>
@@ -8295,7 +8345,7 @@
 <PRODUCTNAME>Mydelniczka AM.PM Inspire 2.0 AIB34222 montowany na ścianie, szkło, czarna</PRODUCTNAME>
 <PRODUCT>Mydelniczka AM.PM Inspire 2.0 AIB34222 montowany na ścianie, szkło, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dish-am-pm-inspire-2-0-aib34222-wall-mounted-glass-black/</URL>
-<PRICE_VAT>129</PRICE_VAT>
+<PRICE_VAT>202</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/2ee/lgxfq9h33daymanrr8ksyi0qmydpjx6b.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7f6/ck8x6h1wfp20c1v21wlquj7450t7f2k9.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/145/xhv13c2fb4qmd6z71x2onti89us7ix87.jpg</IMGURL_ALTERNATIVE>
@@ -8388,7 +8438,7 @@
 <PRODUCTNAME>Ścienny dozownik do mydła AM.PM Gem AGA36900, szkło i chrom</PRODUCTNAME>
 <PRODUCT>Ścienny dozownik do mydła AM.PM Gem AGA36900, szkło i chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dispencer-am-pm-gem-aga36900-wall-mounted-glass-chrome/</URL>
-<PRICE_VAT>98</PRICE_VAT>
+<PRICE_VAT>138</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/2f3/kso17uy079qtjh5gh9k91ag5ij9mx0ht.jpg</IMGURL>
 <PRODUCTNO>AGA36900</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -8433,7 +8483,7 @@
 <PRODUCTNAME>Dozownik na mydło AM.PM Inspire 2.0 AIB36900 montowany na ścianie, szkło, chrom</PRODUCTNAME>
 <PRODUCT>Dozownik na mydło AM.PM Inspire 2.0 AIB36900 montowany na ścianie, szkło, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dispencer-am-pm-inspire-2-0-aib36900-wall-mounted-glass-chrome/</URL>
-<PRICE_VAT>102</PRICE_VAT>
+<PRICE_VAT>132</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/8ac/31sb7t3ubp0uvv2had8161quz7hf01a0.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/2a7/l8utem8zr6zhbpi7oeidrpq93zf3www2.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0c7/3x3whe33y9alh2zub3f7oapbka8z0l82.jpg</IMGURL_ALTERNATIVE>
@@ -8480,7 +8530,7 @@
 <PRODUCTNAME>Dozownik na mydło AM.PM Inspire 2.0 AIB36922 montowany na ścianie, szkło, czarny</PRODUCTNAME>
 <PRODUCT>Dozownik na mydło AM.PM Inspire 2.0 AIB36922 montowany na ścianie, szkło, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/soap-dispencer-am-pm-inspire-2-0-aib36922-wall-mounted-glass-black/</URL>
-<PRICE_VAT>111</PRICE_VAT>
+<PRICE_VAT>155</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/78d/1lpdflphjdavsxbbrewrn4d2s4ncx5gm.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/2a7/l8utem8zr6zhbpi7oeidrpq93zf3www2.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/0c7/3x3whe33y9alh2zub3f7oapbka8z0l82.jpg</IMGURL_ALTERNATIVE>
@@ -8585,7 +8635,7 @@
 <PRODUCTNAME>Szczotka toaletowa AM.PM Inspire 2.0 AIB33422 montowany na ścianie, czarna</PRODUCTNAME>
 <PRODUCT>Szczotka toaletowa AM.PM Inspire 2.0 AIB33422 montowany na ścianie, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-brush-am-pm-inspire-2-0-aib33422-wall-mounted-black/</URL>
-<PRICE_VAT>156</PRICE_VAT>
+<PRICE_VAT>185</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/958/peoi76zkvijyb6lnp21e9xl5kjr2trrb.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/38f/e4fn29pmoyqwkgdashjwz82g5gxcybmc.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/575/qz6n35jzttdz98v2os4hbd01onwbovjp.jpg</IMGURL_ALTERNATIVE>
@@ -8632,7 +8682,7 @@
 <PRODUCTNAME>Uchwyt na papier toaletowy AM.PM Func A8F34122 czarny</PRODUCTNAME>
 <PRODUCT>Uchwyt na papier toaletowy AM.PM Func A8F34122 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-paper-holder-am-pm-func-a8f34122-black/</URL>
-<PRICE_VAT>66</PRICE_VAT>
+<PRICE_VAT>106</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/135/4nv2ns0pkd5ekosr9hgjv96oyrjnxs4i.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/55b/fmb74o6xkf8n0onuu6i0eqdhr4bo3rzn.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>A8F34122</PRODUCTNO>
@@ -8674,7 +8724,7 @@
 <PRODUCTNAME>Uchwyt na papier toaletowy AM.PM Gem AGA34122 czarna</PRODUCTNAME>
 <PRODUCT>Uchwyt na papier toaletowy AM.PM Gem AGA34122 czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-paper-holder-am-pm-gem-aga34122-black/</URL>
-<PRICE_VAT>49</PRICE_VAT>
+<PRICE_VAT>58</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/634/vtwqum3uexfi68myg8qtxdadetn2t4wg.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7bb/mc8wjofax3nyjms8st1bae0dlt7tmd7u.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/23d/vu1507arss16eupt8wjmk02ya0r3zh2u.jpg</IMGURL_ALTERNATIVE>
@@ -8717,7 +8767,7 @@
 <PRODUCTNAME>Uchwyt na papier toaletowy AM.PM Gem AGA341422 czarna</PRODUCTNAME>
 <PRODUCT>Uchwyt na papier toaletowy AM.PM Gem AGA341422 czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-paper-holder-am-pm-gem-aga341422-with-lid-black/</URL>
-<PRICE_VAT>80</PRICE_VAT>
+<PRICE_VAT>95</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/3e9/lgl1rks73btbm0bzvd8mhtl3q5ncnbn8.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c47/lys7w6iakpz8bdusxnu93w4la7kuoew5.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b3d/xinvyfl6c2mcrphm8jvnx193ep38s3b9.jpg</IMGURL_ALTERNATIVE>
@@ -8844,7 +8894,7 @@
 <PRODUCTNAME>Deska WC wolnoopadająca AM.PM Spirit 2.0 CSB7857WH, biała</PRODUCTNAME>
 <PRODUCT>Deska WC wolnoopadająca AM.PM Spirit 2.0 CSB7857WH, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-seat-am-pm-spirit-2-0-csb7857wh-with-microlift-white/</URL>
-<PRICE_VAT>151</PRICE_VAT>
+<PRICE_VAT>231</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/e68/jw97abme04my7x3himloc76fe8sqyune.jpg</IMGURL>
 <PRODUCTNO>CSB7857WH</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -9068,7 +9118,7 @@
 <PRODUCTNAME>Zestaw toalety podwieszanej AM.PM Gem IIS90151.GA1700: miska bezobrzeżowa z siedziskiem Microlift, chrom, pneumatyczny przycisk spłukujący</PRODUCTNAME>
 <PRODUCT>Zestaw toalety podwieszanej AM.PM Gem IIS90151.GA1700: miska bezobrzeżowa z siedziskiem Microlift, chrom, pneumatyczny przycisk spłukujący</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-gem-iis90151-ga1700-rimless-with-microlift-seat-chrome-pneumatic-flush-button/</URL>
-<PRICE_VAT>1488</PRICE_VAT>
+<PRICE_VAT>2111</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/d26/0gm4gwbdjoko174biyfrbt67qh2xax3w.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/d9a/6hwkok8ichr59gwxlhah6jhr3ewf5w3j.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/02b/h8146n5eqxonb7eaafi0zokl2xh9h4qp.png</IMGURL_ALTERNATIVE>
@@ -9361,7 +9411,7 @@
 <PRODUCTNAME>Komplet toaletowy z instalacją AM.PM Hit IIS90138.TA1700 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Czarnym</PRODUCTNAME>
 <PRODUCT>Komplet toaletowy z instalacją AM.PM Hit IIS90138.TA1700 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Czarnym</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-hit-iis90138-ta1700-rimless-with-soft-close-seat-mechanical-flush/</URL>
-<PRICE_VAT>1273</PRICE_VAT>
+<PRICE_VAT>1851</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/77b/iof60tqr08qzxiw22hbdd1f4pyeqxkwj.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/b92/g1ydp0pe3nurcdv1qh9w7eunifhykuiq.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/7b0/nhm9x62t4wdwooos5ch9fxtf1yzubu5y.webp</IMGURL_ALTERNATIVE>
@@ -9819,7 +9869,7 @@
 <PRODUCTNAME>Komplet toaletowy z instalacją AM.PM X-Joy S IIS90151.LA1900 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Chrom</PRODUCTNAME>
 <PRODUCT>Komplet toaletowy z instalacją AM.PM X-Joy S IIS90151.LA1900 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90151-la1900-rimless-with-soft-close-seat-mechanical-f/</URL>
-<PRICE_VAT>1405</PRICE_VAT>
+<PRICE_VAT>2058</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/650/jk1ty8ladqucz3j40tt01j3jrdhbjqtk.webp</IMGURL>
 <PRODUCTNO>IIS90151.LA1900</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -9856,7 +9906,7 @@
 <PRODUCTNAME>Komplet toaletowy z instalacją AM.PM X-Joy S IIS90151.XB1701 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Chrom</PRODUCTNAME>
 <PRODUCT>Komplet toaletowy z instalacją AM.PM X-Joy S IIS90151.XB1701 Bezobręczowy, z siedziskiem soft-close, mechaniczny przycisk spłukujący w kolorze Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/toilet-set-with-installation-am-pm-x-joy-s-iis90151-xb1701-rimless-with-soft-close-seat-mechanical-f/</URL>
-<PRICE_VAT>1255</PRICE_VAT>
+<PRICE_VAT>1798</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/c6f/03j1mqysyfigtnravat3vo4hojinuiml.webp</IMGURL>
 <PRODUCTNO>IIS90151.XB1701</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -10022,7 +10072,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Gem AGA35622 podwójnie. czarna</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Gem AGA35622 podwójnie. czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-gem-aga35622-double-black/</URL>
-<PRICE_VAT>67</PRICE_VAT>
+<PRICE_VAT>90</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/8f7/7jtjuo368zmoo6srir8bhgh5c742k8oo.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/38e/9nqauiunr9okn59shsaqppv917evipqx.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>AGA35622</PRODUCTNO>
@@ -10068,7 +10118,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Gem AGA35900 chrom</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Gem AGA35900 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-gem-aga35900-chrome/</URL>
-<PRICE_VAT>98</PRICE_VAT>
+<PRICE_VAT>116</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/a2f/iqr5wnzhww1p8ff3571p75b5wxlh3m92.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/570/zh2279q1d7b18r4e5zxhmsk0so228drz.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e95/4435o8b4nikhe6nrx3034ukpqh2osz1y.jpg</IMGURL_ALTERNATIVE>
@@ -10115,7 +10165,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Gem AGA35922 czarna</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Gem AGA35922 czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-gem-aga35922-black/</URL>
-<PRICE_VAT>98</PRICE_VAT>
+<PRICE_VAT>116</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/02e/5hkei27d1y58jx3t4mbt0jg6f73m365u.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/570/zh2279q1d7b18r4e5zxhmsk0so228drz.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>AGA35922</PRODUCTNO>
@@ -10161,7 +10211,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35622 podwójnie, czarny</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35622 podwójnie, czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-inspire-2-0-aib35622-double-black/</URL>
-<PRICE_VAT>89</PRICE_VAT>
+<PRICE_VAT>127</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/0f6/je3wki91fjppiuhbmzxki77kyojw7oze.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/4bc/i2j9tc35qcs6e2zltquem9z3rc61c6wi.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/a7d/1c4kfpthztoje9cygem6xb1oews17nu0.jpg</IMGURL_ALTERNATIVE>
@@ -10208,7 +10258,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35800 chrom</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35800 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-inspire-2-0-aib35800-chrome/</URL>
-<PRICE_VAT>49</PRICE_VAT>
+<PRICE_VAT>58</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/88c/2330c0c9csyw3wuu3t1zgvb5bd31pg9c.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9ce/5ojjtme7dy63rsmgp48c0whv898nomok.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/02b/nddi0aapef9yidtv6v7ldy862ayh4033.jpg</IMGURL_ALTERNATIVE>
@@ -10255,7 +10305,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35822 czarny</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35822 czarny</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-inspire-2-0-aib35822-black/</URL>
-<PRICE_VAT>58</PRICE_VAT>
+<PRICE_VAT>69</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/8a0/917jb34ilkgv6shfj5rhqny731fmwrgj.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/9ce/5ojjtme7dy63rsmgp48c0whv898nomok.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/02b/nddi0aapef9yidtv6v7ldy862ayh4033.jpg</IMGURL_ALTERNATIVE>
@@ -10302,7 +10352,7 @@
 <PRODUCTNAME>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35900 chrom</PRODUCTNAME>
 <PRODUCT>Haczyk na ręczniki AM.PM Inspire 2.0 AIB35900 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-hook-am-pm-inspire-2-0-aib35900-chrome/</URL>
-<PRICE_VAT>111</PRICE_VAT>
+<PRICE_VAT>254</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/53b/a3ubr7zuad73opwdoaxb6e86oz5iro2n.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1a6/7y11ahklq9q165nf2azgog6tslae7oiy.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5bd/gocodpa57nqzamcqy6d0lsgz4pe15q4c.jpg</IMGURL_ALTERNATIVE>
@@ -10441,7 +10491,7 @@
 <PRODUCTNAME>Wieszak na ręczniki AM.PM Gem AGA346422 czarna</PRODUCTNAME>
 <PRODUCT>Wieszak na ręczniki AM.PM Gem AGA346422 czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-rail-am-pm-gem-aga346422-black/</URL>
-<PRICE_VAT>102</PRICE_VAT>
+<PRICE_VAT>122</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/d2c/5amglmp4wkoccphm7yu80ewrt8kp3qop.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/550/n26vityghlr68o3p3clo8fezjncjafo5.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/5df/coa52ttewgdgeps6ic50q4l63jk6zrbd.jpg</IMGURL_ALTERNATIVE>
@@ -10488,7 +10538,7 @@
 <PRODUCTNAME>Wieszak na ręczniki AM.PM Inspire 2.0 AIB32600 podwójnie, obrotowy, chrom</PRODUCTNAME>
 <PRODUCT>Wieszak na ręczniki AM.PM Inspire 2.0 AIB32600 podwójnie, obrotowy, chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-rail-am-pm-inspire-2-0-aib32600-double-swing-chrome/</URL>
-<PRICE_VAT>178</PRICE_VAT>
+<PRICE_VAT>275</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/deb/mbv253ured62r3h23iotlpp5aj0iws71.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c8f/hib39abcudotwyve3cku0vtz5bgezc3b.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/1aa/zv8lr9rfyburbpwkxjtn1shlu8z5egsz.jpg</IMGURL_ALTERNATIVE>
@@ -10535,7 +10585,7 @@
 <PRODUCTNAME>Kółko na ręcznik AM.PM Inspire 2.0 AIB34400 chrom</PRODUCTNAME>
 <PRODUCT>Kółko na ręcznik AM.PM Inspire 2.0 AIB34400 chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-ring-am-pm-inspire-2-0-aib34400-chrome/</URL>
-<PRICE_VAT>62</PRICE_VAT>
+<PRICE_VAT>150</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/95a/cb8tvnxex286onekxbsy157xdesh2ipd.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/381/42frhol75dy08ipal22vk0rdc4apdh2w.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/914/v0q9j0l05mxexy5thhlnicrycep85r93.jpg</IMGURL_ALTERNATIVE>
@@ -10582,7 +10632,7 @@
 <PRODUCTNAME>Kółko na ręcznik AM.PM Inspire 2.0 AIB34422 czarne</PRODUCTNAME>
 <PRODUCT>Kółko na ręcznik AM.PM Inspire 2.0 AIB34422 czarne</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/towel-ring-am-pm-inspire-2-0-aib34422-black/</URL>
-<PRICE_VAT>129</PRICE_VAT>
+<PRICE_VAT>176</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/1ff/9xg3aogwxgpsc4rq229pdei58ggeabzc.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/381/42frhol75dy08ipal22vk0rdc4apdh2w.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/914/v0q9j0l05mxexy5thhlnicrycep85r93.jpg</IMGURL_ALTERNATIVE>
@@ -10629,7 +10679,7 @@
 <PRODUCTNAME>Wysoka bateria umywalkowa AM.PM Spike FPA92022, czarna</PRODUCTNAME>
 <PRODUCT>Wysoka bateria umywalkowa AM.PM Spike FPA92022, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/um-vadlov-bat-ria-am-pm-spike-fpa92022-vysok-ierna/</URL>
-<PRICE_VAT>302</PRICE_VAT>
+<PRICE_VAT>466</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/23c/ccxibjwyocj1absx99kry7yscwku4fhw.jpg</IMGURL>
 <PRODUCTNO>FPA92022</PRODUCTNO>
 <MANUFACTURER>AM.PM</MANUFACTURER>
@@ -11079,7 +11129,7 @@
 <PRODUCTNAME>Miska WC wisząca AM.PM Func CFA1700MBSC, bezkołnierzowa, z deską Microlift, czarna</PRODUCTNAME>
 <PRODUCT>Miska WC wisząca AM.PM Func CFA1700MBSC, bezkołnierzowa, z deską Microlift, czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-func-cfa1700mbsc-rimless-with-microlift-seat-black/</URL>
-<PRICE_VAT>1453</PRICE_VAT>
+<PRICE_VAT>1815</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/664/hzyjqkgcxwnkmmalo5k2iuvaor8xc97e.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/197/jrgduz87vyeejp9udfxftiwgub5w07xo.jpg</IMGURL_ALTERNATIVE>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/c0f/p858mlkwcj244d3wfhtqszo8andkqoym.png</IMGURL_ALTERNATIVE>
@@ -11284,7 +11334,7 @@
 <PRODUCTNAME>Miska WC wisząca AM.PM Hit CTA1700SC, bezkołnierzowa, z deską Microlift, biała</PRODUCTNAME>
 <PRODUCT>Miska WC wisząca AM.PM Hit CTA1700SC, bezkołnierzowa, z deską Microlift, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-hit-cta1700sc-rimless-with-microlift-seat-white/</URL>
-<PRICE_VAT>484</PRICE_VAT>
+<PRICE_VAT>726</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/93c/vujlu8wm2g6bywztmh3mlvzukhtyy3ye.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/e24/23wgtmcauhp8lw5m9rgs20lxdt3e39q3.jpg</IMGURL_ALTERNATIVE>
 <PRODUCTNO>CTA1700SC</PRODUCTNO>
@@ -11500,7 +11550,7 @@
 <PRODUCTNAME>Miska WC wisząca AM.PM X-Joy S CXB1701SC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCTNAME>
 <PRODUCT>Miska WC wisząca AM.PM X-Joy S CXB1701SC, bezkołnierzowa, z deską wolnoopadającą, biała</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-toilet-am-pm-x-joy-s-cxb1701sc-rimless-with-soft-close-seat-white/</URL>
-<PRICE_VAT>751</PRICE_VAT>
+<PRICE_VAT>930</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/9ce/jxzrdqedygaoc9c70z9b1nzacil3gsy8.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/925/s801jepe7ewkx5ujvgxkif8wqwlw4e1s.png</IMGURL_ALTERNATIVE>
 <PRODUCTNO>CXB1701SC</PRODUCTNO>
@@ -11580,7 +11630,7 @@
 <PRODUCTNAME>Wisząca szafka umywalkowa z umywalką 60 AM.PM Flash MNA-FHX0602WGSP-WCC0602WG, Biały Wysoki Połysk</PRODUCTNAME>
 <PRODUCT>Wisząca szafka umywalkowa z umywalką 60 AM.PM Flash MNA-FHX0602WGSP-WCC0602WG, Biały Wysoki Połysk</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-vanity-unit-with-washbasin-60-am-pm-flash-mna-fhx0602wgsp-wcc0602wg-white-high-gloss/</URL>
-<PRICE_VAT>1493</PRICE_VAT>
+<PRICE_VAT>1904</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/9d5/ca1rr1nvnrq2a5mc7an2qzkh9um8wy9o.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f49/e0qg40twtza10xpk2hvrp5duzhbw522q.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>MNA-FHX0602WGSP-WCC0602WG</PRODUCTNO>
@@ -11668,7 +11718,7 @@
 <PRODUCTNAME>Wisząca szafka umywalkowa z umywalką 60 AM.PM Spike MPAX0601WG-C0602WG, Biały Wysoki Połysk</PRODUCTNAME>
 <PRODUCT>Wisząca szafka umywalkowa z umywalką 60 AM.PM Spike MPAX0601WG-C0602WG, Biały Wysoki Połysk</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/wall-hung-vanity-unit-with-washbasin-60-am-pm-spike-mpax0601wg-c0602wg-white-high-gloss/</URL>
-<PRICE_VAT>907</PRICE_VAT>
+<PRICE_VAT>1087</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/507/4fv9hbh6so0ahnm71dwxntjqd36xl1ox.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/f67/a6u00gzhzel4anjxwnmnhzvrl0mv9obj.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>MPAX0601WG-C0602WG</PRODUCTNO>
@@ -11832,7 +11882,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02800 Chrom</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA02800 Chrom</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/washbasin-tap-am-pm-hit-fta02800-chrome/</URL>
-<PRICE_VAT>229</PRICE_VAT>
+<PRICE_VAT>220</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/2b0/8n3w4h5lrgz4lb1sj1t87om1x64xn1jq.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/adb/946mq81dltrerip7gayxy9nah5q50kel.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA02800</PRODUCTNO>
@@ -11870,7 +11920,7 @@
 <PRODUCTNAME>Bateria umywalkowa AM.PM Hit FTA02822 Czarna</PRODUCTNAME>
 <PRODUCT>Bateria umywalkowa AM.PM Hit FTA02822 Czarna</PRODUCT>
 <URL>https://ampm-store.com/pl_pl/catalog/washbasin-tap-am-pm-hit-fta02822-black/</URL>
-<PRICE_VAT>225</PRICE_VAT>
+<PRICE_VAT>242</PRICE_VAT>
 <IMGURL>https://ampm-store.com/upload/iblock/2b0/8n3w4h5lrgz4lb1sj1t87om1x64xn1jq.jpg</IMGURL>
 <IMGURL_ALTERNATIVE>https://ampm-store.com/upload/iblock/08a/veju3imy0fazrw14uxuqx84469oymh51.webp</IMGURL_ALTERNATIVE>
 <PRODUCTNO>FTA02822</PRODUCTNO>
