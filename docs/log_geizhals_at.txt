@@ -1,4 +1,4 @@
-2027-01-01T07:01:39.874361+00:00 items=264
+2027-01-01T16:55:55.014933+00:00 items=264
 no EAN 27576 FTA82222
 no EAN 29826 F01XA099
 no manufacturer code 47058 (AM.PM Flash Wand-WC-Set Nr. 5 mit schwarzer Betätigungsplatte)
